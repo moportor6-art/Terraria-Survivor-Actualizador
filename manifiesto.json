@@ -1,17 +1,17 @@
 {
-  "version": "0.5",
+  "version": "0.7",
   "app_min": "0.1",
-  "notas": "Dos etapas más. Jungla con lagos, colmenas y Abeja Reina. Corrupción o Carmesí, con orbes, Devorador de Mundos y Cerebro de Cthulhu. Agua, lava y miel que fluyen. Tu pueblo, con casas y vecinos. Minero, Demoledor y Pescador. Mejoras permanentes, bombas y ejército goblin.",
+  "notas": "Dos etapas más. Mazmorra con Esqueletrón, Inframundo con el Muro de Carne y modo Descenso. Empieza el Hardmode: el Sagrado con la Reina Slime, y los Gemelos, el Destructor y Esqueletrón Prime. Alas, cuatro minerales nuevos, muebles, encargos y aspectos.",
   "capas": {
     "android": {
-      "archivo": "capa-0.5-android.pck",
-      "tam": 26331048,
-      "sha256": "3401af0610b6cdcf95472fb395b20cabba6b25a3fc53354ad5be1650de280140"
+      "archivo": "capa-0.7-android.pck",
+      "tam": 38229532,
+      "sha256": "abe055f27f429d6ff23491a311f88077da841cb2af3bcef6c8ac0ebb261fe6a4"
     },
     "windows": {
-      "archivo": "capa-0.5-windows.pck",
-      "tam": 26331048,
-      "sha256": "3401af0610b6cdcf95472fb395b20cabba6b25a3fc53354ad5be1650de280140"
+      "archivo": "capa-0.7-windows.pck",
+      "tam": 38229532,
+      "sha256": "abe055f27f429d6ff23491a311f88077da841cb2af3bcef6c8ac0ebb261fe6a4"
     }
   }
 }
