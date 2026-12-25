@@ -1,17 +1,17 @@
 {
-  "version": "1.26",
+  "version": "1.27",
   "app_min": "0.9.1",
-  "notas": "Jefes, élites y enemigos normales aguantan de verdad: nadie cae de un golpe",
+  "notas": "Survivor de 30 minutos, mochila, taller automático, notificaciones, barras de vida y maná con nombre, materiales con nombre y cobrar todo de una vez",
   "capas": {
     "android": {
-      "archivo": "capa-1.26-android.pck",
-      "tam": 73256332,
-      "sha256": "82b30a53983eafa2b2eed2a699e12c707db859db4abf7258ae61a916ec36413b"
+      "archivo": "capa-1.27-android.pck",
+      "tam": 73276620,
+      "sha256": "7c8c25317324c3a9e1f0d02aec245c692809bc0b11e8d5f27bc194581bef1e0a"
     },
     "windows": {
-      "archivo": "capa-1.26-windows.pck",
-      "tam": 73256332,
-      "sha256": "82b30a53983eafa2b2eed2a699e12c707db859db4abf7258ae61a916ec36413b"
+      "archivo": "capa-1.27-windows.pck",
+      "tam": 73276620,
+      "sha256": "7c8c25317324c3a9e1f0d02aec245c692809bc0b11e8d5f27bc194581bef1e0a"
     }
   }
 }
