@@ -1,6 +1,17 @@
 {
-  "version": "0.1",
+  "version": "0.3",
   "app_min": "0.1",
-  "notas": "Primera noche",
-  "capas": {}
+  "notas": "Dos etapas juntas. Desierto con Rey Slime y Nieve con ventisca y Gólem de hielo. Mago e Invocador. Taller con picos, armaduras y pociones, ocho evoluciones, tala, paredes editables, luna de sangre, diario, mapa de campaña y editor de HUD.",
+  "capas": {
+    "android": {
+      "archivo": "capa-0.3-android.pck",
+      "tam": 8482728,
+      "sha256": "5c04570b79ed1037d2b22cc43a03de708e79e7ecaed0a633b70f119aa3efceb4"
+    },
+    "windows": {
+      "archivo": "capa-0.3-windows.pck",
+      "tam": 8482728,
+      "sha256": "5c04570b79ed1037d2b22cc43a03de708e79e7ecaed0a633b70f119aa3efceb4"
+    }
+  }
 }

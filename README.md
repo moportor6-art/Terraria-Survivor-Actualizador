@@ -2,7 +2,9 @@
 
 El juego busca aquí sus versiones nuevas. Después de instalarlo se actualiza desde el menú.
 
-## Descargar (versión 0.1)
+## Descargar
+
+Instala la 0.1 y pulsa "Buscar actualización": baja la última versión (0.3) desde el juego.
 
 - **Android:** [TerrariaSurvivor-0.1.apk](https://github.com/moportor6-art/Terraria-Survivor-Actualizador/raw/main/descargas/TerrariaSurvivor-0.1.apk)
 - **Windows:** [TerrariaSurvivor-0.1-Windows.zip](https://github.com/moportor6-art/Terraria-Survivor-Actualizador/raw/main/descargas/TerrariaSurvivor-0.1-Windows.zip). Descomprime y abre el `.exe`
