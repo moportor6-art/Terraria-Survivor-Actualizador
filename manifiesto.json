@@ -1,17 +1,17 @@
 {
-  "version": "1.5",
+  "version": "1.9",
   "app_min": "0.9.1",
-  "notas": "44 armas y fusiones de Terraria, 17 vecinos jugables, biomas bajo tierra, lunas, mascotas, gancho y pociones con efecto",
+  "notas": "55 invitados nuevos con 73 armas, hechizos en el Diario y 13 mapas de Vampire Survivors con sus jefes",
   "capas": {
     "android": {
-      "archivo": "capa-1.5-android.pck",
-      "tam": 5521380,
-      "sha256": "755865889c52b2b673ca39b1d56f1c1ca2582fc9bba7ebcf39ab9b501a1b4fd8"
+      "archivo": "capa-1.9-android.pck",
+      "tam": 18948208,
+      "sha256": "93499d34f979a0c428c33741f15cb21c82d3c755d52d2adbd3b418078109a209"
     },
     "windows": {
-      "archivo": "capa-1.5-windows.pck",
-      "tam": 5521380,
-      "sha256": "755865889c52b2b673ca39b1d56f1c1ca2582fc9bba7ebcf39ab9b501a1b4fd8"
+      "archivo": "capa-1.9-windows.pck",
+      "tam": 18948208,
+      "sha256": "93499d34f979a0c428c33741f15cb21c82d3c755d52d2adbd3b418078109a209"
     }
   }
 }
