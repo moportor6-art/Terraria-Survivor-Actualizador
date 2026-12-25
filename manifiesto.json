@@ -1,17 +1,17 @@
 {
-  "version": "0.3",
+  "version": "0.5",
   "app_min": "0.1",
-  "notas": "Dos etapas juntas. Desierto con Rey Slime y Nieve con ventisca y Gólem de hielo. Mago e Invocador. Taller con picos, armaduras y pociones, ocho evoluciones, tala, paredes editables, luna de sangre, diario, mapa de campaña y editor de HUD.",
+  "notas": "Dos etapas más. Jungla con lagos, colmenas y Abeja Reina. Corrupción o Carmesí, con orbes, Devorador de Mundos y Cerebro de Cthulhu. Agua, lava y miel que fluyen. Tu pueblo, con casas y vecinos. Minero, Demoledor y Pescador. Mejoras permanentes, bombas y ejército goblin.",
   "capas": {
     "android": {
-      "archivo": "capa-0.3-android.pck",
-      "tam": 8482728,
-      "sha256": "5c04570b79ed1037d2b22cc43a03de708e79e7ecaed0a633b70f119aa3efceb4"
+      "archivo": "capa-0.5-android.pck",
+      "tam": 26331048,
+      "sha256": "3401af0610b6cdcf95472fb395b20cabba6b25a3fc53354ad5be1650de280140"
     },
     "windows": {
-      "archivo": "capa-0.3-windows.pck",
-      "tam": 8482728,
-      "sha256": "5c04570b79ed1037d2b22cc43a03de708e79e7ecaed0a633b70f119aa3efceb4"
+      "archivo": "capa-0.5-windows.pck",
+      "tam": 26331048,
+      "sha256": "3401af0610b6cdcf95472fb395b20cabba6b25a3fc53354ad5be1650de280140"
     }
   }
 }
