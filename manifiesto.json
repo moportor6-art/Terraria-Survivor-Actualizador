@@ -1,17 +1,17 @@
 {
-  "version": "1.16",
+  "version": "1.17",
   "app_min": "0.9.1",
-  "notas": "Arreglado: en español el juego salía en inglés. Thorium: 22 misiones con rastreo y premio",
+  "notas": "Solo español. Menú recolocado: ya no se enciman los textos de abajo",
   "capas": {
     "android": {
-      "archivo": "capa-1.16-android.pck",
-      "tam": 29783828,
-      "sha256": "c7dd5d79873b5271c34cc879fba3960ceb655c65f9c4952a86fdd46a9a1f84b0"
+      "archivo": "capa-1.17-android.pck",
+      "tam": 29563932,
+      "sha256": "e701c5dab6727f6c7650fa206fe6358ae112e311e852efe478028ca97791656f"
     },
     "windows": {
-      "archivo": "capa-1.16-windows.pck",
-      "tam": 29783828,
-      "sha256": "c7dd5d79873b5271c34cc879fba3960ceb655c65f9c4952a86fdd46a9a1f84b0"
+      "archivo": "capa-1.17-windows.pck",
+      "tam": 29563932,
+      "sha256": "e701c5dab6727f6c7650fa206fe6358ae112e311e852efe478028ca97791656f"
     }
   }
 }
