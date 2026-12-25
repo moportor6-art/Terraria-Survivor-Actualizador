@@ -1,17 +1,17 @@
 {
-  "version": "1.25",
+  "version": "1.26",
   "app_min": "0.9.1",
-  "notas": "Más difícil: quedarse quieto ya no sirve, los enemigos llegan hasta ti y los jefes aguantan y pegan más",
+  "notas": "Jefes, élites y enemigos normales aguantan de verdad: nadie cae de un golpe",
   "capas": {
     "android": {
-      "archivo": "capa-1.25-android.pck",
-      "tam": 73254368,
-      "sha256": "6f929eb14ed75922bd6ecbc098ab01a8d3c2e21f1c171b0bf5981afc6da913cf"
+      "archivo": "capa-1.26-android.pck",
+      "tam": 73256332,
+      "sha256": "82b30a53983eafa2b2eed2a699e12c707db859db4abf7258ae61a916ec36413b"
     },
     "windows": {
-      "archivo": "capa-1.25-windows.pck",
-      "tam": 73254368,
-      "sha256": "6f929eb14ed75922bd6ecbc098ab01a8d3c2e21f1c171b0bf5981afc6da913cf"
+      "archivo": "capa-1.26-windows.pck",
+      "tam": 73256332,
+      "sha256": "82b30a53983eafa2b2eed2a699e12c707db859db4abf7258ae61a916ec36413b"
     }
   }
 }
