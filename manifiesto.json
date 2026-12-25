@@ -1,6 +1,17 @@
 {
-  "version": "0.9.1",
+  "version": "1.1",
   "app_min": "0.9.1",
-  "notas": "Icono nuevo. Instala esta app una vez: trae todo lo de la 0.9 y las siguientes actualizaciones vuelven a ser pequeñas.",
-  "capas": {}
+  "notas": "1.0 y 1.1 juntas. 25 invitados de Vampire Survivors con sus armas, que rompen cubos, y un desafío para abrir cada uno. Sus enemigos y jefes invaden todos los mapas. Dificultad Experto y Maestro, modo Sin fin, logros, bestiario y trofeos.",
+  "capas": {
+    "android": {
+      "archivo": "capa-1.1-android.pck",
+      "tam": 2447972,
+      "sha256": "71b4f6db40c5e45f2052b8c4ac8c776a07ca61189378d8fd45f27ec32464a845"
+    },
+    "windows": {
+      "archivo": "capa-1.1-windows.pck",
+      "tam": 2447972,
+      "sha256": "71b4f6db40c5e45f2052b8c4ac8c776a07ca61189378d8fd45f27ec32464a845"
+    }
+  }
 }
