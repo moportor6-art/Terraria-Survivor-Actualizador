@@ -1,17 +1,17 @@
 {
-  "version": "1.15",
+  "version": "1.16",
   "app_min": "0.9.1",
-  "notas": "Thorium: 41 enemigos y 15 jefes nuevos en Survivor y Clásico, con 7 temas de su música. Se puede apagar en Opciones, Enemigos",
+  "notas": "Arreglado: en español el juego salía en inglés. Thorium: 22 misiones con rastreo y premio",
   "capas": {
     "android": {
-      "archivo": "capa-1.15-android.pck",
-      "tam": 29776932,
-      "sha256": "ff5a0dd3987dd519f2ca5881473c2d688eb326014bf7b1cbaeeafd88c8179482"
+      "archivo": "capa-1.16-android.pck",
+      "tam": 29783828,
+      "sha256": "c7dd5d79873b5271c34cc879fba3960ceb655c65f9c4952a86fdd46a9a1f84b0"
     },
     "windows": {
-      "archivo": "capa-1.15-windows.pck",
-      "tam": 29776932,
-      "sha256": "ff5a0dd3987dd519f2ca5881473c2d688eb326014bf7b1cbaeeafd88c8179482"
+      "archivo": "capa-1.16-windows.pck",
+      "tam": 29783828,
+      "sha256": "c7dd5d79873b5271c34cc879fba3960ceb655c65f9c4952a86fdd46a9a1f84b0"
     }
   }
 }
