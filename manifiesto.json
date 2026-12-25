@@ -1,17 +1,17 @@
 {
-  "version": "1.13",
+  "version": "1.14",
   "app_min": "0.9.1",
-  "notas": "Inglés, portugués e italiano en Opciones, Juego",
+  "notas": "Thorium: Sanador, Bardo y Lanzador, con 54 armas, 23 trajes y sus instrumentos sonando. Créditos con enlaces a la Workshop y a la wiki",
   "capas": {
     "android": {
-      "archivo": "capa-1.13-android.pck",
-      "tam": 19600864,
-      "sha256": "c559b60252a0bdc5dcc6626617c597e36a0b577c279d58d3b81092dbe7de5b85"
+      "archivo": "capa-1.14-android.pck",
+      "tam": 20128012,
+      "sha256": "eba99f6e661bd9953a10cdabc78c725996d0a92c80be476ab16489af4dcf62fb"
     },
     "windows": {
-      "archivo": "capa-1.13-windows.pck",
-      "tam": 19600864,
-      "sha256": "c559b60252a0bdc5dcc6626617c597e36a0b577c279d58d3b81092dbe7de5b85"
+      "archivo": "capa-1.14-windows.pck",
+      "tam": 20128012,
+      "sha256": "eba99f6e661bd9953a10cdabc78c725996d0a92c80be476ab16489af4dcf62fb"
     }
   }
 }
