@@ -1,17 +1,17 @@
 {
-  "version": "1.4",
+  "version": "1.5",
   "app_min": "0.9.1",
-  "notas": "Guardas la pelea entera, editor de personaje, gráficos por filtros, arcanas, reliquias, vasijas, cambiar y desterrar cartas, seis armas y mejoras para todos",
+  "notas": "44 armas y fusiones de Terraria, 17 vecinos jugables, biomas bajo tierra, lunas, mascotas, gancho y pociones con efecto",
   "capas": {
     "android": {
-      "archivo": "capa-1.4-android.pck",
-      "tam": 4875056,
-      "sha256": "eac93f24c4533c0c3b72a9c01d36c70d378021082f2119c954bc69e5dc95c051"
+      "archivo": "capa-1.5-android.pck",
+      "tam": 5521380,
+      "sha256": "755865889c52b2b673ca39b1d56f1c1ca2582fc9bba7ebcf39ab9b501a1b4fd8"
     },
     "windows": {
-      "archivo": "capa-1.4-windows.pck",
-      "tam": 4875056,
-      "sha256": "eac93f24c4533c0c3b72a9c01d36c70d378021082f2119c954bc69e5dc95c051"
+      "archivo": "capa-1.5-windows.pck",
+      "tam": 5521380,
+      "sha256": "755865889c52b2b673ca39b1d56f1c1ca2582fc9bba7ebcf39ab9b501a1b4fd8"
     }
   }
 }
