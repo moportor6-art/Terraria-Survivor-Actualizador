@@ -1,17 +1,17 @@
 {
-  "version": "1.14",
+  "version": "1.15",
   "app_min": "0.9.1",
-  "notas": "Thorium: Sanador, Bardo y Lanzador, con 54 armas, 23 trajes y sus instrumentos sonando. Créditos con enlaces a la Workshop y a la wiki",
+  "notas": "Thorium: 41 enemigos y 15 jefes nuevos en Survivor y Clásico, con 7 temas de su música. Se puede apagar en Opciones, Enemigos",
   "capas": {
     "android": {
-      "archivo": "capa-1.14-android.pck",
-      "tam": 20128012,
-      "sha256": "eba99f6e661bd9953a10cdabc78c725996d0a92c80be476ab16489af4dcf62fb"
+      "archivo": "capa-1.15-android.pck",
+      "tam": 29776932,
+      "sha256": "ff5a0dd3987dd519f2ca5881473c2d688eb326014bf7b1cbaeeafd88c8179482"
     },
     "windows": {
-      "archivo": "capa-1.14-windows.pck",
-      "tam": 20128012,
-      "sha256": "eba99f6e661bd9953a10cdabc78c725996d0a92c80be476ab16489af4dcf62fb"
+      "archivo": "capa-1.15-windows.pck",
+      "tam": 29776932,
+      "sha256": "ff5a0dd3987dd519f2ca5881473c2d688eb326014bf7b1cbaeeafd88c8179482"
     }
   }
 }
