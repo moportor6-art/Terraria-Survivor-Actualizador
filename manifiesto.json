@@ -1,17 +1,17 @@
 {
-  "version": "1.23",
+  "version": "1.24",
   "app_min": "0.9.1",
-  "notas": "Historia al llegar a cada mapa y al vencer a su dueño. Dos clases al empezar y las demás por logros. Los poderes más fuertes se abren venciendo monstruos",
+  "notas": "Música original en los cinco biomas de los mods, escenas de los Exomechs y del Devorador de sueños, metas de clases y poderes ajustadas y lava más justa en los Riscos de azufre",
   "capas": {
     "android": {
-      "archivo": "capa-1.23-android.pck",
-      "tam": 69187184,
-      "sha256": "3a1e9b0ec0ebf386b15ab8e70418d0cd24156541c629e296da9bcab5f60ddee9"
+      "archivo": "capa-1.24-android.pck",
+      "tam": 73251876,
+      "sha256": "d97bc96a5e8865638ce5396528c2e36989c2c559066227bff6c6da7382eba257"
     },
     "windows": {
-      "archivo": "capa-1.23-windows.pck",
-      "tam": 69187184,
-      "sha256": "3a1e9b0ec0ebf386b15ab8e70418d0cd24156541c629e296da9bcab5f60ddee9"
+      "archivo": "capa-1.24-windows.pck",
+      "tam": 73251876,
+      "sha256": "d97bc96a5e8865638ce5396528c2e36989c2c559066227bff6c6da7382eba257"
     }
   }
 }
