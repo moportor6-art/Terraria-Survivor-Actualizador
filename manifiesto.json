@@ -1,17 +1,17 @@
 {
-  "version": "0.7",
+  "version": "0.9",
   "app_min": "0.1",
-  "notas": "Dos etapas más. Mazmorra con Esqueletrón, Inframundo con el Muro de Carne y modo Descenso. Empieza el Hardmode: el Sagrado con la Reina Slime, y los Gemelos, el Destructor y Esqueletrón Prime. Alas, cuatro minerales nuevos, muebles, encargos y aspectos.",
+  "notas": "Dos etapas más. Plantera, Golem, Duque Fishron y Emperatriz de la Luz. Piratas y eclipse solar. Asedio lunar: Cultista, cuatro pilares y el Señor de la Luna. Siete armas finales, trampas con cables, clorofita y luminita.",
   "capas": {
     "android": {
-      "archivo": "capa-0.7-android.pck",
-      "tam": 38229532,
-      "sha256": "abe055f27f429d6ff23491a311f88077da841cb2af3bcef6c8ac0ebb261fe6a4"
+      "archivo": "capa-0.9-android.pck",
+      "tam": 65758984,
+      "sha256": "b91f05004bf08f476582954ce3da46ee8c326237a0a512ae18bc4c4a0db22be4"
     },
     "windows": {
-      "archivo": "capa-0.7-windows.pck",
-      "tam": 38229532,
-      "sha256": "abe055f27f429d6ff23491a311f88077da841cb2af3bcef6c8ac0ebb261fe6a4"
+      "archivo": "capa-0.9-windows.pck",
+      "tam": 65758984,
+      "sha256": "b91f05004bf08f476582954ce3da46ee8c326237a0a512ae18bc4c4a0db22be4"
     }
   }
 }
