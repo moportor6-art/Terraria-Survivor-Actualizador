@@ -1,17 +1,17 @@
 {
-  "version": "1.17",
+  "version": "1.18",
   "app_min": "0.9.1",
-  "notas": "Solo español. Menú recolocado: ya no se enciman los textos de abajo",
+  "notas": "Tienda de mejoras con recarga, crítico, daño crítico, robo de vida, esquiva y más. Menú con espacio entre opciones",
   "capas": {
     "android": {
-      "archivo": "capa-1.17-android.pck",
-      "tam": 29563932,
-      "sha256": "e701c5dab6727f6c7650fa206fe6358ae112e311e852efe478028ca97791656f"
+      "archivo": "capa-1.18-android.pck",
+      "tam": 29568172,
+      "sha256": "6b0e7ec1bd60ecdb6115cfe95247b0881bd0e7c5b1067154a7e77bc4081065a6"
     },
     "windows": {
-      "archivo": "capa-1.17-windows.pck",
-      "tam": 29563932,
-      "sha256": "e701c5dab6727f6c7650fa206fe6358ae112e311e852efe478028ca97791656f"
+      "archivo": "capa-1.18-windows.pck",
+      "tam": 29568172,
+      "sha256": "6b0e7ec1bd60ecdb6115cfe95247b0881bd0e7c5b1067154a7e77bc4081065a6"
     }
   }
 }
