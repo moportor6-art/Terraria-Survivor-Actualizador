@@ -1,17 +1,17 @@
 {
-  "version": "1.12",
+  "version": "1.13",
   "app_min": "0.9.1",
-  "notas": "Oleadas originales de Vampire con 82 enemigos más, cementerio, tablones, peces por encargo, 5 armas, trajes, estelas, gemelas, Amimic y Arma Dio",
+  "notas": "Inglés, portugués e italiano en Opciones, Juego",
   "capas": {
     "android": {
-      "archivo": "capa-1.12-android.pck",
-      "tam": 19394856,
-      "sha256": "f44af0463ce249672e28f3a9151b2e4150b5cc9f1544aaf0fbe5e0dcf93bdc09"
+      "archivo": "capa-1.13-android.pck",
+      "tam": 19600864,
+      "sha256": "c559b60252a0bdc5dcc6626617c597e36a0b577c279d58d3b81092dbe7de5b85"
     },
     "windows": {
-      "archivo": "capa-1.12-windows.pck",
-      "tam": 19394856,
-      "sha256": "f44af0463ce249672e28f3a9151b2e4150b5cc9f1544aaf0fbe5e0dcf93bdc09"
+      "archivo": "capa-1.13-windows.pck",
+      "tam": 19600864,
+      "sha256": "c559b60252a0bdc5dcc6626617c597e36a0b577c279d58d3b81092dbe7de5b85"
     }
   }
 }
