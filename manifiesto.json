@@ -1,17 +1,17 @@
 {
-  "version": "1.19",
+  "version": "1.20",
   "app_min": "0.9.1",
-  "notas": "Cada clase aprende solo armas de su oficio y tiene dos habilidades propias. Corregidos cinco monstruos que salían cortados",
+  "notas": "Calamity: Pícaro, 22 jefes, 45 enemigos y 26 misiones. Armas de todas las clases equilibradas, habilidad propia desde el inicio y más maná",
   "capas": {
     "android": {
-      "archivo": "capa-1.19-android.pck",
-      "tam": 30211724,
-      "sha256": "02fc9aacd6e3366da6ec3a64e5e50820846fb1c3ee5f657aa702e763711e5471"
+      "archivo": "capa-1.20-android.pck",
+      "tam": 30233896,
+      "sha256": "f5512909c10d186048b6abf98e0453b4c6810ed2334ccd663903a2f32946683a"
     },
     "windows": {
-      "archivo": "capa-1.19-windows.pck",
-      "tam": 30211724,
-      "sha256": "02fc9aacd6e3366da6ec3a64e5e50820846fb1c3ee5f657aa702e763711e5471"
+      "archivo": "capa-1.20-windows.pck",
+      "tam": 30233896,
+      "sha256": "f5512909c10d186048b6abf98e0453b4c6810ed2334ccd663903a2f32946683a"
     }
   }
 }
