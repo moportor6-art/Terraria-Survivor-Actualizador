@@ -1,17 +1,17 @@
 {
-  "version": "1.3",
+  "version": "1.4",
   "app_min": "0.9.1",
-  "notas": "Dos modos: Survivor con oleadas y toda la historia, y Clásico con misiones. Artesano que avisa de lo que puedes fabricar, armas forjadas y estadísticas por clase",
+  "notas": "Guardas la pelea entera, editor de personaje, gráficos por filtros, arcanas, reliquias, vasijas, cambiar y desterrar cartas, seis armas y mejoras para todos",
   "capas": {
     "android": {
-      "archivo": "capa-1.3-android.pck",
-      "tam": 2501940,
-      "sha256": "3c7c23de1bec10489248f2d67005e83d3289f4829635c5e94314a5d3a0912663"
+      "archivo": "capa-1.4-android.pck",
+      "tam": 4875056,
+      "sha256": "eac93f24c4533c0c3b72a9c01d36c70d378021082f2119c954bc69e5dc95c051"
     },
     "windows": {
-      "archivo": "capa-1.3-windows.pck",
-      "tam": 2501940,
-      "sha256": "3c7c23de1bec10489248f2d67005e83d3289f4829635c5e94314a5d3a0912663"
+      "archivo": "capa-1.4-windows.pck",
+      "tam": 4875056,
+      "sha256": "eac93f24c4533c0c3b72a9c01d36c70d378021082f2119c954bc69e5dc95c051"
     }
   }
 }
