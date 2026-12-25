@@ -1,17 +1,17 @@
 {
-  "version": "1.22",
+  "version": "1.23",
   "app_min": "0.9.1",
-  "notas": "Exomechs, Devorador de sueños, Azote acuático y Almeja gigante. Cinco mapas nuevos: Mar hundido, Mar sulfuroso, Riscos de azufre, Infección astral y Profundidades acuáticas",
+  "notas": "Historia al llegar a cada mapa y al vencer a su dueño. Dos clases al empezar y las demás por logros. Los poderes más fuertes se abren venciendo monstruos",
   "capas": {
     "android": {
-      "archivo": "capa-1.22-android.pck",
-      "tam": 69160904,
-      "sha256": "9a94879a237fa9f1784d7322c13117e5f482d214c33f38ac05d60c6ebb52f60c"
+      "archivo": "capa-1.23-android.pck",
+      "tam": 69187184,
+      "sha256": "3a1e9b0ec0ebf386b15ab8e70418d0cd24156541c629e296da9bcab5f60ddee9"
     },
     "windows": {
-      "archivo": "capa-1.22-windows.pck",
-      "tam": 69160904,
-      "sha256": "9a94879a237fa9f1784d7322c13117e5f482d214c33f38ac05d60c6ebb52f60c"
+      "archivo": "capa-1.23-windows.pck",
+      "tam": 69187184,
+      "sha256": "3a1e9b0ec0ebf386b15ab8e70418d0cd24156541c629e296da9bcab5f60ddee9"
     }
   }
 }
