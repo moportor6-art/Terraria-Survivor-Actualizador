@@ -1,17 +1,17 @@
 {
-  "version": "1.11",
+  "version": "1.12",
   "app_min": "0.9.1",
-  "notas": "Historia de Vampire Survivors: ataúdes, secretos y reliquias en su sitio, y misiones con rastreo, flecha y metros",
+  "notas": "Oleadas originales de Vampire con 82 enemigos más, cementerio, tablones, peces por encargo, 5 armas, trajes, estelas, gemelas, Amimic y Arma Dio",
   "capas": {
     "android": {
-      "archivo": "capa-1.11-android.pck",
-      "tam": 19028208,
-      "sha256": "cade9567d361c1eed069911157cad4b92064df795591d06dc6f26346334a828c"
+      "archivo": "capa-1.12-android.pck",
+      "tam": 19394856,
+      "sha256": "f44af0463ce249672e28f3a9151b2e4150b5cc9f1544aaf0fbe5e0dcf93bdc09"
     },
     "windows": {
-      "archivo": "capa-1.11-windows.pck",
-      "tam": 19028208,
-      "sha256": "cade9567d361c1eed069911157cad4b92064df795591d06dc6f26346334a828c"
+      "archivo": "capa-1.12-windows.pck",
+      "tam": 19394856,
+      "sha256": "f44af0463ce249672e28f3a9151b2e4150b5cc9f1544aaf0fbe5e0dcf93bdc09"
     }
   }
 }
