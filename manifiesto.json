@@ -1,17 +1,17 @@
 {
-  "version": "1.24",
+  "version": "1.25",
   "app_min": "0.9.1",
-  "notas": "Música original en los cinco biomas de los mods, escenas de los Exomechs y del Devorador de sueños, metas de clases y poderes ajustadas y lava más justa en los Riscos de azufre",
+  "notas": "Más difícil: quedarse quieto ya no sirve, los enemigos llegan hasta ti y los jefes aguantan y pegan más",
   "capas": {
     "android": {
-      "archivo": "capa-1.24-android.pck",
-      "tam": 73251876,
-      "sha256": "d97bc96a5e8865638ce5396528c2e36989c2c559066227bff6c6da7382eba257"
+      "archivo": "capa-1.25-android.pck",
+      "tam": 73254368,
+      "sha256": "6f929eb14ed75922bd6ecbc098ab01a8d3c2e21f1c171b0bf5981afc6da913cf"
     },
     "windows": {
-      "archivo": "capa-1.24-windows.pck",
-      "tam": 73251876,
-      "sha256": "d97bc96a5e8865638ce5396528c2e36989c2c559066227bff6c6da7382eba257"
+      "archivo": "capa-1.25-windows.pck",
+      "tam": 73254368,
+      "sha256": "6f929eb14ed75922bd6ecbc098ab01a8d3c2e21f1c171b0bf5981afc6da913cf"
     }
   }
 }
