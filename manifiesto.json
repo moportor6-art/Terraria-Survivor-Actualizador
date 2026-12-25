@@ -1,17 +1,17 @@
 {
-  "version": "1.18",
+  "version": "1.19",
   "app_min": "0.9.1",
-  "notas": "Tienda de mejoras con recarga, crítico, daño crítico, robo de vida, esquiva y más. Menú con espacio entre opciones",
+  "notas": "Cada clase aprende solo armas de su oficio y tiene dos habilidades propias. Corregidos cinco monstruos que salían cortados",
   "capas": {
     "android": {
-      "archivo": "capa-1.18-android.pck",
-      "tam": 29568172,
-      "sha256": "6b0e7ec1bd60ecdb6115cfe95247b0881bd0e7c5b1067154a7e77bc4081065a6"
+      "archivo": "capa-1.19-android.pck",
+      "tam": 30211724,
+      "sha256": "02fc9aacd6e3366da6ec3a64e5e50820846fb1c3ee5f657aa702e763711e5471"
     },
     "windows": {
-      "archivo": "capa-1.18-windows.pck",
-      "tam": 29568172,
-      "sha256": "6b0e7ec1bd60ecdb6115cfe95247b0881bd0e7c5b1067154a7e77bc4081065a6"
+      "archivo": "capa-1.19-windows.pck",
+      "tam": 30211724,
+      "sha256": "02fc9aacd6e3366da6ec3a64e5e50820846fb1c3ee5f657aa702e763711e5471"
     }
   }
 }
