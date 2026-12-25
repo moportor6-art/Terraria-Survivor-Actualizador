@@ -1,17 +1,6 @@
 {
-  "version": "0.9",
-  "app_min": "0.1",
-  "notas": "Dos etapas más. Plantera, Golem, Duque Fishron y Emperatriz de la Luz. Piratas y eclipse solar. Asedio lunar: Cultista, cuatro pilares y el Señor de la Luna. Siete armas finales, trampas con cables, clorofita y luminita.",
-  "capas": {
-    "android": {
-      "archivo": "capa-0.9-android.pck",
-      "tam": 65758984,
-      "sha256": "b91f05004bf08f476582954ce3da46ee8c326237a0a512ae18bc4c4a0db22be4"
-    },
-    "windows": {
-      "archivo": "capa-0.9-windows.pck",
-      "tam": 65758984,
-      "sha256": "b91f05004bf08f476582954ce3da46ee8c326237a0a512ae18bc4c4a0db22be4"
-    }
-  }
+  "version": "0.9.1",
+  "app_min": "0.9.1",
+  "notas": "Icono nuevo. Instala esta app una vez: trae todo lo de la 0.9 y las siguientes actualizaciones vuelven a ser pequeñas.",
+  "capas": {}
 }
