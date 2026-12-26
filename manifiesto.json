@@ -1,17 +1,17 @@
 {
-  "version": "1.27",
+  "version": "1.28",
   "app_min": "0.9.1",
-  "notas": "Survivor de 30 minutos, mochila, taller automático, notificaciones, barras de vida y maná con nombre, materiales con nombre y cobrar todo de una vez",
+  "notas": "Fuego, veneno, hielo, sangrado y rayo. La mejor armadura se equipa sola, se ve en todas las clases y la anterior se vende. Maná siempre a la vista. Oro a la mitad",
   "capas": {
     "android": {
-      "archivo": "capa-1.27-android.pck",
-      "tam": 73276620,
-      "sha256": "7c8c25317324c3a9e1f0d02aec245c692809bc0b11e8d5f27bc194581bef1e0a"
+      "archivo": "capa-1.28-android.pck",
+      "tam": 73288072,
+      "sha256": "b0ffab426744213d9df5651c43640ad7e9636f3220965edbb7f372fd7e820793"
     },
     "windows": {
-      "archivo": "capa-1.27-windows.pck",
-      "tam": 73276620,
-      "sha256": "7c8c25317324c3a9e1f0d02aec245c692809bc0b11e8d5f27bc194581bef1e0a"
+      "archivo": "capa-1.28-windows.pck",
+      "tam": 73288072,
+      "sha256": "b0ffab426744213d9df5651c43640ad7e9636f3220965edbb7f372fd7e820793"
     }
   }
 }
