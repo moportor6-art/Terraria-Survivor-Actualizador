@@ -1,17 +1,17 @@
 {
-  "version": "1.49",
+  "version": "1.50",
   "app_min": "0.9.1",
-  "notas": "Botón del taller nuevo: cuadrado y con el horno",
+  "notas": "Letra más grande en vertical y editor del HUD más seguro",
   "capas": {
     "android": {
-      "archivo": "capa-1.49-android.pck",
-      "tam": 73460148,
-      "sha256": "dfd446c137724ccd0fb987ba8f518740695b38d85145f54a465646bb6e815f57"
+      "archivo": "capa-1.50-android.pck",
+      "tam": 73464516,
+      "sha256": "5e94ac32cc0d3b6760ae3b86570ecd4f737bde0fa51fb79378c47c9f6a513b94"
     },
     "windows": {
-      "archivo": "capa-1.49-windows.pck",
-      "tam": 73460148,
-      "sha256": "dfd446c137724ccd0fb987ba8f518740695b38d85145f54a465646bb6e815f57"
+      "archivo": "capa-1.50-windows.pck",
+      "tam": 73464516,
+      "sha256": "5e94ac32cc0d3b6760ae3b86570ecd4f737bde0fa51fb79378c47c9f6a513b94"
     }
   }
 }
