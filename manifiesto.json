@@ -1,17 +1,17 @@
 {
-  "version": "1.46",
+  "version": "1.47",
   "app_min": "0.9.1",
-  "notas": "Editor del HUD completo: tamaño, giro, opacidad, forma y ocultar cada pieza",
+  "notas": "Cada pieza del HUD por separado; el panel del editor se mueve y se esconde",
   "capas": {
     "android": {
-      "archivo": "capa-1.46-android.pck",
-      "tam": 73455028,
-      "sha256": "16c5d5fa77f8d317af75f25744954a0a86d0a003dc5efbed6b27af1755539f6f"
+      "archivo": "capa-1.47-android.pck",
+      "tam": 73459236,
+      "sha256": "df7eba26c683cc95b71375ccde4c7887aa7e327f6b76f68b2556a3fad04d1b40"
     },
     "windows": {
-      "archivo": "capa-1.46-windows.pck",
-      "tam": 73455028,
-      "sha256": "16c5d5fa77f8d317af75f25744954a0a86d0a003dc5efbed6b27af1755539f6f"
+      "archivo": "capa-1.47-windows.pck",
+      "tam": 73459236,
+      "sha256": "df7eba26c683cc95b71375ccde4c7887aa7e327f6b76f68b2556a3fad04d1b40"
     }
   }
 }
