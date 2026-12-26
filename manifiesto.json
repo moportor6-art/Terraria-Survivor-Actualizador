@@ -1,17 +1,17 @@
 {
-  "version": "1.28",
+  "version": "1.29",
   "app_min": "0.9.1",
-  "notas": "Fuego, veneno, hielo, sangrado y rayo. La mejor armadura se equipa sola, se ve en todas las clases y la anterior se vende. Maná siempre a la vista. Oro a la mitad",
+  "notas": "Reforja en la Mochila: mejora tus armas, accesorios y armadura definitivos con el oro de la partida, con aviso cuando ya merece la pena",
   "capas": {
     "android": {
-      "archivo": "capa-1.28-android.pck",
-      "tam": 73288072,
-      "sha256": "b0ffab426744213d9df5651c43640ad7e9636f3220965edbb7f372fd7e820793"
+      "archivo": "capa-1.29-android.pck",
+      "tam": 73296372,
+      "sha256": "d5761e5935ddfff5fa4f14190d2f5d231eaf25d4a6acaee73007baf4c4ccc619"
     },
     "windows": {
-      "archivo": "capa-1.28-windows.pck",
-      "tam": 73288072,
-      "sha256": "b0ffab426744213d9df5651c43640ad7e9636f3220965edbb7f372fd7e820793"
+      "archivo": "capa-1.29-windows.pck",
+      "tam": 73296372,
+      "sha256": "d5761e5935ddfff5fa4f14190d2f5d231eaf25d4a6acaee73007baf4c4ccc619"
     }
   }
 }
