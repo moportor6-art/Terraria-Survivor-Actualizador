@@ -1,17 +1,17 @@
 {
-  "version": "1.33",
+  "version": "1.34",
   "app_min": "0.9.1",
-  "notas": "Ya no cae nada del cielo por quedarte quieto",
+  "notas": "Balance de clases e invitados, cofre original y fusiones, suerte en los cofres, vidas extra y armas que no te tiran a la lava",
   "capas": {
     "android": {
-      "archivo": "capa-1.33-android.pck",
-      "tam": 73301792,
-      "sha256": "ecb039ad33ab3bb2846fc81ccf4e3a2bce29f0a147917a766a4d3225f386e44b"
+      "archivo": "capa-1.34-android.pck",
+      "tam": 73334244,
+      "sha256": "8157b4b89c2a4de232cb8058a7fea6448b6364e36a5846aae798bcda7fd301c0"
     },
     "windows": {
-      "archivo": "capa-1.33-windows.pck",
-      "tam": 73301792,
-      "sha256": "ecb039ad33ab3bb2846fc81ccf4e3a2bce29f0a147917a766a4d3225f386e44b"
+      "archivo": "capa-1.34-windows.pck",
+      "tam": 73334244,
+      "sha256": "8157b4b89c2a4de232cb8058a7fea6448b6364e36a5846aae798bcda7fd301c0"
     }
   }
 }
