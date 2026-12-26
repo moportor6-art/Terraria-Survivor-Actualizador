@@ -1,17 +1,17 @@
 {
-  "version": "1.48",
+  "version": "1.49",
   "app_min": "0.9.1",
-  "notas": "Al girar las filas de iconos, los iconos quedan derechos",
+  "notas": "Botón del taller nuevo: cuadrado y con el horno",
   "capas": {
     "android": {
-      "archivo": "capa-1.48-android.pck",
+      "archivo": "capa-1.49-android.pck",
       "tam": 73460148,
-      "sha256": "9d56acd1893f3cb1162c04bb65a9d3ef99ed6d89aa964aa2ce11977220893b48"
+      "sha256": "dfd446c137724ccd0fb987ba8f518740695b38d85145f54a465646bb6e815f57"
     },
     "windows": {
-      "archivo": "capa-1.48-windows.pck",
+      "archivo": "capa-1.49-windows.pck",
       "tam": 73460148,
-      "sha256": "9d56acd1893f3cb1162c04bb65a9d3ef99ed6d89aa964aa2ce11977220893b48"
+      "sha256": "dfd446c137724ccd0fb987ba8f518740695b38d85145f54a465646bb6e815f57"
     }
   }
 }
