@@ -1,17 +1,17 @@
 {
-  "version": "1.35",
+  "version": "1.36",
   "app_min": "0.9.1",
-  "notas": "Almas de Pesadilla e Infierno, baños de arma, seguir sin fin tras ganar, Encanto y Sello, y aviso de fusión",
+  "notas": "Las armas de Vampire ya no rompen el terreno, solo sacan mineral; y doce pociones nuevas que se usan solas cuando hacen falta",
   "capas": {
     "android": {
-      "archivo": "capa-1.35-android.pck",
-      "tam": 73346064,
-      "sha256": "82b193f05dc55e0ff6c050e08b62b6af64440f1b37c941727d6a8fa469c7726e"
+      "archivo": "capa-1.36-android.pck",
+      "tam": 73360072,
+      "sha256": "71dd0910aab0e3c971c1b565ca9ad6f893afa932aaaf9b61894acd3032f7b263"
     },
     "windows": {
-      "archivo": "capa-1.35-windows.pck",
-      "tam": 73346064,
-      "sha256": "82b193f05dc55e0ff6c050e08b62b6af64440f1b37c941727d6a8fa469c7726e"
+      "archivo": "capa-1.36-windows.pck",
+      "tam": 73360072,
+      "sha256": "71dd0910aab0e3c971c1b565ca9ad6f893afa932aaaf9b61894acd3032f7b263"
     }
   }
 }
