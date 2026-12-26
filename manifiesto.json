@@ -1,17 +1,17 @@
 {
-  "version": "1.41",
+  "version": "1.42",
   "app_min": "0.9.1",
-  "notas": "Botón de gancho, cuatro monturas, 13 uniones de accesorios, 10 arcanas de Terraria y fijar una mejora",
+  "notas": "Rebaja general de todos los personajes, muchas menos pociones, Mochila arreglada, comida, mapa, resumen de daño, llamar al jefe, y elementos y reforja para los invitados",
   "capas": {
     "android": {
-      "archivo": "capa-1.41-android.pck",
-      "tam": 73414596,
-      "sha256": "4109da195994d17ff94d296ff13e0ce3e6c7fa95d87ed3b753afff3837ada386"
+      "archivo": "capa-1.42-android.pck",
+      "tam": 73429320,
+      "sha256": "cc93c2e19e62272c40d3531a8f25c6e1170c2a04b1b2c92618f27e4614ecd693"
     },
     "windows": {
-      "archivo": "capa-1.41-windows.pck",
-      "tam": 73414596,
-      "sha256": "4109da195994d17ff94d296ff13e0ce3e6c7fa95d87ed3b753afff3837ada386"
+      "archivo": "capa-1.42-windows.pck",
+      "tam": 73429320,
+      "sha256": "cc93c2e19e62272c40d3531a8f25c6e1170c2a04b1b2c92618f27e4614ecd693"
     }
   }
 }
