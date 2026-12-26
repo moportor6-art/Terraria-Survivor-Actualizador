@@ -1,17 +1,17 @@
 {
-  "version": "1.36",
+  "version": "1.37",
   "app_min": "0.9.1",
-  "notas": "Las armas de Vampire ya no rompen el terreno, solo sacan mineral; y doce pociones nuevas que se usan solas cuando hacen falta",
+  "notas": "Dificultades nuevas: Normal más fácil, la Normal de antes es Pesadilla y la Pesadilla es Infierno. Cada mapa sube un 10 %",
   "capas": {
     "android": {
-      "archivo": "capa-1.36-android.pck",
-      "tam": 73360072,
-      "sha256": "71dd0910aab0e3c971c1b565ca9ad6f893afa932aaaf9b61894acd3032f7b263"
+      "archivo": "capa-1.37-android.pck",
+      "tam": 73359288,
+      "sha256": "38967954f7ff0b2e67d13696d283a0eab34238bc2a681940603314ff2e7e2199"
     },
     "windows": {
-      "archivo": "capa-1.36-windows.pck",
-      "tam": 73360072,
-      "sha256": "71dd0910aab0e3c971c1b565ca9ad6f893afa932aaaf9b61894acd3032f7b263"
+      "archivo": "capa-1.37-windows.pck",
+      "tam": 73359288,
+      "sha256": "38967954f7ff0b2e67d13696d283a0eab34238bc2a681940603314ff2e7e2199"
     }
   }
 }
