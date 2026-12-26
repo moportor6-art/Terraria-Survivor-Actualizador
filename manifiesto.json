@@ -1,17 +1,17 @@
 {
-  "version": "1.47",
+  "version": "1.48",
   "app_min": "0.9.1",
-  "notas": "Cada pieza del HUD por separado; el panel del editor se mueve y se esconde",
+  "notas": "Al girar las filas de iconos, los iconos quedan derechos",
   "capas": {
     "android": {
-      "archivo": "capa-1.47-android.pck",
-      "tam": 73459236,
-      "sha256": "df7eba26c683cc95b71375ccde4c7887aa7e327f6b76f68b2556a3fad04d1b40"
+      "archivo": "capa-1.48-android.pck",
+      "tam": 73460148,
+      "sha256": "9d56acd1893f3cb1162c04bb65a9d3ef99ed6d89aa964aa2ce11977220893b48"
     },
     "windows": {
-      "archivo": "capa-1.47-windows.pck",
-      "tam": 73459236,
-      "sha256": "df7eba26c683cc95b71375ccde4c7887aa7e327f6b76f68b2556a3fad04d1b40"
+      "archivo": "capa-1.48-windows.pck",
+      "tam": 73460148,
+      "sha256": "9d56acd1893f3cb1162c04bb65a9d3ef99ed6d89aa964aa2ce11977220893b48"
     }
   }
 }
