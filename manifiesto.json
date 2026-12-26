@@ -1,17 +1,17 @@
 {
-  "version": "1.43",
+  "version": "1.44",
   "app_min": "0.9.1",
-  "notas": "Pantalla horizontal o vertical, vida bajo el personaje, maná oculto y botón de cámara. Todo se mueve en el editor",
+  "notas": "Editar HUD desde el menú de pausa",
   "capas": {
     "android": {
-      "archivo": "capa-1.43-android.pck",
-      "tam": 73443316,
-      "sha256": "e487d4c0673b8e7f11285bc2d86962f28b00370b99a228066e4aa58efe8f1a37"
+      "archivo": "capa-1.44-android.pck",
+      "tam": 73443540,
+      "sha256": "146e0fedc080f65159f8505b49c2200490c52ea9773199900857ce76dfccd37d"
     },
     "windows": {
-      "archivo": "capa-1.43-windows.pck",
-      "tam": 73443316,
-      "sha256": "e487d4c0673b8e7f11285bc2d86962f28b00370b99a228066e4aa58efe8f1a37"
+      "archivo": "capa-1.44-windows.pck",
+      "tam": 73443540,
+      "sha256": "146e0fedc080f65159f8505b49c2200490c52ea9773199900857ce76dfccd37d"
     }
   }
 }
