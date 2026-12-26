@@ -1,17 +1,17 @@
 {
-  "version": "1.44",
+  "version": "1.45",
   "app_min": "0.9.1",
-  "notas": "Editar HUD desde el menú de pausa",
+  "notas": "Muchas menos pociones, y los disparos ya no destruyen mineral: minar vuelve a ser cosa tuya",
   "capas": {
     "android": {
-      "archivo": "capa-1.44-android.pck",
-      "tam": 73443540,
-      "sha256": "146e0fedc080f65159f8505b49c2200490c52ea9773199900857ce76dfccd37d"
+      "archivo": "capa-1.45-android.pck",
+      "tam": 73442532,
+      "sha256": "6cd8273e7cc42316d12d0caa0129239d1dfa8daf1b3d0900cae1ee39bfeabbb0"
     },
     "windows": {
-      "archivo": "capa-1.44-windows.pck",
-      "tam": 73443540,
-      "sha256": "146e0fedc080f65159f8505b49c2200490c52ea9773199900857ce76dfccd37d"
+      "archivo": "capa-1.45-windows.pck",
+      "tam": 73442532,
+      "sha256": "6cd8273e7cc42316d12d0caa0129239d1dfa8daf1b3d0900cae1ee39bfeabbb0"
     }
   }
 }
