@@ -1,17 +1,17 @@
 {
-  "version": "1.42",
+  "version": "1.43",
   "app_min": "0.9.1",
-  "notas": "Rebaja general de todos los personajes, muchas menos pociones, Mochila arreglada, comida, mapa, resumen de daño, llamar al jefe, y elementos y reforja para los invitados",
+  "notas": "Pantalla horizontal o vertical, vida bajo el personaje, maná oculto y botón de cámara. Todo se mueve en el editor",
   "capas": {
     "android": {
-      "archivo": "capa-1.42-android.pck",
-      "tam": 73429320,
-      "sha256": "cc93c2e19e62272c40d3531a8f25c6e1170c2a04b1b2c92618f27e4614ecd693"
+      "archivo": "capa-1.43-android.pck",
+      "tam": 73443316,
+      "sha256": "e487d4c0673b8e7f11285bc2d86962f28b00370b99a228066e4aa58efe8f1a37"
     },
     "windows": {
-      "archivo": "capa-1.42-windows.pck",
-      "tam": 73429320,
-      "sha256": "cc93c2e19e62272c40d3531a8f25c6e1170c2a04b1b2c92618f27e4614ecd693"
+      "archivo": "capa-1.43-windows.pck",
+      "tam": 73443316,
+      "sha256": "e487d4c0673b8e7f11285bc2d86962f28b00370b99a228066e4aa58efe8f1a37"
     }
   }
 }
