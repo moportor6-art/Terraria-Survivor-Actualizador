@@ -1,17 +1,17 @@
 {
-  "version": "1.29",
+  "version": "1.30",
   "app_min": "0.9.1",
-  "notas": "Reforja en la Mochila: mejora tus armas, accesorios y armadura definitivos con el oro de la partida, con aviso cuando ya merece la pena",
+  "notas": "Dificultades Pesadilla e Infierno, enemigos un 40 % más duros y oro con tope por mapa",
   "capas": {
     "android": {
-      "archivo": "capa-1.29-android.pck",
-      "tam": 73296372,
-      "sha256": "d5761e5935ddfff5fa4f14190d2f5d231eaf25d4a6acaee73007baf4c4ccc619"
+      "archivo": "capa-1.30-android.pck",
+      "tam": 73298160,
+      "sha256": "9574458c27f60fac23259f32fa8374ecdd398ddc0319d854e9e5a54287568e0d"
     },
     "windows": {
-      "archivo": "capa-1.29-windows.pck",
-      "tam": 73296372,
-      "sha256": "d5761e5935ddfff5fa4f14190d2f5d231eaf25d4a6acaee73007baf4c4ccc619"
+      "archivo": "capa-1.30-windows.pck",
+      "tam": 73298160,
+      "sha256": "9574458c27f60fac23259f32fa8374ecdd398ddc0319d854e9e5a54287568e0d"
     }
   }
 }
