@@ -1,17 +1,17 @@
 {
-  "version": "1.32",
+  "version": "1.33",
   "app_min": "0.9.1",
-  "notas": "Auditoría: progreso protegido sin espacio, mejoras que no se pierden al cerrar, golpes en área corregidos y descargas que no se cuelgan",
+  "notas": "Ya no cae nada del cielo por quedarte quieto",
   "capas": {
     "android": {
-      "archivo": "capa-1.32-android.pck",
-      "tam": 73303568,
-      "sha256": "3717ed823298ffb350b2609caced6ccce246ab09a77488aacdcb8365bac025cc"
+      "archivo": "capa-1.33-android.pck",
+      "tam": 73301792,
+      "sha256": "ecb039ad33ab3bb2846fc81ccf4e3a2bce29f0a147917a766a4d3225f386e44b"
     },
     "windows": {
-      "archivo": "capa-1.32-windows.pck",
-      "tam": 73303568,
-      "sha256": "3717ed823298ffb350b2609caced6ccce246ab09a77488aacdcb8365bac025cc"
+      "archivo": "capa-1.33-windows.pck",
+      "tam": 73301792,
+      "sha256": "ecb039ad33ab3bb2846fc81ccf4e3a2bce29f0a147917a766a4d3225f386e44b"
     }
   }
 }
