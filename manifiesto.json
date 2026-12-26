@@ -1,17 +1,17 @@
 {
-  "version": "1.39",
+  "version": "1.40",
   "app_min": "0.9.1",
-  "notas": "Survivor: pociones por etapas (plata defensa, oro daño, tope el resto) y menos pociones repetidas en el botín",
+  "notas": "Los disparos de todas las clases atraviesan el terreno y solo sacan mineral. Tumbas y bulbos ya no salen partidos",
   "capas": {
     "android": {
-      "archivo": "capa-1.39-android.pck",
-      "tam": 73366564,
-      "sha256": "9b48c019803e6575f1705869f0fc34ed0cbffaaa9c56ec66554d8ed55e502eb2"
+      "archivo": "capa-1.40-android.pck",
+      "tam": 73367580,
+      "sha256": "613e9461aef2b828d1314c6e04722b2592b32aa26fa231659c0d493ec102ffd4"
     },
     "windows": {
-      "archivo": "capa-1.39-windows.pck",
-      "tam": 73366564,
-      "sha256": "9b48c019803e6575f1705869f0fc34ed0cbffaaa9c56ec66554d8ed55e502eb2"
+      "archivo": "capa-1.40-windows.pck",
+      "tam": 73367580,
+      "sha256": "613e9461aef2b828d1314c6e04722b2592b32aa26fa231659c0d493ec102ffd4"
     }
   }
 }
