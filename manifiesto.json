@@ -1,17 +1,17 @@
 {
-  "version": "1.45",
+  "version": "1.46",
   "app_min": "0.9.1",
-  "notas": "Muchas menos pociones, y los disparos ya no destruyen mineral: minar vuelve a ser cosa tuya",
+  "notas": "Editor del HUD completo: tamaño, giro, opacidad, forma y ocultar cada pieza",
   "capas": {
     "android": {
-      "archivo": "capa-1.45-android.pck",
-      "tam": 73442532,
-      "sha256": "6cd8273e7cc42316d12d0caa0129239d1dfa8daf1b3d0900cae1ee39bfeabbb0"
+      "archivo": "capa-1.46-android.pck",
+      "tam": 73455028,
+      "sha256": "16c5d5fa77f8d317af75f25744954a0a86d0a003dc5efbed6b27af1755539f6f"
     },
     "windows": {
-      "archivo": "capa-1.45-windows.pck",
-      "tam": 73442532,
-      "sha256": "6cd8273e7cc42316d12d0caa0129239d1dfa8daf1b3d0900cae1ee39bfeabbb0"
+      "archivo": "capa-1.46-windows.pck",
+      "tam": 73455028,
+      "sha256": "16c5d5fa77f8d317af75f25744954a0a86d0a003dc5efbed6b27af1755539f6f"
     }
   }
 }
