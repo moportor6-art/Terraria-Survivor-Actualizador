@@ -1,17 +1,17 @@
 {
-  "version": "1.30",
+  "version": "1.31",
   "app_min": "0.9.1",
-  "notas": "Dificultades Pesadilla e Infierno, enemigos un 40 % más duros y oro con tope por mapa",
+  "notas": "Cada mapa es más duro que el anterior, avisos claros de dificultad y oro corregido en tres mapas especiales",
   "capas": {
     "android": {
-      "archivo": "capa-1.30-android.pck",
-      "tam": 73298160,
-      "sha256": "9574458c27f60fac23259f32fa8374ecdd398ddc0319d854e9e5a54287568e0d"
+      "archivo": "capa-1.31-android.pck",
+      "tam": 73298624,
+      "sha256": "e8d3a45140695659d7dd0c8fd95ac352e4235304a796a5378fbb90228034b032"
     },
     "windows": {
-      "archivo": "capa-1.30-windows.pck",
-      "tam": 73298160,
-      "sha256": "9574458c27f60fac23259f32fa8374ecdd398ddc0319d854e9e5a54287568e0d"
+      "archivo": "capa-1.31-windows.pck",
+      "tam": 73298624,
+      "sha256": "e8d3a45140695659d7dd0c8fd95ac352e4235304a796a5378fbb90228034b032"
     }
   }
 }
