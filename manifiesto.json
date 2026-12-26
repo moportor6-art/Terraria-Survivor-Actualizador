@@ -1,17 +1,17 @@
 {
-  "version": "1.34",
+  "version": "1.35",
   "app_min": "0.9.1",
-  "notas": "Balance de clases e invitados, cofre original y fusiones, suerte en los cofres, vidas extra y armas que no te tiran a la lava",
+  "notas": "Almas de Pesadilla e Infierno, baños de arma, seguir sin fin tras ganar, Encanto y Sello, y aviso de fusión",
   "capas": {
     "android": {
-      "archivo": "capa-1.34-android.pck",
-      "tam": 73334244,
-      "sha256": "8157b4b89c2a4de232cb8058a7fea6448b6364e36a5846aae798bcda7fd301c0"
+      "archivo": "capa-1.35-android.pck",
+      "tam": 73346064,
+      "sha256": "82b193f05dc55e0ff6c050e08b62b6af64440f1b37c941727d6a8fa469c7726e"
     },
     "windows": {
-      "archivo": "capa-1.34-windows.pck",
-      "tam": 73334244,
-      "sha256": "8157b4b89c2a4de232cb8058a7fea6448b6364e36a5846aae798bcda7fd301c0"
+      "archivo": "capa-1.35-windows.pck",
+      "tam": 73346064,
+      "sha256": "82b193f05dc55e0ff6c050e08b62b6af64440f1b37c941727d6a8fa469c7726e"
     }
   }
 }
