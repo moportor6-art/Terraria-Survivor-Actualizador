@@ -1,17 +1,17 @@
 {
-  "version": "1.40",
+  "version": "1.41",
   "app_min": "0.9.1",
-  "notas": "Los disparos de todas las clases atraviesan el terreno y solo sacan mineral. Tumbas y bulbos ya no salen partidos",
+  "notas": "Botón de gancho, cuatro monturas, 13 uniones de accesorios, 10 arcanas de Terraria y fijar una mejora",
   "capas": {
     "android": {
-      "archivo": "capa-1.40-android.pck",
-      "tam": 73367580,
-      "sha256": "613e9461aef2b828d1314c6e04722b2592b32aa26fa231659c0d493ec102ffd4"
+      "archivo": "capa-1.41-android.pck",
+      "tam": 73414596,
+      "sha256": "4109da195994d17ff94d296ff13e0ce3e6c7fa95d87ed3b753afff3837ada386"
     },
     "windows": {
-      "archivo": "capa-1.40-windows.pck",
-      "tam": 73367580,
-      "sha256": "613e9461aef2b828d1314c6e04722b2592b32aa26fa231659c0d493ec102ffd4"
+      "archivo": "capa-1.41-windows.pck",
+      "tam": 73414596,
+      "sha256": "4109da195994d17ff94d296ff13e0ce3e6c7fa95d87ed3b753afff3837ada386"
     }
   }
 }
