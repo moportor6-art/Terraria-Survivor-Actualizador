@@ -1,17 +1,17 @@
 {
-  "version": "1.38",
+  "version": "1.39",
   "app_min": "0.9.1",
-  "notas": "Con la armadura al tope, el taller prepara solo las pociones de efecto y los baños",
+  "notas": "Survivor: pociones por etapas (plata defensa, oro daño, tope el resto) y menos pociones repetidas en el botín",
   "capas": {
     "android": {
-      "archivo": "capa-1.38-android.pck",
-      "tam": 73365332,
-      "sha256": "4b2fa84520f586f8155b3eab0dd12f062ff5ba910260ec044152aa45593fb740"
+      "archivo": "capa-1.39-android.pck",
+      "tam": 73366564,
+      "sha256": "9b48c019803e6575f1705869f0fc34ed0cbffaaa9c56ec66554d8ed55e502eb2"
     },
     "windows": {
-      "archivo": "capa-1.38-windows.pck",
-      "tam": 73365332,
-      "sha256": "4b2fa84520f586f8155b3eab0dd12f062ff5ba910260ec044152aa45593fb740"
+      "archivo": "capa-1.39-windows.pck",
+      "tam": 73366564,
+      "sha256": "9b48c019803e6575f1705869f0fc34ed0cbffaaa9c56ec66554d8ed55e502eb2"
     }
   }
 }
