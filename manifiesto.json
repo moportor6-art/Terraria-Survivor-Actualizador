@@ -1,17 +1,17 @@
 {
-  "version": "1.31",
+  "version": "1.32",
   "app_min": "0.9.1",
-  "notas": "Cada mapa es más duro que el anterior, avisos claros de dificultad y oro corregido en tres mapas especiales",
+  "notas": "Auditoría: progreso protegido sin espacio, mejoras que no se pierden al cerrar, golpes en área corregidos y descargas que no se cuelgan",
   "capas": {
     "android": {
-      "archivo": "capa-1.31-android.pck",
-      "tam": 73298624,
-      "sha256": "e8d3a45140695659d7dd0c8fd95ac352e4235304a796a5378fbb90228034b032"
+      "archivo": "capa-1.32-android.pck",
+      "tam": 73303568,
+      "sha256": "3717ed823298ffb350b2609caced6ccce246ab09a77488aacdcb8365bac025cc"
     },
     "windows": {
-      "archivo": "capa-1.31-windows.pck",
-      "tam": 73298624,
-      "sha256": "e8d3a45140695659d7dd0c8fd95ac352e4235304a796a5378fbb90228034b032"
+      "archivo": "capa-1.32-windows.pck",
+      "tam": 73303568,
+      "sha256": "3717ed823298ffb350b2609caced6ccce246ab09a77488aacdcb8365bac025cc"
     }
   }
 }
