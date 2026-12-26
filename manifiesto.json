@@ -1,17 +1,17 @@
 {
-  "version": "1.37",
+  "version": "1.38",
   "app_min": "0.9.1",
-  "notas": "Dificultades nuevas: Normal más fácil, la Normal de antes es Pesadilla y la Pesadilla es Infierno. Cada mapa sube un 10 %",
+  "notas": "Con la armadura al tope, el taller prepara solo las pociones de efecto y los baños",
   "capas": {
     "android": {
-      "archivo": "capa-1.37-android.pck",
-      "tam": 73359288,
-      "sha256": "38967954f7ff0b2e67d13696d283a0eab34238bc2a681940603314ff2e7e2199"
+      "archivo": "capa-1.38-android.pck",
+      "tam": 73365332,
+      "sha256": "4b2fa84520f586f8155b3eab0dd12f062ff5ba910260ec044152aa45593fb740"
     },
     "windows": {
-      "archivo": "capa-1.37-windows.pck",
-      "tam": 73359288,
-      "sha256": "38967954f7ff0b2e67d13696d283a0eab34238bc2a681940603314ff2e7e2199"
+      "archivo": "capa-1.38-windows.pck",
+      "tam": 73365332,
+      "sha256": "4b2fa84520f586f8155b3eab0dd12f062ff5ba910260ec044152aa45593fb740"
     }
   }
 }
