@@ -1,17 +1,17 @@
 {
-  "version": "1.62",
+  "version": "1.63",
   "app_min": "0.9.1",
-  "notas": "Castlevania, primera parte: 40 invitados, 80 armas, 46 criaturas y 13 jefes",
+  "notas": "Castlevania, segunda parte: 54 personajes secretos y 21 armas con su fusión",
   "capas": {
     "android": {
-      "archivo": "capa-1.62-android.pck",
-      "tam": 74926732,
-      "sha256": "82db5613d6d07f0972b6fc380230bd00433fda0148d30025df68b3beb44a11b7"
+      "archivo": "capa-1.63-android.pck",
+      "tam": 75205512,
+      "sha256": "746cc4d59b5de0d478e0553c45d941ce89d9f847a7b1ab0d9e77483221265d44"
     },
     "windows": {
-      "archivo": "capa-1.62-windows.pck",
-      "tam": 74926732,
-      "sha256": "82db5613d6d07f0972b6fc380230bd00433fda0148d30025df68b3beb44a11b7"
+      "archivo": "capa-1.63-windows.pck",
+      "tam": 75205512,
+      "sha256": "746cc4d59b5de0d478e0553c45d941ce89d9f847a7b1ab0d9e77483221265d44"
     }
   }
 }
