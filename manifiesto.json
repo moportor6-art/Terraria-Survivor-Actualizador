@@ -1,17 +1,17 @@
 {
-  "version": "1.67",
+  "version": "1.68",
   "app_min": "0.9.1",
-  "notas": "29 armas de Terraria, látigo Posesión, Escudo de ankh y arreglos de flechas y cohetes",
+  "notas": "Balatro: cuatro invitados, cuatro armas, Outer Saboteur y la Ante Chamber con seis ciegas",
   "capas": {
     "android": {
-      "archivo": "capa-1.67-android.pck",
-      "tam": 12390880,
-      "sha256": "7abf3497011b29b899697fc20b4ad5298820f6f9e6aa5db978b6827bd2f0d581"
+      "archivo": "capa-1.68-android.pck",
+      "tam": 12715316,
+      "sha256": "ed74ec1b4a01308cb1365f74e112e402bf5c023c29967930ba30598b4d886c44"
     },
     "windows": {
-      "archivo": "capa-1.67-windows.pck",
-      "tam": 12390880,
-      "sha256": "7abf3497011b29b899697fc20b4ad5298820f6f9e6aa5db978b6827bd2f0d581"
+      "archivo": "capa-1.68-windows.pck",
+      "tam": 12715316,
+      "sha256": "ed74ec1b4a01308cb1365f74e112e402bf5c023c29967930ba30598b4d886c44"
     }
   }
 }
