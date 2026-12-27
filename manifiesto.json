@@ -1,17 +1,17 @@
 {
-  "version": "1.52",
+  "version": "1.53",
   "app_min": "0.9.1",
-  "notas": "Talar, picar y saltar solos; menos menas y pociones; menos defensa, ataque y crítico",
+  "notas": "Esquiva por oficio y para aprender; tope de 15 por casilla; Demoledor con armas propias",
   "capas": {
     "android": {
-      "archivo": "capa-1.52-android.pck",
-      "tam": 73469764,
-      "sha256": "272d21aebb3694321b3f7d1dec76b0fd838c0e548106fdf9e5fb0698c7a45bf8"
+      "archivo": "capa-1.53-android.pck",
+      "tam": 73474040,
+      "sha256": "9ce6f4fab0c8ddbc3584b648fdf89e2e046f0f89932526f67f19471f9c2ae7cf"
     },
     "windows": {
-      "archivo": "capa-1.52-windows.pck",
-      "tam": 73469764,
-      "sha256": "272d21aebb3694321b3f7d1dec76b0fd838c0e548106fdf9e5fb0698c7a45bf8"
+      "archivo": "capa-1.53-windows.pck",
+      "tam": 73474040,
+      "sha256": "9ce6f4fab0c8ddbc3584b648fdf89e2e046f0f89932526f67f19471f9c2ae7cf"
     }
   }
 }
