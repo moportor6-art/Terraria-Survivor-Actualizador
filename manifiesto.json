@@ -1,17 +1,17 @@
 {
-  "version": "1.66",
+  "version": "1.67",
   "app_min": "0.9.1",
-  "notas": "Castillo invertido, Hectic Highway, cinco jefes y tres formas gigantes; el roadmap lleva registro por versión",
+  "notas": "29 armas de Terraria, látigo Posesión, Escudo de ankh y arreglos de flechas y cohetes",
   "capas": {
     "android": {
-      "archivo": "capa-1.66-android.pck",
-      "tam": 12330196,
-      "sha256": "f9a67eef2f2d0c992e4740f1561ad60cc449780ac6c9c7b73fe99f4e83b942e5"
+      "archivo": "capa-1.67-android.pck",
+      "tam": 12390880,
+      "sha256": "7abf3497011b29b899697fc20b4ad5298820f6f9e6aa5db978b6827bd2f0d581"
     },
     "windows": {
-      "archivo": "capa-1.66-windows.pck",
-      "tam": 12330196,
-      "sha256": "f9a67eef2f2d0c992e4740f1561ad60cc449780ac6c9c7b73fe99f4e83b942e5"
+      "archivo": "capa-1.67-windows.pck",
+      "tam": 12390880,
+      "sha256": "7abf3497011b29b899697fc20b4ad5298820f6f9e6aa5db978b6827bd2f0d581"
     }
   }
 }
