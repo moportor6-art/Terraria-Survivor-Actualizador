@@ -1,17 +1,17 @@
 {
-  "version": "1.61",
+  "version": "1.62",
   "app_min": "0.9.1",
-  "notas": "Among Us y Contra: 20 invitados, 37 armas y 30 enemigos",
+  "notas": "Castlevania, primera parte: 40 invitados, 80 armas, 46 criaturas y 13 jefes",
   "capas": {
     "android": {
-      "archivo": "capa-1.61-android.pck",
-      "tam": 74478200,
-      "sha256": "ddf16ece9c9d602d1fa0dc2993ff52f8f25723392bc74212054f335545547432"
+      "archivo": "capa-1.62-android.pck",
+      "tam": 74926732,
+      "sha256": "82db5613d6d07f0972b6fc380230bd00433fda0148d30025df68b3beb44a11b7"
     },
     "windows": {
-      "archivo": "capa-1.61-windows.pck",
-      "tam": 74478200,
-      "sha256": "ddf16ece9c9d602d1fa0dc2993ff52f8f25723392bc74212054f335545547432"
+      "archivo": "capa-1.62-windows.pck",
+      "tam": 74926732,
+      "sha256": "82db5613d6d07f0972b6fc380230bd00433fda0148d30025df68b3beb44a11b7"
     }
   }
 }
