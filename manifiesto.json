@@ -1,17 +1,17 @@
 {
-  "version": "1.63",
+  "version": "1.64",
   "app_min": "0.9.1",
-  "notas": "Castlevania, segunda parte: 54 personajes secretos y 21 armas con su fusión",
+  "notas": "Castlevania, tercera parte: el castillo de Drácula, familiares, jefes por piezas y música",
   "capas": {
     "android": {
-      "archivo": "capa-1.63-android.pck",
-      "tam": 75205512,
-      "sha256": "746cc4d59b5de0d478e0553c45d941ce89d9f847a7b1ab0d9e77483221265d44"
+      "archivo": "capa-1.64-android.pck",
+      "tam": 90514836,
+      "sha256": "96896a00b2834e235cbf50ab03da759af598b5399eb1a5e1eba68ec173f20afe"
     },
     "windows": {
-      "archivo": "capa-1.63-windows.pck",
-      "tam": 75205512,
-      "sha256": "746cc4d59b5de0d478e0553c45d941ce89d9f847a7b1ab0d9e77483221265d44"
+      "archivo": "capa-1.64-windows.pck",
+      "tam": 90514836,
+      "sha256": "96896a00b2834e235cbf50ab03da759af598b5399eb1a5e1eba68ec173f20afe"
     }
   }
 }
