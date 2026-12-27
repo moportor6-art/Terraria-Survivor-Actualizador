@@ -1,17 +1,17 @@
 {
-  "version": "1.53",
+  "version": "1.54",
   "app_min": "0.9.1",
-  "notas": "Esquiva por oficio y para aprender; tope de 15 por casilla; Demoledor con armas propias",
+  "notas": "Ninja, Domador y Centinela; armas propias de Minero y Pescador; Reina Sigma original; mapas que se abren al completar el anterior; Novedades con registro de versiones",
   "capas": {
     "android": {
-      "archivo": "capa-1.53-android.pck",
-      "tam": 73474040,
-      "sha256": "9ce6f4fab0c8ddbc3584b648fdf89e2e046f0f89932526f67f19471f9c2ae7cf"
+      "archivo": "capa-1.54-android.pck",
+      "tam": 73609140,
+      "sha256": "b72bb56f38575cb876e36f8937f55f148283c6bbd0a7ef23d5473bea9f5fe449"
     },
     "windows": {
-      "archivo": "capa-1.53-windows.pck",
-      "tam": 73474040,
-      "sha256": "9ce6f4fab0c8ddbc3584b648fdf89e2e046f0f89932526f67f19471f9c2ae7cf"
+      "archivo": "capa-1.54-windows.pck",
+      "tam": 73609140,
+      "sha256": "b72bb56f38575cb876e36f8937f55f148283c6bbd0a7ef23d5473bea9f5fe449"
     }
   }
 }
