@@ -1,17 +1,17 @@
 {
-  "version": "1.68",
+  "version": "1.69",
   "app_min": "0.9.1",
-  "notas": "Balatro: cuatro invitados, cuatro armas, Outer Saboteur y la Ante Chamber con seis ciegas",
+  "notas": "SaGa: 16 invitados, 17 familias de armas y el Destello, que enseña técnicas en plena pelea",
   "capas": {
     "android": {
-      "archivo": "capa-1.68-android.pck",
-      "tam": 12715316,
-      "sha256": "ed74ec1b4a01308cb1365f74e112e402bf5c023c29967930ba30598b4d886c44"
+      "archivo": "capa-1.69-android.pck",
+      "tam": 13049040,
+      "sha256": "5e114d4224ca6ce2555e9c45651f4fdf14bfdbe87c1fd01b1b80bfe91744bedc"
     },
     "windows": {
-      "archivo": "capa-1.68-windows.pck",
-      "tam": 12715316,
-      "sha256": "ed74ec1b4a01308cb1365f74e112e402bf5c023c29967930ba30598b4d886c44"
+      "archivo": "capa-1.69-windows.pck",
+      "tam": 13049040,
+      "sha256": "5e114d4224ca6ce2555e9c45651f4fdf14bfdbe87c1fd01b1b80bfe91744bedc"
     }
   }
 }
