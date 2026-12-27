@@ -1,17 +1,17 @@
 {
-  "version": "1.60",
+  "version": "1.61",
   "app_min": "0.9.1",
-  "notas": "Lugares, monturas, alas, semillas, invitados con una sola arma y equilibrio",
+  "notas": "Among Us y Contra: 20 invitados, 37 armas y 30 enemigos",
   "capas": {
     "android": {
-      "archivo": "capa-1.60-android.pck",
-      "tam": 74285272,
-      "sha256": "91a225e311ac53f4421eef6024084f18f3e95be8482ddb9f5271b8cfd23532b3"
+      "archivo": "capa-1.61-android.pck",
+      "tam": 74478200,
+      "sha256": "ddf16ece9c9d602d1fa0dc2993ff52f8f25723392bc74212054f335545547432"
     },
     "windows": {
-      "archivo": "capa-1.60-windows.pck",
-      "tam": 74285272,
-      "sha256": "91a225e311ac53f4421eef6024084f18f3e95be8482ddb9f5271b8cfd23532b3"
+      "archivo": "capa-1.61-windows.pck",
+      "tam": 74478200,
+      "sha256": "ddf16ece9c9d602d1fa0dc2993ff52f8f25723392bc74212054f335545547432"
     }
   }
 }
