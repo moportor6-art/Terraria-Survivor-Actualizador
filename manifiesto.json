@@ -1,17 +1,17 @@
 {
-  "version": "1.51",
+  "version": "1.52",
   "app_min": "0.9.1",
-  "notas": "Mandos en vertical: moverse en el centro y los demás en las esquinas",
+  "notas": "Talar, picar y saltar solos; menos menas y pociones; menos defensa, ataque y crítico",
   "capas": {
     "android": {
-      "archivo": "capa-1.51-android.pck",
-      "tam": 73466452,
-      "sha256": "3652ddf69ba23074bb539b5e55b0d65046881ebc0bbc1dc14b6499d9e9f1c2fb"
+      "archivo": "capa-1.52-android.pck",
+      "tam": 73469764,
+      "sha256": "272d21aebb3694321b3f7d1dec76b0fd838c0e548106fdf9e5fb0698c7a45bf8"
     },
     "windows": {
-      "archivo": "capa-1.51-windows.pck",
-      "tam": 73466452,
-      "sha256": "3652ddf69ba23074bb539b5e55b0d65046881ebc0bbc1dc14b6499d9e9f1c2fb"
+      "archivo": "capa-1.52-windows.pck",
+      "tam": 73469764,
+      "sha256": "272d21aebb3694321b3f7d1dec76b0fd838c0e548106fdf9e5fb0698c7a45bf8"
     }
   }
 }
