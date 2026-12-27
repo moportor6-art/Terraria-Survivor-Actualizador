@@ -1,17 +1,17 @@
 {
-  "version": "1.55",
+  "version": "1.55.1",
   "app_min": "0.9.1",
-  "notas": "Siete especies para transformarte y armadura propia de cada oficio",
+  "notas": "Créditos y agradecimientos especiales, con Dungeon Defenders II y Don't Starve",
   "capas": {
     "android": {
-      "archivo": "capa-1.55-android.pck",
-      "tam": 73661932,
-      "sha256": "6ca471b3109a979c9d35cd6bbb7552a5093be9d83765ebb791d0050c6d5576ee"
+      "archivo": "capa-1.55.1-android.pck",
+      "tam": 73662924,
+      "sha256": "c34efa7256b88dd264ac797ba2d0e47788e7a11f3f97ca818c12ad4d2a7c46b7"
     },
     "windows": {
-      "archivo": "capa-1.55-windows.pck",
-      "tam": 73661932,
-      "sha256": "6ca471b3109a979c9d35cd6bbb7552a5093be9d83765ebb791d0050c6d5576ee"
+      "archivo": "capa-1.55.1-windows.pck",
+      "tam": 73662924,
+      "sha256": "c34efa7256b88dd264ac797ba2d0e47788e7a11f3f97ca818c12ad4d2a7c46b7"
     }
   }
 }
