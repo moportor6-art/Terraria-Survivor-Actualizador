@@ -1,17 +1,17 @@
 {
-  "version": "1.58",
+  "version": "1.60",
   "app_min": "0.9.1",
-  "notas": "Locura marciana, Legión de escarcha y clima; estandartes, fogatas y trofeos de jefe; 78 armas, Lancero y Yoyero",
+  "notas": "Lugares, monturas, alas, semillas, invitados con una sola arma y equilibrio",
   "capas": {
     "android": {
-      "archivo": "capa-1.58-android.pck",
-      "tam": 73908876,
-      "sha256": "457f31739c7a6150560729c379e98a19a16a4f5f790df28c99e2ddf2af3c282d"
+      "archivo": "capa-1.60-android.pck",
+      "tam": 74285272,
+      "sha256": "91a225e311ac53f4421eef6024084f18f3e95be8482ddb9f5271b8cfd23532b3"
     },
     "windows": {
-      "archivo": "capa-1.58-windows.pck",
-      "tam": 73908876,
-      "sha256": "457f31739c7a6150560729c379e98a19a16a4f5f790df28c99e2ddf2af3c282d"
+      "archivo": "capa-1.60-windows.pck",
+      "tam": 74285272,
+      "sha256": "91a225e311ac53f4421eef6024084f18f3e95be8482ddb9f5271b8cfd23532b3"
     }
   }
 }
