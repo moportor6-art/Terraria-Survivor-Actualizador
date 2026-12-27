@@ -1,17 +1,17 @@
 {
-  "version": "1.64",
+  "version": "1.65",
   "app_min": "0.9.1",
-  "notas": "Castlevania, tercera parte: el castillo de Drácula, familiares, jefes por piezas y música",
+  "notas": "Polus Replica y Neo Galuga, con sus jefes y su música; la actualización pesa mucho menos",
   "capas": {
     "android": {
-      "archivo": "capa-1.64-android.pck",
-      "tam": 90514836,
-      "sha256": "96896a00b2834e235cbf50ab03da759af598b5399eb1a5e1eba68ec173f20afe"
+      "archivo": "capa-1.65-android.pck",
+      "tam": 11376340,
+      "sha256": "e0683773c11ff4853ceabfb8554cfb6def6e64e3bf5b1381c63f4ceb4c22722b"
     },
     "windows": {
-      "archivo": "capa-1.64-windows.pck",
-      "tam": 90514836,
-      "sha256": "96896a00b2834e235cbf50ab03da759af598b5399eb1a5e1eba68ec173f20afe"
+      "archivo": "capa-1.65-windows.pck",
+      "tam": 11376340,
+      "sha256": "e0683773c11ff4853ceabfb8554cfb6def6e64e3bf5b1381c63f4ceb4c22722b"
     }
   }
 }
