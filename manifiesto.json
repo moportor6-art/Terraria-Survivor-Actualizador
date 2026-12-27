@@ -1,17 +1,17 @@
 {
-  "version": "1.54",
+  "version": "1.55",
   "app_min": "0.9.1",
-  "notas": "Ninja, Domador y Centinela; armas propias de Minero y Pescador; Reina Sigma original; mapas que se abren al completar el anterior; Novedades con registro de versiones",
+  "notas": "Siete especies para transformarte y armadura propia de cada oficio",
   "capas": {
     "android": {
-      "archivo": "capa-1.54-android.pck",
-      "tam": 73609140,
-      "sha256": "b72bb56f38575cb876e36f8937f55f148283c6bbd0a7ef23d5473bea9f5fe449"
+      "archivo": "capa-1.55-android.pck",
+      "tam": 73661932,
+      "sha256": "6ca471b3109a979c9d35cd6bbb7552a5093be9d83765ebb791d0050c6d5576ee"
     },
     "windows": {
-      "archivo": "capa-1.54-windows.pck",
-      "tam": 73609140,
-      "sha256": "b72bb56f38575cb876e36f8937f55f148283c6bbd0a7ef23d5473bea9f5fe449"
+      "archivo": "capa-1.55-windows.pck",
+      "tam": 73661932,
+      "sha256": "6ca471b3109a979c9d35cd6bbb7552a5093be9d83765ebb791d0050c6d5576ee"
     }
   }
 }
