@@ -1,17 +1,17 @@
 {
-  "version": "1.55.1",
+  "version": "1.58",
   "app_min": "0.9.1",
-  "notas": "Créditos y agradecimientos especiales, con Dungeon Defenders II y Don't Starve",
+  "notas": "Locura marciana, Legión de escarcha y clima; estandartes, fogatas y trofeos de jefe; 78 armas, Lancero y Yoyero",
   "capas": {
     "android": {
-      "archivo": "capa-1.55.1-android.pck",
-      "tam": 73662924,
-      "sha256": "c34efa7256b88dd264ac797ba2d0e47788e7a11f3f97ca818c12ad4d2a7c46b7"
+      "archivo": "capa-1.58-android.pck",
+      "tam": 73908876,
+      "sha256": "457f31739c7a6150560729c379e98a19a16a4f5f790df28c99e2ddf2af3c282d"
     },
     "windows": {
-      "archivo": "capa-1.55.1-windows.pck",
-      "tam": 73662924,
-      "sha256": "c34efa7256b88dd264ac797ba2d0e47788e7a11f3f97ca818c12ad4d2a7c46b7"
+      "archivo": "capa-1.58-windows.pck",
+      "tam": 73908876,
+      "sha256": "457f31739c7a6150560729c379e98a19a16a4f5f790df28c99e2ddf2af3c282d"
     }
   }
 }
