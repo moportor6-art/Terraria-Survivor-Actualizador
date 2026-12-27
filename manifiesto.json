@@ -1,17 +1,17 @@
 {
-  "version": "1.65",
+  "version": "1.66",
   "app_min": "0.9.1",
-  "notas": "Polus Replica y Neo Galuga, con sus jefes y su música; la actualización pesa mucho menos",
+  "notas": "Castillo invertido, Hectic Highway, cinco jefes y tres formas gigantes; el roadmap lleva registro por versión",
   "capas": {
     "android": {
-      "archivo": "capa-1.65-android.pck",
-      "tam": 11376340,
-      "sha256": "e0683773c11ff4853ceabfb8554cfb6def6e64e3bf5b1381c63f4ceb4c22722b"
+      "archivo": "capa-1.66-android.pck",
+      "tam": 12330196,
+      "sha256": "f9a67eef2f2d0c992e4740f1561ad60cc449780ac6c9c7b73fe99f4e83b942e5"
     },
     "windows": {
-      "archivo": "capa-1.65-windows.pck",
-      "tam": 11376340,
-      "sha256": "e0683773c11ff4853ceabfb8554cfb6def6e64e3bf5b1381c63f4ceb4c22722b"
+      "archivo": "capa-1.66-windows.pck",
+      "tam": 12330196,
+      "sha256": "f9a67eef2f2d0c992e4740f1561ad60cc449780ac6c9c7b73fe99f4e83b942e5"
     }
   }
 }
