@@ -1,17 +1,17 @@
 {
-  "version": "1.69.7",
+  "version": "1.69.8",
   "app_min": "0.9.1",
-  "notas": "AUTO prioriza las fusiones y lo esencial de cada personaje. Juego hecho por fans, sin ánimo de lucro. Gracias a Re-Logic, poncle y los demás estudios: ver Créditos",
+  "notas": "Letra más grande en todos los menús y cartas de invitados del mismo tamaño. Juego hecho por fans, sin ánimo de lucro. Gracias a Re-Logic, poncle y los demás estudios: ver Créditos",
   "capas": {
     "android": {
-      "archivo": "capa-1.69.7-android.pck",
-      "tam": 16135424,
-      "sha256": "a1db37bb554dd9032bdb4a8c64a707240fbc73808336adc7f33f9744937d6ae8"
+      "archivo": "capa-1.69.8-android.pck",
+      "tam": 16445728,
+      "sha256": "4b1206bc908401ae8fc0cd80d8da522a34dd504539df22c0e1036fb3135cdcd7"
     },
     "windows": {
-      "archivo": "capa-1.69.7-windows.pck",
-      "tam": 16135424,
-      "sha256": "a1db37bb554dd9032bdb4a8c64a707240fbc73808336adc7f33f9744937d6ae8"
+      "archivo": "capa-1.69.8-windows.pck",
+      "tam": 16445728,
+      "sha256": "4b1206bc908401ae8fc0cd80d8da522a34dd504539df22c0e1036fb3135cdcd7"
     }
   }
 }
