@@ -1,17 +1,17 @@
 {
-  "version": "1.69.8",
+  "version": "1.69.9",
   "app_min": "0.9.1",
-  "notas": "Letra más grande en todos los menús y cartas de invitados del mismo tamaño. Juego hecho por fans, sin ánimo de lucro. Gracias a Re-Logic, poncle y los demás estudios: ver Créditos",
+  "notas": "Los enemigos hacen un 30 % menos de daño. Juego hecho por fans, sin ánimo de lucro. Gracias a Re-Logic, poncle y los demás estudios: ver Créditos",
   "capas": {
     "android": {
-      "archivo": "capa-1.69.8-android.pck",
-      "tam": 16445728,
-      "sha256": "4b1206bc908401ae8fc0cd80d8da522a34dd504539df22c0e1036fb3135cdcd7"
+      "archivo": "capa-1.69.9-android.pck",
+      "tam": 16632640,
+      "sha256": "744b79f1dc0383f0c05e705756dad9e420d61013640cc45dafa72e7780376956"
     },
     "windows": {
-      "archivo": "capa-1.69.8-windows.pck",
-      "tam": 16445728,
-      "sha256": "4b1206bc908401ae8fc0cd80d8da522a34dd504539df22c0e1036fb3135cdcd7"
+      "archivo": "capa-1.69.9-windows.pck",
+      "tam": 16632640,
+      "sha256": "744b79f1dc0383f0c05e705756dad9e420d61013640cc45dafa72e7780376956"
     }
   }
 }
