@@ -1,17 +1,17 @@
 {
-  "version": "1.69.2",
+  "version": "1.69.3",
   "app_min": "0.9.1",
-  "notas": "Ventana de Invitados rehecha, mejoras propias por personaje, más niveles y maestrías de vecinos arregladas. Juego hecho por fans, sin ánimo de lucro. Gracias a Re-Logic, poncle y los demás estudios: ver Créditos",
+  "notas": "Todos los personajes: +25 % de defensa y +9 puntos de esquiva. Juego hecho por fans, sin ánimo de lucro. Gracias a Re-Logic, poncle y los demás estudios: ver Créditos",
   "capas": {
     "android": {
-      "archivo": "capa-1.69.2-android.pck",
-      "tam": 14265824,
-      "sha256": "d5ee26dcd144a717911554479d6fd3bd53945a94f82fd5f9898d12f0da7f9728"
+      "archivo": "capa-1.69.3-android.pck",
+      "tam": 14709952,
+      "sha256": "f4394fa896ec3f7ce8a48246ac1341b2e3a5a2d1ecc3c689114aa2490bc619a1"
     },
     "windows": {
-      "archivo": "capa-1.69.2-windows.pck",
-      "tam": 14265824,
-      "sha256": "d5ee26dcd144a717911554479d6fd3bd53945a94f82fd5f9898d12f0da7f9728"
+      "archivo": "capa-1.69.3-windows.pck",
+      "tam": 14709952,
+      "sha256": "f4394fa896ec3f7ce8a48246ac1341b2e3a5a2d1ecc3c689114aa2490bc619a1"
     }
   }
 }
