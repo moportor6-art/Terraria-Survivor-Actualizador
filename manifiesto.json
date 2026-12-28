@@ -1,17 +1,17 @@
 {
-  "version": "1.69.4",
+  "version": "1.69.5",
   "app_min": "0.9.1",
-  "notas": "Las armas de invitados atraviesan todo y solo sacan cobre, hierro y plata; los rebotes no salen de la pantalla. Juego hecho por fans, sin ánimo de lucro. Gracias a Re-Logic, poncle y los demás estudios: ver Créditos",
+  "notas": "Desbloqueos posibles, fusiones con el objeto del original y cuatro ataques más fieles. Juego hecho por fans, sin ánimo de lucro. Gracias a Re-Logic, poncle y los demás estudios: ver Créditos",
   "capas": {
     "android": {
-      "archivo": "capa-1.69.4-android.pck",
-      "tam": 15253088,
-      "sha256": "fba0ce1f1f00f3f621d78dd8feebc440a7e1cb43ff71129dc6941ecfa5e04350"
+      "archivo": "capa-1.69.5-android.pck",
+      "tam": 15730656,
+      "sha256": "e4489c74f86b5d9a41e1448ec495729d1126cc8877bb4313653864bb27f932f7"
     },
     "windows": {
-      "archivo": "capa-1.69.4-windows.pck",
-      "tam": 15253088,
-      "sha256": "fba0ce1f1f00f3f621d78dd8feebc440a7e1cb43ff71129dc6941ecfa5e04350"
+      "archivo": "capa-1.69.5-windows.pck",
+      "tam": 15730656,
+      "sha256": "e4489c74f86b5d9a41e1448ec495729d1126cc8877bb4313653864bb27f932f7"
     }
   }
 }
