@@ -1,17 +1,17 @@
 {
-  "version": "1.69.5",
+  "version": "1.69.6",
   "app_min": "0.9.1",
-  "notas": "Desbloqueos posibles, fusiones con el objeto del original y cuatro ataques más fieles. Juego hecho por fans, sin ánimo de lucro. Gracias a Re-Logic, poncle y los demás estudios: ver Créditos",
+  "notas": "Las cartas de mejora dicen con qué se fusionan y en qué se convierten. Juego hecho por fans, sin ánimo de lucro. Gracias a Re-Logic, poncle y los demás estudios: ver Créditos",
   "capas": {
     "android": {
-      "archivo": "capa-1.69.5-android.pck",
-      "tam": 15730656,
-      "sha256": "e4489c74f86b5d9a41e1448ec495729d1126cc8877bb4313653864bb27f932f7"
+      "archivo": "capa-1.69.6-android.pck",
+      "tam": 15960448,
+      "sha256": "dc12e52cf0a6cac4d8b0568bdbda592a74b39fd424ec171a3a2d637969708693"
     },
     "windows": {
-      "archivo": "capa-1.69.5-windows.pck",
-      "tam": 15730656,
-      "sha256": "e4489c74f86b5d9a41e1448ec495729d1126cc8877bb4313653864bb27f932f7"
+      "archivo": "capa-1.69.6-windows.pck",
+      "tam": 15960448,
+      "sha256": "dc12e52cf0a6cac4d8b0568bdbda592a74b39fd424ec171a3a2d637969708693"
     }
   }
 }
