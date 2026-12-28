@@ -1,17 +1,17 @@
 {
-  "version": "1.69.6",
+  "version": "1.69.7",
   "app_min": "0.9.1",
-  "notas": "Las cartas de mejora dicen con qué se fusionan y en qué se convierten. Juego hecho por fans, sin ánimo de lucro. Gracias a Re-Logic, poncle y los demás estudios: ver Créditos",
+  "notas": "AUTO prioriza las fusiones y lo esencial de cada personaje. Juego hecho por fans, sin ánimo de lucro. Gracias a Re-Logic, poncle y los demás estudios: ver Créditos",
   "capas": {
     "android": {
-      "archivo": "capa-1.69.6-android.pck",
-      "tam": 15960448,
-      "sha256": "dc12e52cf0a6cac4d8b0568bdbda592a74b39fd424ec171a3a2d637969708693"
+      "archivo": "capa-1.69.7-android.pck",
+      "tam": 16135424,
+      "sha256": "a1db37bb554dd9032bdb4a8c64a707240fbc73808336adc7f33f9744937d6ae8"
     },
     "windows": {
-      "archivo": "capa-1.69.6-windows.pck",
-      "tam": 15960448,
-      "sha256": "dc12e52cf0a6cac4d8b0568bdbda592a74b39fd424ec171a3a2d637969708693"
+      "archivo": "capa-1.69.7-windows.pck",
+      "tam": 16135424,
+      "sha256": "a1db37bb554dd9032bdb4a8c64a707240fbc73808336adc7f33f9744937d6ae8"
     }
   }
 }
