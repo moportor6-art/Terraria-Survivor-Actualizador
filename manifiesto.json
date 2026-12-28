@@ -1,17 +1,17 @@
 {
-  "version": "1.70",
+  "version": "1.70.1",
   "app_min": "0.9.1",
-  "notas": "Encantamientos, tótem, balance y mapa de SaGa",
+  "notas": "Windows ya guarda la partida, las mejoras y los personajes",
   "capas": {
     "android": {
-      "archivo": "capa-1.70-android.pck",
-      "tam": 15723916,
-      "sha256": "3bdffa8f2552be9e83e9e298f01ea1c3c8f8824054293038f67a5b55a266ad88"
+      "archivo": "capa-1.70.1-android.pck",
+      "tam": 15724188,
+      "sha256": "7e94c9f6dd7afb3d3d24cb636e0d3c7193074d888bdf70b1d50750e362f437f7"
     },
     "windows": {
-      "archivo": "capa-1.70-windows.pck",
-      "tam": 15723916,
-      "sha256": "3bdffa8f2552be9e83e9e298f01ea1c3c8f8824054293038f67a5b55a266ad88"
+      "archivo": "capa-1.70.1-windows.pck",
+      "tam": 15724188,
+      "sha256": "7e94c9f6dd7afb3d3d24cb636e0d3c7193074d888bdf70b1d50750e362f437f7"
     }
   }
 }
