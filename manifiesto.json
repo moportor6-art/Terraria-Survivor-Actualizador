@@ -1,17 +1,17 @@
 {
-  "version": "1.69.3",
+  "version": "1.69.4",
   "app_min": "0.9.1",
-  "notas": "Todos los personajes: +25 % de defensa y +9 puntos de esquiva. Juego hecho por fans, sin ánimo de lucro. Gracias a Re-Logic, poncle y los demás estudios: ver Créditos",
+  "notas": "Las armas de invitados atraviesan todo y solo sacan cobre, hierro y plata; los rebotes no salen de la pantalla. Juego hecho por fans, sin ánimo de lucro. Gracias a Re-Logic, poncle y los demás estudios: ver Créditos",
   "capas": {
     "android": {
-      "archivo": "capa-1.69.3-android.pck",
-      "tam": 14709952,
-      "sha256": "f4394fa896ec3f7ce8a48246ac1341b2e3a5a2d1ecc3c689114aa2490bc619a1"
+      "archivo": "capa-1.69.4-android.pck",
+      "tam": 15253088,
+      "sha256": "fba0ce1f1f00f3f621d78dd8feebc440a7e1cb43ff71129dc6941ecfa5e04350"
     },
     "windows": {
-      "archivo": "capa-1.69.3-windows.pck",
-      "tam": 14709952,
-      "sha256": "f4394fa896ec3f7ce8a48246ac1341b2e3a5a2d1ecc3c689114aa2490bc619a1"
+      "archivo": "capa-1.69.4-windows.pck",
+      "tam": 15253088,
+      "sha256": "fba0ce1f1f00f3f621d78dd8feebc440a7e1cb43ff71129dc6941ecfa5e04350"
     }
   }
 }
