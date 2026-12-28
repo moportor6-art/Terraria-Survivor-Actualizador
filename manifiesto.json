@@ -1,17 +1,17 @@
 {
-  "version": "1.69.9",
+  "version": "1.70",
   "app_min": "0.9.1",
-  "notas": "Los enemigos hacen un 30 % menos de daño. Juego hecho por fans, sin ánimo de lucro. Gracias a Re-Logic, poncle y los demás estudios: ver Créditos",
+  "notas": "Encantamientos, tótem, balance y mapa de SaGa",
   "capas": {
     "android": {
-      "archivo": "capa-1.69.9-android.pck",
-      "tam": 16632640,
-      "sha256": "744b79f1dc0383f0c05e705756dad9e420d61013640cc45dafa72e7780376956"
+      "archivo": "capa-1.70-android.pck",
+      "tam": 15723916,
+      "sha256": "6d08625957e5eb0739b3dadb273922f22034034237dee875246012dd3e54fab4"
     },
     "windows": {
-      "archivo": "capa-1.69.9-windows.pck",
-      "tam": 16632640,
-      "sha256": "744b79f1dc0383f0c05e705756dad9e420d61013640cc45dafa72e7780376956"
+      "archivo": "capa-1.70-windows.pck",
+      "tam": 15723916,
+      "sha256": "6d08625957e5eb0739b3dadb273922f22034034237dee875246012dd3e54fab4"
     }
   }
 }
