@@ -6,12 +6,12 @@
     "android": {
       "archivo": "capa-1.70-android.pck",
       "tam": 15723916,
-      "sha256": "6d08625957e5eb0739b3dadb273922f22034034237dee875246012dd3e54fab4"
+      "sha256": "3bdffa8f2552be9e83e9e298f01ea1c3c8f8824054293038f67a5b55a266ad88"
     },
     "windows": {
       "archivo": "capa-1.70-windows.pck",
       "tam": 15723916,
-      "sha256": "6d08625957e5eb0739b3dadb273922f22034034237dee875246012dd3e54fab4"
+      "sha256": "3bdffa8f2552be9e83e9e298f01ea1c3c8f8824054293038f67a5b55a266ad88"
     }
   }
 }
