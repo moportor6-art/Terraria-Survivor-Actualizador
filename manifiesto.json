@@ -1,17 +1,17 @@
 {
-  "version": "1.69.1",
+  "version": "1.69.2",
   "app_min": "0.9.1",
-  "notas": "Arreglos: torretas enteras y bien plantadas, criaturas que iban de espaldas y enemigos clavados en el suelo. Juego hecho por fans, sin ánimo de lucro. Gracias a Re-Logic, poncle y los demás estudios: ver Créditos",
+  "notas": "Ventana de Invitados rehecha, mejoras propias por personaje, más niveles y maestrías de vecinos arregladas. Juego hecho por fans, sin ánimo de lucro. Gracias a Re-Logic, poncle y los demás estudios: ver Créditos",
   "capas": {
     "android": {
-      "archivo": "capa-1.69.1-android.pck",
-      "tam": 13770496,
-      "sha256": "8b60097b615d6e4e386fd19ea52f9a43903d70124c9f5a54b65a80c8fb19e070"
+      "archivo": "capa-1.69.2-android.pck",
+      "tam": 14265824,
+      "sha256": "d5ee26dcd144a717911554479d6fd3bd53945a94f82fd5f9898d12f0da7f9728"
     },
     "windows": {
-      "archivo": "capa-1.69.1-windows.pck",
-      "tam": 13770496,
-      "sha256": "8b60097b615d6e4e386fd19ea52f9a43903d70124c9f5a54b65a80c8fb19e070"
+      "archivo": "capa-1.69.2-windows.pck",
+      "tam": 14265824,
+      "sha256": "d5ee26dcd144a717911554479d6fd3bd53945a94f82fd5f9898d12f0da7f9728"
     }
   }
 }
