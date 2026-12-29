@@ -1,17 +1,17 @@
 {
-  "version": "1.71",
+  "version": "1.72",
   "app_min": "0.9.1",
-  "notas": "Taladros, menas de encantar, vecinos y arcanas oscuras",
+  "notas": "Arcanas al completo e invitados más parejos",
   "capas": {
     "android": {
-      "archivo": "capa-1.71-android.pck",
-      "tam": 15818848,
-      "sha256": "a027c310407de66adcdaae5eaf8e503bceff08aff0f1b3f88a1efab1052d58dc"
+      "archivo": "capa-1.72-android.pck",
+      "tam": 15831452,
+      "sha256": "aa5df224c578d5281ae77a81db181516ef85338774c21c8808180c8325ea857b"
     },
     "windows": {
-      "archivo": "capa-1.71-windows.pck",
-      "tam": 15818848,
-      "sha256": "a027c310407de66adcdaae5eaf8e503bceff08aff0f1b3f88a1efab1052d58dc"
+      "archivo": "capa-1.72-windows.pck",
+      "tam": 15831452,
+      "sha256": "aa5df224c578d5281ae77a81db181516ef85338774c21c8808180c8325ea857b"
     }
   }
 }
