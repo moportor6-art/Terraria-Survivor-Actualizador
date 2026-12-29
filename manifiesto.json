@@ -1,17 +1,17 @@
 {
-  "version": "1.79",
+  "version": "1.80",
   "app_min": "0.9.1",
-  "notas": "Auras y horda en varios núcleos",
+  "notas": "Cada invitado, como en su juego",
   "capas": {
     "android": {
-      "archivo": "capa-1.79-android.pck",
-      "tam": 17875812,
-      "sha256": "47eb8ac6f5db3baa87641209d0633e8b422052ae9b6621345eb0f16635e588c6"
+      "archivo": "capa-1.80-android.pck",
+      "tam": 17907376,
+      "sha256": "98306774ab92e362dbb769bcde7acd6e19662892ce17737c810ca86893396c16"
     },
     "windows": {
-      "archivo": "capa-1.79-windows.pck",
-      "tam": 17875812,
-      "sha256": "47eb8ac6f5db3baa87641209d0633e8b422052ae9b6621345eb0f16635e588c6"
+      "archivo": "capa-1.80-windows.pck",
+      "tam": 17907376,
+      "sha256": "98306774ab92e362dbb769bcde7acd6e19662892ce17737c810ca86893396c16"
     }
   }
 }
