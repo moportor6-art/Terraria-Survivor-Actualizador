@@ -1,17 +1,17 @@
 {
-  "version": "1.70.1",
+  "version": "1.71",
   "app_min": "0.9.1",
-  "notas": "Windows ya guarda la partida, las mejoras y los personajes",
+  "notas": "Taladros, menas de encantar, vecinos y arcanas oscuras",
   "capas": {
     "android": {
-      "archivo": "capa-1.70.1-android.pck",
-      "tam": 15724188,
-      "sha256": "7e94c9f6dd7afb3d3d24cb636e0d3c7193074d888bdf70b1d50750e362f437f7"
+      "archivo": "capa-1.71-android.pck",
+      "tam": 15818848,
+      "sha256": "a027c310407de66adcdaae5eaf8e503bceff08aff0f1b3f88a1efab1052d58dc"
     },
     "windows": {
-      "archivo": "capa-1.70.1-windows.pck",
-      "tam": 15724188,
-      "sha256": "7e94c9f6dd7afb3d3d24cb636e0d3c7193074d888bdf70b1d50750e362f437f7"
+      "archivo": "capa-1.71-windows.pck",
+      "tam": 15818848,
+      "sha256": "a027c310407de66adcdaae5eaf8e503bceff08aff0f1b3f88a1efab1052d58dc"
     }
   }
 }
