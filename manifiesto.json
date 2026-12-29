@@ -1,17 +1,17 @@
 {
-  "version": "1.74",
+  "version": "1.75",
   "app_min": "0.9.1",
-  "notas": "Más fluido con 300 enemigos y menos batería en pausa",
+  "notas": "Portada nueva con el emblema y personajes más grandes",
   "capas": {
     "android": {
-      "archivo": "capa-1.74-android.pck",
-      "tam": 15845788,
-      "sha256": "e9cb641e5ff86ab8794e6f0437eb852469775533a675ba0aae7d84a83b16f015"
+      "archivo": "capa-1.75-android.pck",
+      "tam": 16247184,
+      "sha256": "fd65e80f4b9ade63f818a98cbe36cc471ce6f1c95eda536f39a618f7f53f922f"
     },
     "windows": {
-      "archivo": "capa-1.74-windows.pck",
-      "tam": 15845788,
-      "sha256": "e9cb641e5ff86ab8794e6f0437eb852469775533a675ba0aae7d84a83b16f015"
+      "archivo": "capa-1.75-windows.pck",
+      "tam": 16247184,
+      "sha256": "fd65e80f4b9ade63f818a98cbe36cc471ce6f1c95eda536f39a618f7f53f922f"
     }
   }
 }
