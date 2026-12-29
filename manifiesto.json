@@ -1,17 +1,17 @@
 {
-  "version": "1.77",
+  "version": "1.78",
   "app_min": "0.9.1",
-  "notas": "Sala multiversal",
+  "notas": "Logo y pantalla de carga",
   "capas": {
     "android": {
-      "archivo": "capa-1.77-android.pck",
-      "tam": 17816992,
-      "sha256": "1c3aa620f49e94ad2ba64a43e6086015f84532cf5e7f607805a1f80e52656306"
+      "archivo": "capa-1.78-android.pck",
+      "tam": 17857612,
+      "sha256": "8584fa3fed7305295aa9df49b0d4c61bd2fd56dd4fed35fcef511ade3bfba27f"
     },
     "windows": {
-      "archivo": "capa-1.77-windows.pck",
-      "tam": 17816992,
-      "sha256": "1c3aa620f49e94ad2ba64a43e6086015f84532cf5e7f607805a1f80e52656306"
+      "archivo": "capa-1.78-windows.pck",
+      "tam": 17857612,
+      "sha256": "8584fa3fed7305295aa9df49b0d4c61bd2fd56dd4fed35fcef511ade3bfba27f"
     }
   }
 }
