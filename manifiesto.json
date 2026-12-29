@@ -1,17 +1,17 @@
 {
-  "version": "1.75",
+  "version": "1.76",
   "app_min": "0.9.1",
-  "notas": "Portada nueva con el emblema y personajes más grandes",
+  "notas": "Colaboración: Starbound",
   "capas": {
     "android": {
-      "archivo": "capa-1.75-android.pck",
-      "tam": 16247184,
-      "sha256": "fd65e80f4b9ade63f818a98cbe36cc471ce6f1c95eda536f39a618f7f53f922f"
+      "archivo": "capa-1.76-android.pck",
+      "tam": 16680800,
+      "sha256": "399129007e103e68b2b89a4323eeea9953c6e127e545f0f860cd06ccb848f608"
     },
     "windows": {
-      "archivo": "capa-1.75-windows.pck",
-      "tam": 16247184,
-      "sha256": "fd65e80f4b9ade63f818a98cbe36cc471ce6f1c95eda536f39a618f7f53f922f"
+      "archivo": "capa-1.76-windows.pck",
+      "tam": 16680800,
+      "sha256": "399129007e103e68b2b89a4323eeea9953c6e127e545f0f860cd06ccb848f608"
     }
   }
 }
