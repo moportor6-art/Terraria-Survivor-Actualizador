@@ -1,17 +1,17 @@
 {
-  "version": "1.78",
+  "version": "1.79",
   "app_min": "0.9.1",
-  "notas": "Logo y pantalla de carga",
+  "notas": "Auras y horda en varios núcleos",
   "capas": {
     "android": {
-      "archivo": "capa-1.78-android.pck",
-      "tam": 17857612,
-      "sha256": "8584fa3fed7305295aa9df49b0d4c61bd2fd56dd4fed35fcef511ade3bfba27f"
+      "archivo": "capa-1.79-android.pck",
+      "tam": 17875812,
+      "sha256": "47eb8ac6f5db3baa87641209d0633e8b422052ae9b6621345eb0f16635e588c6"
     },
     "windows": {
-      "archivo": "capa-1.78-windows.pck",
-      "tam": 17857612,
-      "sha256": "8584fa3fed7305295aa9df49b0d4c61bd2fd56dd4fed35fcef511ade3bfba27f"
+      "archivo": "capa-1.79-windows.pck",
+      "tam": 17875812,
+      "sha256": "47eb8ac6f5db3baa87641209d0633e8b422052ae9b6621345eb0f16635e588c6"
     }
   }
 }
