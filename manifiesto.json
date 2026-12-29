@@ -1,17 +1,17 @@
 {
-  "version": "1.72",
+  "version": "1.73",
   "app_min": "0.9.1",
-  "notas": "Arcanas al completo e invitados más parejos",
+  "notas": "Menús firmes: Escape vuelve a la pelea y nada salta al pulsar",
   "capas": {
     "android": {
-      "archivo": "capa-1.72-android.pck",
-      "tam": 15831452,
-      "sha256": "aa5df224c578d5281ae77a81db181516ef85338774c21c8808180c8325ea857b"
+      "archivo": "capa-1.73-android.pck",
+      "tam": 15838300,
+      "sha256": "8ba09af097de146ba947c9b62834afff2baca157cb92ed2fe2a0f6941d11fa45"
     },
     "windows": {
-      "archivo": "capa-1.72-windows.pck",
-      "tam": 15831452,
-      "sha256": "aa5df224c578d5281ae77a81db181516ef85338774c21c8808180c8325ea857b"
+      "archivo": "capa-1.73-windows.pck",
+      "tam": 15838300,
+      "sha256": "8ba09af097de146ba947c9b62834afff2baca157cb92ed2fe2a0f6941d11fa45"
     }
   }
 }
