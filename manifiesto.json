@@ -1,17 +1,17 @@
 {
-  "version": "1.90",
+  "version": "1.91",
   "app_min": "0.9.1",
-  "notas": "Cofres arreglados, control dinámico y mapas de Vampire solo con los suyos",
+  "notas": "Los mapas de Vampire, con su aspecto original",
   "capas": {
     "android": {
-      "archivo": "capa-1.90-android.pck",
-      "tam": 20019936,
-      "sha256": "48f3acda35c79cba0bcc2e2af881c804c636a31d5d8fe96032de79b194aa268e"
+      "archivo": "capa-1.91-android.pck",
+      "tam": 21649664,
+      "sha256": "722354cc0484c3e8ffe0a76f3cf1af75a78781b62e70726c53d89471ea25b77b"
     },
     "windows": {
-      "archivo": "capa-1.90-windows.pck",
-      "tam": 20019936,
-      "sha256": "48f3acda35c79cba0bcc2e2af881c804c636a31d5d8fe96032de79b194aa268e"
+      "archivo": "capa-1.91-windows.pck",
+      "tam": 21649664,
+      "sha256": "722354cc0484c3e8ffe0a76f3cf1af75a78781b62e70726c53d89471ea25b77b"
     }
   }
 }
