@@ -1,17 +1,17 @@
 {
-  "version": "1.97",
+  "version": "1.98",
   "app_min": "0.9.1",
-  "notas": "Velocidad x2 x4 x5, enemigos con más vida y proyectiles a su velocidad original",
+  "notas": "Enemigos mucho más duros",
   "capas": {
     "android": {
-      "archivo": "capa-1.97-android.pck",
-      "tam": 23766624,
-      "sha256": "77f79f19ca6cf588fafde4521c7dedb75b88bb979b60e6ecc6eeaa035275a3dd"
+      "archivo": "capa-1.98-android.pck",
+      "tam": 23766576,
+      "sha256": "17ee7034e3cb97eea051983c944bd508e3e88aba5849e8686e875ab44077d885"
     },
     "windows": {
-      "archivo": "capa-1.97-windows.pck",
-      "tam": 23766624,
-      "sha256": "77f79f19ca6cf588fafde4521c7dedb75b88bb979b60e6ecc6eeaa035275a3dd"
+      "archivo": "capa-1.98-windows.pck",
+      "tam": 23766576,
+      "sha256": "17ee7034e3cb97eea051983c944bd508e3e88aba5849e8686e875ab44077d885"
     }
   }
 }
