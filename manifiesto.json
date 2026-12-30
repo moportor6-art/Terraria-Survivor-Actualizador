@@ -1,17 +1,17 @@
 {
-  "version": "1.81",
+  "version": "1.82",
   "app_min": "0.9.1",
-  "notas": "Cofres de verdad y Thorium al día",
+  "notas": "Las armas de Vampire, con sus dibujos de verdad",
   "capas": {
     "android": {
-      "archivo": "capa-1.81-android.pck",
-      "tam": 19057344,
-      "sha256": "e22670b2338a772769ace3c898f0751bed7e706f94407e9f3064dc001091c3fe"
+      "archivo": "capa-1.82-android.pck",
+      "tam": 19458712,
+      "sha256": "9f6ccc56a7165e56769734b526cd727b38848c45c6d76b9be6cbd45f7d06e5af"
     },
     "windows": {
-      "archivo": "capa-1.81-windows.pck",
-      "tam": 19057344,
-      "sha256": "e22670b2338a772769ace3c898f0751bed7e706f94407e9f3064dc001091c3fe"
+      "archivo": "capa-1.82-windows.pck",
+      "tam": 19458712,
+      "sha256": "9f6ccc56a7165e56769734b526cd727b38848c45c6d76b9be6cbd45f7d06e5af"
     }
   }
 }
