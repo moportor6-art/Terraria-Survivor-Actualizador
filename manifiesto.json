@@ -1,17 +1,17 @@
 {
-  "version": "2.8",
+  "version": "2.9",
   "app_min": "0.9.1",
-  "notas": "Botón de pruebas para la Reina Sigma",
+  "notas": "Desbloquear a Sigma, y nada más",
   "capas": {
     "android": {
-      "archivo": "capa-2.8-android.pck",
-      "tam": 23868284,
-      "sha256": "a6bac8628e98135ecd463aad20274f0ec6b9718eb3af65d66eec55091f4baf88"
+      "archivo": "capa-2.9-android.pck",
+      "tam": 23868076,
+      "sha256": "fb8d6179e7a30dd281525fff83b33f7b141c7f5f1b422b4b65a570a4cce5766a"
     },
     "windows": {
-      "archivo": "capa-2.8-windows.pck",
-      "tam": 23868284,
-      "sha256": "a6bac8628e98135ecd463aad20274f0ec6b9718eb3af65d66eec55091f4baf88"
+      "archivo": "capa-2.9-windows.pck",
+      "tam": 23868076,
+      "sha256": "fb8d6179e7a30dd281525fff83b33f7b141c7f5f1b422b4b65a570a4cce5766a"
     }
   }
 }
