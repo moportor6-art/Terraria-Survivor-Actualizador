@@ -1,17 +1,17 @@
 {
-  "version": "1.80",
+  "version": "1.81",
   "app_min": "0.9.1",
-  "notas": "Cada invitado, como en su juego",
+  "notas": "Cofres de verdad y Thorium al día",
   "capas": {
     "android": {
-      "archivo": "capa-1.80-android.pck",
-      "tam": 17907376,
-      "sha256": "98306774ab92e362dbb769bcde7acd6e19662892ce17737c810ca86893396c16"
+      "archivo": "capa-1.81-android.pck",
+      "tam": 19057344,
+      "sha256": "e22670b2338a772769ace3c898f0751bed7e706f94407e9f3064dc001091c3fe"
     },
     "windows": {
-      "archivo": "capa-1.80-windows.pck",
-      "tam": 17907376,
-      "sha256": "98306774ab92e362dbb769bcde7acd6e19662892ce17737c810ca86893396c16"
+      "archivo": "capa-1.81-windows.pck",
+      "tam": 19057344,
+      "sha256": "e22670b2338a772769ace3c898f0751bed7e706f94407e9f3064dc001091c3fe"
     }
   }
 }
