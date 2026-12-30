@@ -1,17 +1,17 @@
 {
-  "version": "1.92",
+  "version": "1.93",
   "app_min": "0.9.1",
-  "notas": "Dos corazones en el suelo y reforja automática",
+  "notas": "Un solo sistema: todo pasa por los encantamientos",
   "capas": {
     "android": {
-      "archivo": "capa-1.92-android.pck",
-      "tam": 21650928,
-      "sha256": "53bc59c677ac05f912063f9275ec3b5d4ab0147e270f16b3b5b52306c845056e"
+      "archivo": "capa-1.93-android.pck",
+      "tam": 21648176,
+      "sha256": "051fc367d304e45c3315299dea7b28207c482934988f212dab93117c946cbf84"
     },
     "windows": {
-      "archivo": "capa-1.92-windows.pck",
-      "tam": 21650928,
-      "sha256": "53bc59c677ac05f912063f9275ec3b5d4ab0147e270f16b3b5b52306c845056e"
+      "archivo": "capa-1.93-windows.pck",
+      "tam": 21648176,
+      "sha256": "051fc367d304e45c3315299dea7b28207c482934988f212dab93117c946cbf84"
     }
   }
 }
