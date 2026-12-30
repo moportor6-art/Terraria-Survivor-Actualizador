@@ -1,17 +1,17 @@
 {
-  "version": "1.83",
+  "version": "1.84",
   "app_min": "0.9.1",
-  "notas": "Miang, Menya, Syuuto y los látigos, como en su juego",
+  "notas": "Fuera las formas hechas por código",
   "capas": {
     "android": {
-      "archivo": "capa-1.83-android.pck",
-      "tam": 19723888,
-      "sha256": "043012b328f7735e1fd7b248cf0620cbdb3932e1323c39a9cd624e3ec6a51e4a"
+      "archivo": "capa-1.84-android.pck",
+      "tam": 19879588,
+      "sha256": "797f73d804ba0c4ec40bf1b37b960ce3da11b4fd19e5bb3b9777ff4791609e37"
     },
     "windows": {
-      "archivo": "capa-1.83-windows.pck",
-      "tam": 19723888,
-      "sha256": "043012b328f7735e1fd7b248cf0620cbdb3932e1323c39a9cd624e3ec6a51e4a"
+      "archivo": "capa-1.84-windows.pck",
+      "tam": 19879588,
+      "sha256": "797f73d804ba0c4ec40bf1b37b960ce3da11b4fd19e5bb3b9777ff4791609e37"
     }
   }
 }
