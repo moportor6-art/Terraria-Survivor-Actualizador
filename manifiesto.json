@@ -1,17 +1,17 @@
 {
-  "version": "1.93",
+  "version": "1.94",
   "app_min": "0.9.1",
-  "notas": "Un solo sistema: todo pasa por los encantamientos",
+  "notas": "Minado automático en pruebas y menos mineral de los enemigos",
   "capas": {
     "android": {
-      "archivo": "capa-1.93-android.pck",
-      "tam": 21648176,
-      "sha256": "051fc367d304e45c3315299dea7b28207c482934988f212dab93117c946cbf84"
+      "archivo": "capa-1.94-android.pck",
+      "tam": 21649600,
+      "sha256": "2d205d5837f00bb67afbd49322cc02d9914be4d805c26b00f048c554ea577cc9"
     },
     "windows": {
-      "archivo": "capa-1.93-windows.pck",
-      "tam": 21648176,
-      "sha256": "051fc367d304e45c3315299dea7b28207c482934988f212dab93117c946cbf84"
+      "archivo": "capa-1.94-windows.pck",
+      "tam": 21649600,
+      "sha256": "2d205d5837f00bb67afbd49322cc02d9914be4d805c26b00f048c554ea577cc9"
     }
   }
 }
