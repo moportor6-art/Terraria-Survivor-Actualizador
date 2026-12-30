@@ -1,17 +1,17 @@
 {
-  "version": "1.85",
+  "version": "1.86",
   "app_min": "0.9.1",
-  "notas": "Las cuentas de Menya y el colmillo de Syuuto",
+  "notas": "Las cuentas de Menya atacan",
   "capas": {
     "android": {
-      "archivo": "capa-1.85-android.pck",
-      "tam": 19882024,
-      "sha256": "5484912d0866984247cf0737f6293a37ff947d1ea8ecd4b6f53fbcb715f322a2"
+      "archivo": "capa-1.86-android.pck",
+      "tam": 19882968,
+      "sha256": "19ef52a46c9b6cd012e500eae7afcf9e3a9e0934d339391a6368aaa63614941c"
     },
     "windows": {
-      "archivo": "capa-1.85-windows.pck",
-      "tam": 19882024,
-      "sha256": "5484912d0866984247cf0737f6293a37ff947d1ea8ecd4b6f53fbcb715f322a2"
+      "archivo": "capa-1.86-windows.pck",
+      "tam": 19882968,
+      "sha256": "19ef52a46c9b6cd012e500eae7afcf9e3a9e0934d339391a6368aaa63614941c"
     }
   }
 }
