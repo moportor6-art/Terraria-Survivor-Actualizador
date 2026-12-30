@@ -1,17 +1,17 @@
 {
-  "version": "2.4",
+  "version": "2.5",
   "app_min": "0.9.1",
-  "notas": "Pesadilla, más dura con los enemigos normales",
+  "notas": "Cada mapa, sus enemigos",
   "capas": {
     "android": {
-      "archivo": "capa-2.4-android.pck",
-      "tam": 23773208,
-      "sha256": "fc8185b382fcd6b572f9aa05051f04a3744db6b4a6949e7e4f9065abb4eb58ec"
+      "archivo": "capa-2.5-android.pck",
+      "tam": 23863244,
+      "sha256": "f1a71c05a4ee9418852dd8573984859dda71f7b175108e7f91d816d555496df2"
     },
     "windows": {
-      "archivo": "capa-2.4-windows.pck",
-      "tam": 23773208,
-      "sha256": "fc8185b382fcd6b572f9aa05051f04a3744db6b4a6949e7e4f9065abb4eb58ec"
+      "archivo": "capa-2.5-windows.pck",
+      "tam": 23863244,
+      "sha256": "f1a71c05a4ee9418852dd8573984859dda71f7b175108e7f91d816d555496df2"
     }
   }
 }
