@@ -1,17 +1,17 @@
 {
-  "version": "2.9",
+  "version": "3.0",
   "app_min": "0.9.1",
-  "notas": "Desbloquear a Sigma, y nada más",
+  "notas": "Aves con misiles y la reina minera",
   "capas": {
     "android": {
-      "archivo": "capa-2.9-android.pck",
-      "tam": 23868076,
-      "sha256": "fb8d6179e7a30dd281525fff83b33f7b141c7f5f1b422b4b65a570a4cce5766a"
+      "archivo": "capa-3.0-android.pck",
+      "tam": 23873400,
+      "sha256": "d174f533d1f27fd4a339cbbcdd774e16ef49c76c73afa4d77fe8c61e49e659a7"
     },
     "windows": {
-      "archivo": "capa-2.9-windows.pck",
-      "tam": 23868076,
-      "sha256": "fb8d6179e7a30dd281525fff83b33f7b141c7f5f1b422b4b65a570a4cce5766a"
+      "archivo": "capa-3.0-windows.pck",
+      "tam": 23873400,
+      "sha256": "d174f533d1f27fd4a339cbbcdd774e16ef49c76c73afa4d77fe8c61e49e659a7"
     }
   }
 }
