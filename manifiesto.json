@@ -1,17 +1,17 @@
 {
-  "version": "1.98",
+  "version": "1.99",
   "app_min": "0.9.1",
-  "notas": "Enemigos mucho más duros",
+  "notas": "Minado automático al instante y enemigos normales más duros",
   "capas": {
     "android": {
-      "archivo": "capa-1.98-android.pck",
-      "tam": 23766576,
-      "sha256": "17ee7034e3cb97eea051983c944bd508e3e88aba5849e8686e875ab44077d885"
+      "archivo": "capa-1.99-android.pck",
+      "tam": 23767136,
+      "sha256": "b4a8e019865e1f4cb25dc8e742371b29d11716c11bae5124bb4534ee73bcb591"
     },
     "windows": {
-      "archivo": "capa-1.98-windows.pck",
-      "tam": 23766576,
-      "sha256": "17ee7034e3cb97eea051983c944bd508e3e88aba5849e8686e875ab44077d885"
+      "archivo": "capa-1.99-windows.pck",
+      "tam": 23767136,
+      "sha256": "b4a8e019865e1f4cb25dc8e742371b29d11716c11bae5124bb4534ee73bcb591"
     }
   }
 }
