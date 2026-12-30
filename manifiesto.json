@@ -1,17 +1,17 @@
 {
-  "version": "2.5",
+  "version": "2.6",
   "app_min": "0.9.1",
-  "notas": "Cada mapa, sus enemigos",
+  "notas": "Los tres mundos a la vez",
   "capas": {
     "android": {
-      "archivo": "capa-2.5-android.pck",
-      "tam": 23863244,
-      "sha256": "f1a71c05a4ee9418852dd8573984859dda71f7b175108e7f91d816d555496df2"
+      "archivo": "capa-2.6-android.pck",
+      "tam": 23864492,
+      "sha256": "6216fc0ea269ba931d6add5dbcd27c26b4d9952348c6d45350f45d1a39394303"
     },
     "windows": {
-      "archivo": "capa-2.5-windows.pck",
-      "tam": 23863244,
-      "sha256": "f1a71c05a4ee9418852dd8573984859dda71f7b175108e7f91d816d555496df2"
+      "archivo": "capa-2.6-windows.pck",
+      "tam": 23864492,
+      "sha256": "6216fc0ea269ba931d6add5dbcd27c26b4d9952348c6d45350f45d1a39394303"
     }
   }
 }
