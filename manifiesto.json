@@ -1,17 +1,17 @@
 {
-  "version": "2.3",
+  "version": "2.4",
   "app_min": "0.9.1",
-  "notas": "Enemigos normales algo más blandos",
+  "notas": "Pesadilla, más dura con los enemigos normales",
   "capas": {
     "android": {
-      "archivo": "capa-2.3-android.pck",
-      "tam": 23773192,
-      "sha256": "46bef784dbedefc3e8a17df982d1bb3be7d22596fdc79b2c4f8a353c7da967a8"
+      "archivo": "capa-2.4-android.pck",
+      "tam": 23773208,
+      "sha256": "fc8185b382fcd6b572f9aa05051f04a3744db6b4a6949e7e4f9065abb4eb58ec"
     },
     "windows": {
-      "archivo": "capa-2.3-windows.pck",
-      "tam": 23773192,
-      "sha256": "46bef784dbedefc3e8a17df982d1bb3be7d22596fdc79b2c4f8a353c7da967a8"
+      "archivo": "capa-2.4-windows.pck",
+      "tam": 23773208,
+      "sha256": "fc8185b382fcd6b572f9aa05051f04a3744db6b4a6949e7e4f9065abb4eb58ec"
     }
   }
 }
