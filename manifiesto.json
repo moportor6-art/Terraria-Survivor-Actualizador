@@ -1,17 +1,17 @@
 {
-  "version": "1.87",
+  "version": "1.88",
   "app_min": "0.9.1",
-  "notas": "Catorce armas que funcionaban distinto a su juego",
+  "notas": "Fiebre del oro",
   "capas": {
     "android": {
-      "archivo": "capa-1.87-android.pck",
-      "tam": 19941412,
-      "sha256": "637ace849a29788d1442011f698072b41d3460cc43804c8e49c86bcc9c12b335"
+      "archivo": "capa-1.88-android.pck",
+      "tam": 19967688,
+      "sha256": "bd729ed93840f657d187a2e8f0acdc1571d91aa5a989441a2df0dc936047ba54"
     },
     "windows": {
-      "archivo": "capa-1.87-windows.pck",
-      "tam": 19941412,
-      "sha256": "637ace849a29788d1442011f698072b41d3460cc43804c8e49c86bcc9c12b335"
+      "archivo": "capa-1.88-windows.pck",
+      "tam": 19967688,
+      "sha256": "bd729ed93840f657d187a2e8f0acdc1571d91aa5a989441a2df0dc936047ba54"
     }
   }
 }
