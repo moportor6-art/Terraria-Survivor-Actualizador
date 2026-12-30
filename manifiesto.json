@@ -1,17 +1,17 @@
 {
-  "version": "2.7",
+  "version": "2.8",
   "app_min": "0.9.1",
-  "notas": "La espada de la Reina Sigma, de verdad",
+  "notas": "Botón de pruebas para la Reina Sigma",
   "capas": {
     "android": {
-      "archivo": "capa-2.7-android.pck",
-      "tam": 23866876,
-      "sha256": "70eb440fb60685f94acaae522e7f39f832e83daa1f6663213f5b431a3cc0b9d7"
+      "archivo": "capa-2.8-android.pck",
+      "tam": 23868284,
+      "sha256": "a6bac8628e98135ecd463aad20274f0ec6b9718eb3af65d66eec55091f4baf88"
     },
     "windows": {
-      "archivo": "capa-2.7-windows.pck",
-      "tam": 23866876,
-      "sha256": "70eb440fb60685f94acaae522e7f39f832e83daa1f6663213f5b431a3cc0b9d7"
+      "archivo": "capa-2.8-windows.pck",
+      "tam": 23868284,
+      "sha256": "a6bac8628e98135ecd463aad20274f0ec6b9718eb3af65d66eec55091f4baf88"
     }
   }
 }
