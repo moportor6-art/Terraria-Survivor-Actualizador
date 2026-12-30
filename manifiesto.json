@@ -1,17 +1,17 @@
 {
-  "version": "1.94",
+  "version": "1.95",
   "app_min": "0.9.1",
-  "notas": "Minado automático en pruebas y menos mineral de los enemigos",
+  "notas": "La ventana de Opciones ya no cambia de tamaño",
   "capas": {
     "android": {
-      "archivo": "capa-1.94-android.pck",
-      "tam": 21649600,
-      "sha256": "2d205d5837f00bb67afbd49322cc02d9914be4d805c26b00f048c554ea577cc9"
+      "archivo": "capa-1.95-android.pck",
+      "tam": 21649680,
+      "sha256": "afae96c263f28b8243638c2f30a5538e7689cf30343547097086c394c2721c3e"
     },
     "windows": {
-      "archivo": "capa-1.94-windows.pck",
-      "tam": 21649600,
-      "sha256": "2d205d5837f00bb67afbd49322cc02d9914be4d805c26b00f048c554ea577cc9"
+      "archivo": "capa-1.95-windows.pck",
+      "tam": 21649680,
+      "sha256": "afae96c263f28b8243638c2f30a5538e7689cf30343547097086c394c2721c3e"
     }
   }
 }
