@@ -1,17 +1,17 @@
 {
-  "version": "1.99",
+  "version": "2.0",
   "app_min": "0.9.1",
-  "notas": "Minado automático al instante y enemigos normales más duros",
+  "notas": "Enemigos normales que pegan más, y curas con límite",
   "capas": {
     "android": {
-      "archivo": "capa-1.99-android.pck",
-      "tam": 23767136,
-      "sha256": "b4a8e019865e1f4cb25dc8e742371b29d11716c11bae5124bb4534ee73bcb591"
+      "archivo": "capa-2.0-android.pck",
+      "tam": 23767712,
+      "sha256": "ead7f413d3157e4954f014f9351c88afe9455b8e3a455896d434c7cb90c384c7"
     },
     "windows": {
-      "archivo": "capa-1.99-windows.pck",
-      "tam": 23767136,
-      "sha256": "b4a8e019865e1f4cb25dc8e742371b29d11716c11bae5124bb4534ee73bcb591"
+      "archivo": "capa-2.0-windows.pck",
+      "tam": 23767712,
+      "sha256": "ead7f413d3157e4954f014f9351c88afe9455b8e3a455896d434c7cb90c384c7"
     }
   }
 }
