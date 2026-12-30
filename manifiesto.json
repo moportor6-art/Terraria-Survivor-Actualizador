@@ -1,17 +1,17 @@
 {
-  "version": "1.82",
+  "version": "1.83",
   "app_min": "0.9.1",
-  "notas": "Las armas de Vampire, con sus dibujos de verdad",
+  "notas": "Miang, Menya, Syuuto y los látigos, como en su juego",
   "capas": {
     "android": {
-      "archivo": "capa-1.82-android.pck",
-      "tam": 19458712,
-      "sha256": "9f6ccc56a7165e56769734b526cd727b38848c45c6d76b9be6cbd45f7d06e5af"
+      "archivo": "capa-1.83-android.pck",
+      "tam": 19723888,
+      "sha256": "043012b328f7735e1fd7b248cf0620cbdb3932e1323c39a9cd624e3ec6a51e4a"
     },
     "windows": {
-      "archivo": "capa-1.82-windows.pck",
-      "tam": 19458712,
-      "sha256": "9f6ccc56a7165e56769734b526cd727b38848c45c6d76b9be6cbd45f7d06e5af"
+      "archivo": "capa-1.83-windows.pck",
+      "tam": 19723888,
+      "sha256": "043012b328f7735e1fd7b248cf0620cbdb3932e1323c39a9cd624e3ec6a51e4a"
     }
   }
 }
