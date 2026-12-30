@@ -1,17 +1,17 @@
 {
-  "version": "1.96",
+  "version": "1.97",
   "app_min": "0.9.1",
-  "notas": "Rompelímites, y Moonspell y Foscari con su aspecto original",
+  "notas": "Velocidad x2 x4 x5, enemigos con más vida y proyectiles a su velocidad original",
   "capas": {
     "android": {
-      "archivo": "capa-1.96-android.pck",
-      "tam": 23763012,
-      "sha256": "fd21af6c0e53bac12ac50a4dd3ba910c3a65787c3a4770ef0bb8ee63977b65ba"
+      "archivo": "capa-1.97-android.pck",
+      "tam": 23766624,
+      "sha256": "77f79f19ca6cf588fafde4521c7dedb75b88bb979b60e6ecc6eeaa035275a3dd"
     },
     "windows": {
-      "archivo": "capa-1.96-windows.pck",
-      "tam": 23763012,
-      "sha256": "fd21af6c0e53bac12ac50a4dd3ba910c3a65787c3a4770ef0bb8ee63977b65ba"
+      "archivo": "capa-1.97-windows.pck",
+      "tam": 23766624,
+      "sha256": "77f79f19ca6cf588fafde4521c7dedb75b88bb979b60e6ecc6eeaa035275a3dd"
     }
   }
 }
