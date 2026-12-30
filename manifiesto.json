@@ -1,17 +1,17 @@
 {
-  "version": "1.89",
+  "version": "1.90",
   "app_min": "0.9.1",
-  "notas": "Mapas más parejos y trece armas como en su juego",
+  "notas": "Cofres arreglados, control dinámico y mapas de Vampire solo con los suyos",
   "capas": {
     "android": {
-      "archivo": "capa-1.89-android.pck",
-      "tam": 19977172,
-      "sha256": "593da504b6c1dc243b9fd05bdc836c6cc0cc43dcf7666e8b19e01c0bd7311664"
+      "archivo": "capa-1.90-android.pck",
+      "tam": 20019936,
+      "sha256": "48f3acda35c79cba0bcc2e2af881c804c636a31d5d8fe96032de79b194aa268e"
     },
     "windows": {
-      "archivo": "capa-1.89-windows.pck",
-      "tam": 19977172,
-      "sha256": "593da504b6c1dc243b9fd05bdc836c6cc0cc43dcf7666e8b19e01c0bd7311664"
+      "archivo": "capa-1.90-windows.pck",
+      "tam": 20019936,
+      "sha256": "48f3acda35c79cba0bcc2e2af881c804c636a31d5d8fe96032de79b194aa268e"
     }
   }
 }
