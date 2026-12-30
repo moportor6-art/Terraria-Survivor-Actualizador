@@ -1,17 +1,17 @@
 {
-  "version": "1.91",
+  "version": "1.92",
   "app_min": "0.9.1",
-  "notas": "Los mapas de Vampire, con su aspecto original",
+  "notas": "Dos corazones en el suelo y reforja automática",
   "capas": {
     "android": {
-      "archivo": "capa-1.91-android.pck",
-      "tam": 21649664,
-      "sha256": "722354cc0484c3e8ffe0a76f3cf1af75a78781b62e70726c53d89471ea25b77b"
+      "archivo": "capa-1.92-android.pck",
+      "tam": 21650928,
+      "sha256": "53bc59c677ac05f912063f9275ec3b5d4ab0147e270f16b3b5b52306c845056e"
     },
     "windows": {
-      "archivo": "capa-1.91-windows.pck",
-      "tam": 21649664,
-      "sha256": "722354cc0484c3e8ffe0a76f3cf1af75a78781b62e70726c53d89471ea25b77b"
+      "archivo": "capa-1.92-windows.pck",
+      "tam": 21650928,
+      "sha256": "53bc59c677ac05f912063f9275ec3b5d4ab0147e270f16b3b5b52306c845056e"
     }
   }
 }
