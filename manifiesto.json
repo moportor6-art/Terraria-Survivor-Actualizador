@@ -1,17 +1,17 @@
 {
-  "version": "1.86",
+  "version": "1.87",
   "app_min": "0.9.1",
-  "notas": "Las cuentas de Menya atacan",
+  "notas": "Catorce armas que funcionaban distinto a su juego",
   "capas": {
     "android": {
-      "archivo": "capa-1.86-android.pck",
-      "tam": 19882968,
-      "sha256": "19ef52a46c9b6cd012e500eae7afcf9e3a9e0934d339391a6368aaa63614941c"
+      "archivo": "capa-1.87-android.pck",
+      "tam": 19941412,
+      "sha256": "637ace849a29788d1442011f698072b41d3460cc43804c8e49c86bcc9c12b335"
     },
     "windows": {
-      "archivo": "capa-1.86-windows.pck",
-      "tam": 19882968,
-      "sha256": "19ef52a46c9b6cd012e500eae7afcf9e3a9e0934d339391a6368aaa63614941c"
+      "archivo": "capa-1.87-windows.pck",
+      "tam": 19941412,
+      "sha256": "637ace849a29788d1442011f698072b41d3460cc43804c8e49c86bcc9c12b335"
     }
   }
 }
