@@ -1,17 +1,17 @@
 {
-  "version": "2.6",
+  "version": "2.7",
   "app_min": "0.9.1",
-  "notas": "Los tres mundos a la vez",
+  "notas": "La espada de la Reina Sigma, de verdad",
   "capas": {
     "android": {
-      "archivo": "capa-2.6-android.pck",
-      "tam": 23864492,
-      "sha256": "6216fc0ea269ba931d6add5dbcd27c26b4d9952348c6d45350f45d1a39394303"
+      "archivo": "capa-2.7-android.pck",
+      "tam": 23866876,
+      "sha256": "70eb440fb60685f94acaae522e7f39f832e83daa1f6663213f5b431a3cc0b9d7"
     },
     "windows": {
-      "archivo": "capa-2.6-windows.pck",
-      "tam": 23864492,
-      "sha256": "6216fc0ea269ba931d6add5dbcd27c26b4d9952348c6d45350f45d1a39394303"
+      "archivo": "capa-2.7-windows.pck",
+      "tam": 23866876,
+      "sha256": "70eb440fb60685f94acaae522e7f39f832e83daa1f6663213f5b431a3cc0b9d7"
     }
   }
 }
