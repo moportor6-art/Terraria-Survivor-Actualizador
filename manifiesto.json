@@ -1,17 +1,17 @@
 {
-  "version": "2.0",
+  "version": "2.1",
   "app_min": "0.9.1",
-  "notas": "Enemigos normales que pegan más, y curas con límite",
+  "notas": "Más proyectiles al evolucionar, y Hellfire como en su juego",
   "capas": {
     "android": {
-      "archivo": "capa-2.0-android.pck",
-      "tam": 23767712,
-      "sha256": "ead7f413d3157e4954f014f9351c88afe9455b8e3a455896d434c7cb90c384c7"
+      "archivo": "capa-2.1-android.pck",
+      "tam": 23772120,
+      "sha256": "3c51d8ec34ceaa72ac87c0de50d4c97b038d3688463aee2f27bcd3606154225e"
     },
     "windows": {
-      "archivo": "capa-2.0-windows.pck",
-      "tam": 23767712,
-      "sha256": "ead7f413d3157e4954f014f9351c88afe9455b8e3a455896d434c7cb90c384c7"
+      "archivo": "capa-2.1-windows.pck",
+      "tam": 23772120,
+      "sha256": "3c51d8ec34ceaa72ac87c0de50d4c97b038d3688463aee2f27bcd3606154225e"
     }
   }
 }
