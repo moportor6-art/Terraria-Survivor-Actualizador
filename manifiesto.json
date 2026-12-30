@@ -1,17 +1,17 @@
 {
-  "version": "1.88",
+  "version": "1.89",
   "app_min": "0.9.1",
-  "notas": "Fiebre del oro",
+  "notas": "Mapas más parejos y trece armas como en su juego",
   "capas": {
     "android": {
-      "archivo": "capa-1.88-android.pck",
-      "tam": 19967688,
-      "sha256": "bd729ed93840f657d187a2e8f0acdc1571d91aa5a989441a2df0dc936047ba54"
+      "archivo": "capa-1.89-android.pck",
+      "tam": 19977172,
+      "sha256": "593da504b6c1dc243b9fd05bdc836c6cc0cc43dcf7666e8b19e01c0bd7311664"
     },
     "windows": {
-      "archivo": "capa-1.88-windows.pck",
-      "tam": 19967688,
-      "sha256": "bd729ed93840f657d187a2e8f0acdc1571d91aa5a989441a2df0dc936047ba54"
+      "archivo": "capa-1.89-windows.pck",
+      "tam": 19977172,
+      "sha256": "593da504b6c1dc243b9fd05bdc836c6cc0cc43dcf7666e8b19e01c0bd7311664"
     }
   }
 }
