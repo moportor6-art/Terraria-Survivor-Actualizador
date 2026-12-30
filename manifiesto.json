@@ -1,17 +1,17 @@
 {
-  "version": "1.95",
+  "version": "1.96",
   "app_min": "0.9.1",
-  "notas": "La ventana de Opciones ya no cambia de tamaño",
+  "notas": "Rompelímites, y Moonspell y Foscari con su aspecto original",
   "capas": {
     "android": {
-      "archivo": "capa-1.95-android.pck",
-      "tam": 21649680,
-      "sha256": "afae96c263f28b8243638c2f30a5538e7689cf30343547097086c394c2721c3e"
+      "archivo": "capa-1.96-android.pck",
+      "tam": 23763012,
+      "sha256": "fd21af6c0e53bac12ac50a4dd3ba910c3a65787c3a4770ef0bb8ee63977b65ba"
     },
     "windows": {
-      "archivo": "capa-1.95-windows.pck",
-      "tam": 21649680,
-      "sha256": "afae96c263f28b8243638c2f30a5538e7689cf30343547097086c394c2721c3e"
+      "archivo": "capa-1.96-windows.pck",
+      "tam": 23763012,
+      "sha256": "fd21af6c0e53bac12ac50a4dd3ba910c3a65787c3a4770ef0bb8ee63977b65ba"
     }
   }
 }
