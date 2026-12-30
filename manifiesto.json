@@ -1,17 +1,17 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "app_min": "0.9.1",
-  "notas": "Más proyectiles al evolucionar, y Hellfire como en su juego",
+  "notas": "El principio ya no se aguanta de pie",
   "capas": {
     "android": {
-      "archivo": "capa-2.1-android.pck",
-      "tam": 23772120,
-      "sha256": "3c51d8ec34ceaa72ac87c0de50d4c97b038d3688463aee2f27bcd3606154225e"
+      "archivo": "capa-2.2-android.pck",
+      "tam": 23773064,
+      "sha256": "2a985971ae07b2bf58b01b432d3ac34308b2f12240f7853a99cba9f6d473363c"
     },
     "windows": {
-      "archivo": "capa-2.1-windows.pck",
-      "tam": 23772120,
-      "sha256": "3c51d8ec34ceaa72ac87c0de50d4c97b038d3688463aee2f27bcd3606154225e"
+      "archivo": "capa-2.2-windows.pck",
+      "tam": 23773064,
+      "sha256": "2a985971ae07b2bf58b01b432d3ac34308b2f12240f7853a99cba9f6d473363c"
     }
   }
 }
