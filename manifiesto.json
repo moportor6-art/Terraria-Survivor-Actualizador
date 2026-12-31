@@ -1,17 +1,17 @@
 {
-  "version": "3.22",
+  "version": "3.22.1",
   "app_min": "0.9.1",
-  "notas": "Secrets of the Shadows",
+  "notas": "Música de los mods y actualizaciones más ligeras",
   "capas": {
     "android": {
-      "archivo": "capa-3.22-android.pck",
-      "tam": 75831036,
-      "sha256": "5798e95569900a3551a7e838e9dd85c786b9d4245b40206ce8e19cd1a19f5814"
+      "archivo": "capa-3.22.1-android.pck",
+      "tam": 29352492,
+      "sha256": "114b4d1668ab29716dd6ab535be26887e6231cee6912fd653af78f3d51b14eb5"
     },
     "windows": {
-      "archivo": "capa-3.22-windows.pck",
-      "tam": 75831036,
-      "sha256": "5798e95569900a3551a7e838e9dd85c786b9d4245b40206ce8e19cd1a19f5814"
+      "archivo": "capa-3.22.1-windows.pck",
+      "tam": 29352492,
+      "sha256": "114b4d1668ab29716dd6ab535be26887e6231cee6912fd653af78f3d51b14eb5"
     }
   }
 }
