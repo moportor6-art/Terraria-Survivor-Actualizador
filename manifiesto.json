@@ -1,17 +1,17 @@
 {
-  "version": "3.3.1",
+  "version": "3.4",
   "app_min": "0.9.1",
-  "notas": "Experiencia original",
+  "notas": "Normal se juega como Vampire Survivors",
   "capas": {
     "android": {
-      "archivo": "capa-3.3.1-android.pck",
-      "tam": 23941176,
-      "sha256": "cdfbfcae5d9cfa308e41d4ac33f21fa4a26f18337fab65cae78bfb56c0bcf77c"
+      "archivo": "capa-3.4-android.pck",
+      "tam": 23942552,
+      "sha256": "ac174b81afaffc43683db463d6bfb8a07cd368f0236b7d5fd2727c729e72cdf6"
     },
     "windows": {
-      "archivo": "capa-3.3.1-windows.pck",
-      "tam": 23941176,
-      "sha256": "cdfbfcae5d9cfa308e41d4ac33f21fa4a26f18337fab65cae78bfb56c0bcf77c"
+      "archivo": "capa-3.4-windows.pck",
+      "tam": 23942552,
+      "sha256": "ac174b81afaffc43683db463d6bfb8a07cd368f0236b7d5fd2727c729e72cdf6"
     }
   }
 }
