@@ -1,17 +1,17 @@
 {
-  "version": "3.19",
+  "version": "3.20",
   "app_min": "0.9.1",
-  "notas": "Armas de Fargo",
+  "notas": "Mod of Redemption",
   "capas": {
     "android": {
-      "archivo": "capa-3.19-android.pck",
-      "tam": 38591812,
-      "sha256": "ecb74139ba130b147fde369395ab0f19dd0f2e873daa4cd78196b98a04e8526e"
+      "archivo": "capa-3.20-android.pck",
+      "tam": 50658188,
+      "sha256": "17236716afd037e855b618cf687f7c7f407e4852bdfe4da0b47b0f91ed45ddbe"
     },
     "windows": {
-      "archivo": "capa-3.19-windows.pck",
-      "tam": 38591812,
-      "sha256": "ecb74139ba130b147fde369395ab0f19dd0f2e873daa4cd78196b98a04e8526e"
+      "archivo": "capa-3.20-windows.pck",
+      "tam": 50658188,
+      "sha256": "17236716afd037e855b618cf687f7c7f407e4852bdfe4da0b47b0f91ed45ddbe"
     }
   }
 }
