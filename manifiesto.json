@@ -1,17 +1,17 @@
 {
-  "version": "3.34",
+  "version": "3.35",
   "app_min": "0.9.1",
-  "notas": "Armas de Vampire más fieles a la vista",
+  "notas": "El árbol de mejoras, en panal",
   "capas": {
     "android": {
-      "archivo": "capa-3.34-android.pck",
-      "tam": 30592428,
-      "sha256": "7692c5bfce6f0bc70f874386fdc6c2fcfd87d9c0e8b3f5220fbf4881d29754fa"
+      "archivo": "capa-3.35-android.pck",
+      "tam": 31320248,
+      "sha256": "57895a00b2ba7a9793533e65a586545cb61eb2458f209062058e5fcce236e9a5"
     },
     "windows": {
-      "archivo": "capa-3.34-windows.pck",
-      "tam": 30592428,
-      "sha256": "7692c5bfce6f0bc70f874386fdc6c2fcfd87d9c0e8b3f5220fbf4881d29754fa"
+      "archivo": "capa-3.35-windows.pck",
+      "tam": 31320248,
+      "sha256": "57895a00b2ba7a9793533e65a586545cb61eb2458f209062058e5fcce236e9a5"
     }
   }
 }
