@@ -1,17 +1,17 @@
 {
-  "version": "3.10",
+  "version": "3.11",
   "app_min": "0.9.1",
-  "notas": "Cofres, retroceso y mercader",
+  "notas": "Enemigos originales en mas mapas",
   "capas": {
     "android": {
-      "archivo": "capa-3.10-android.pck",
-      "tam": 23960660,
-      "sha256": "72575d21a8a8abd0c610eef87bf1bdc792714580bdb226d841efd104f27f701c"
+      "archivo": "capa-3.11-android.pck",
+      "tam": 26331084,
+      "sha256": "ccc8556f098d666eeef5f9ad5c93171aee5d673dbd20b9f81604b189e9a77837"
     },
     "windows": {
-      "archivo": "capa-3.10-windows.pck",
-      "tam": 23960660,
-      "sha256": "72575d21a8a8abd0c610eef87bf1bdc792714580bdb226d841efd104f27f701c"
+      "archivo": "capa-3.11-windows.pck",
+      "tam": 26331084,
+      "sha256": "ccc8556f098d666eeef5f9ad5c93171aee5d673dbd20b9f81604b189e9a77837"
     }
   }
 }
