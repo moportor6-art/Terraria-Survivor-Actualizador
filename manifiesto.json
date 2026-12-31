@@ -1,17 +1,17 @@
 {
-  "version": "3.1",
+  "version": "3.2",
   "app_min": "0.9.1",
-  "notas": "Normal como en Vampire Survivors",
+  "notas": "Terraria y Starbound con la curva original",
   "capas": {
     "android": {
-      "archivo": "capa-3.1-android.pck",
-      "tam": 23918972,
-      "sha256": "5d8367ef2ab64d3e1802f8803649d94262f2a08553d24d40bc9131327c133a67"
+      "archivo": "capa-3.2-android.pck",
+      "tam": 23939144,
+      "sha256": "cc4dd46e911afc08465303049c92603f856a929333f108afd2ae205d2ba5a677"
     },
     "windows": {
-      "archivo": "capa-3.1-windows.pck",
-      "tam": 23918972,
-      "sha256": "5d8367ef2ab64d3e1802f8803649d94262f2a08553d24d40bc9131327c133a67"
+      "archivo": "capa-3.2-windows.pck",
+      "tam": 23939144,
+      "sha256": "cc4dd46e911afc08465303049c92603f856a929333f108afd2ae205d2ba5a677"
     }
   }
 }
