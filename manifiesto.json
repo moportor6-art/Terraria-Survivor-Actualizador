@@ -1,17 +1,17 @@
 {
-  "version": "3.13",
+  "version": "3.13.1",
   "app_min": "0.9.1",
-  "notas": "Modo Aventuras",
+  "notas": "Plantera como estaba",
   "capas": {
     "android": {
-      "archivo": "capa-3.13-android.pck",
-      "tam": 26374220,
-      "sha256": "943385b6a935faaad872ea4a355b18d65bdd504e01340f3eede6abcf49f7a089"
+      "archivo": "capa-3.13.1-android.pck",
+      "tam": 26374364,
+      "sha256": "c8b022c57402cef5a0eda745ba3b1d030849415e13a8c82fa658e2b84360eda2"
     },
     "windows": {
-      "archivo": "capa-3.13-windows.pck",
-      "tam": 26374220,
-      "sha256": "943385b6a935faaad872ea4a355b18d65bdd504e01340f3eede6abcf49f7a089"
+      "archivo": "capa-3.13.1-windows.pck",
+      "tam": 26374364,
+      "sha256": "c8b022c57402cef5a0eda745ba3b1d030849415e13a8c82fa658e2b84360eda2"
     }
   }
 }
