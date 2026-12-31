@@ -1,17 +1,17 @@
 {
-  "version": "3.6",
+  "version": "3.7",
   "app_min": "0.9.1",
-  "notas": "Alfas y jefes plantan cara",
+  "notas": "Oleadas originales en más mapas",
   "capas": {
     "android": {
-      "archivo": "capa-3.6-android.pck",
-      "tam": 23944824,
-      "sha256": "7b28a92d53b178f00a146fda3ff3e9d28571a8025a7b86b04d7030dc32377290"
+      "archivo": "capa-3.7-android.pck",
+      "tam": 23948040,
+      "sha256": "3151ae9432820c966be2db712dd7f923fc84418fb1d9537e10ec773ff5f31818"
     },
     "windows": {
-      "archivo": "capa-3.6-windows.pck",
-      "tam": 23944824,
-      "sha256": "7b28a92d53b178f00a146fda3ff3e9d28571a8025a7b86b04d7030dc32377290"
+      "archivo": "capa-3.7-windows.pck",
+      "tam": 23948040,
+      "sha256": "3151ae9432820c966be2db712dd7f923fc84418fb1d9537e10ec773ff5f31818"
     }
   }
 }
