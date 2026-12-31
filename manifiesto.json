@@ -1,17 +1,17 @@
 {
-  "version": "3.36",
+  "version": "3.37",
   "app_min": "0.9.1",
-  "notas": "El botón de velocidad, siempre a la vista",
+  "notas": "El botón de velocidad, debajo de la lupa",
   "capas": {
     "android": {
-      "archivo": "capa-3.36-android.pck",
-      "tam": 31320456,
-      "sha256": "b8270ee8edf64a8b11303e8c715ed97dd63c8e812a948f02ab344e64c0dbe05f"
+      "archivo": "capa-3.37-android.pck",
+      "tam": 31320728,
+      "sha256": "d7b55b3b9c8c04c05a28b4b4b784ca9eab2108b276444744ebedd74f4ea585fe"
     },
     "windows": {
-      "archivo": "capa-3.36-windows.pck",
-      "tam": 31320456,
-      "sha256": "b8270ee8edf64a8b11303e8c715ed97dd63c8e812a948f02ab344e64c0dbe05f"
+      "archivo": "capa-3.37-windows.pck",
+      "tam": 31320728,
+      "sha256": "d7b55b3b9c8c04c05a28b4b4b784ca9eab2108b276444744ebedd74f4ea585fe"
     }
   }
 }
