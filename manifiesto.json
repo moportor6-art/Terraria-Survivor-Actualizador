@@ -1,17 +1,17 @@
 {
-  "version": "3.13.2",
+  "version": "3.14",
   "app_min": "0.9.1",
-  "notas": "Enemigos de Aventuras",
+  "notas": "Ataudes en las Aventuras",
   "capas": {
     "android": {
-      "archivo": "capa-3.13.2-android.pck",
-      "tam": 26393928,
-      "sha256": "fee964a9dd749e5368673bfe93237f263457d802b6d3db8ccf11642868740b65"
+      "archivo": "capa-3.14-android.pck",
+      "tam": 26395096,
+      "sha256": "94a9a94b019f261ec7aa9c1966929d26486f26ced0f53f04f117b3e625cc89cf"
     },
     "windows": {
-      "archivo": "capa-3.13.2-windows.pck",
-      "tam": 26393928,
-      "sha256": "fee964a9dd749e5368673bfe93237f263457d802b6d3db8ccf11642868740b65"
+      "archivo": "capa-3.14-windows.pck",
+      "tam": 26395096,
+      "sha256": "94a9a94b019f261ec7aa9c1966929d26486f26ced0f53f04f117b3e625cc89cf"
     }
   }
 }
