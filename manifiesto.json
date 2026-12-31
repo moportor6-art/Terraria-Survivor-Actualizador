@@ -1,17 +1,17 @@
 {
-  "version": "3.25",
+  "version": "3.26",
   "app_min": "0.9.1",
-  "notas": "Clicker Class",
+  "notas": "Vitality Mod",
   "capas": {
     "android": {
-      "archivo": "capa-3.25-android.pck",
-      "tam": 29989364,
-      "sha256": "b297bdaf52a259a12c08dfd708738b636314e92e05cf262019d6085738b5c010"
+      "archivo": "capa-3.26-android.pck",
+      "tam": 30466804,
+      "sha256": "dba4dd536d3c8e6aacea9c8ced16f5fa5fb66e763378a63477832cf651fb339e"
     },
     "windows": {
-      "archivo": "capa-3.25-windows.pck",
-      "tam": 29989364,
-      "sha256": "b297bdaf52a259a12c08dfd708738b636314e92e05cf262019d6085738b5c010"
+      "archivo": "capa-3.26-windows.pck",
+      "tam": 30466804,
+      "sha256": "dba4dd536d3c8e6aacea9c8ced16f5fa5fb66e763378a63477832cf651fb339e"
     }
   }
 }
