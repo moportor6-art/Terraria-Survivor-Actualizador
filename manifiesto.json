@@ -1,17 +1,17 @@
 {
-  "version": "3.23",
+  "version": "3.24",
   "app_min": "0.9.1",
-  "notas": "The Stars Above",
+  "notas": "Orchid Mod",
   "capas": {
     "android": {
-      "archivo": "capa-3.23-android.pck",
-      "tam": 29853552,
-      "sha256": "8afe1e50a3fef38710f7630547d53b567b560bbcf3ff9d279d09e6fec327c1dd"
+      "archivo": "capa-3.24-android.pck",
+      "tam": 29961532,
+      "sha256": "91153282988c62f696de69e4b8e76467afea4e4b542c99f16258346d16d86381"
     },
     "windows": {
-      "archivo": "capa-3.23-windows.pck",
-      "tam": 29853552,
-      "sha256": "8afe1e50a3fef38710f7630547d53b567b560bbcf3ff9d279d09e6fec327c1dd"
+      "archivo": "capa-3.24-windows.pck",
+      "tam": 29961532,
+      "sha256": "91153282988c62f696de69e4b8e76467afea4e4b542c99f16258346d16d86381"
     }
   }
 }
