@@ -1,17 +1,17 @@
 {
-  "version": "3.12",
+  "version": "3.13",
   "app_min": "0.9.1",
-  "notas": "Starbound con numeros de Vampire",
+  "notas": "Modo Aventuras",
   "capas": {
     "android": {
-      "archivo": "capa-3.12-android.pck",
-      "tam": 26332428,
-      "sha256": "cf7da96760c6f4513b4c528fb615d9d108f3f500fb2e31356ac986576e425e33"
+      "archivo": "capa-3.13-android.pck",
+      "tam": 26374220,
+      "sha256": "943385b6a935faaad872ea4a355b18d65bdd504e01340f3eede6abcf49f7a089"
     },
     "windows": {
-      "archivo": "capa-3.12-windows.pck",
-      "tam": 26332428,
-      "sha256": "cf7da96760c6f4513b4c528fb615d9d108f3f500fb2e31356ac986576e425e33"
+      "archivo": "capa-3.13-windows.pck",
+      "tam": 26374220,
+      "sha256": "943385b6a935faaad872ea4a355b18d65bdd504e01340f3eede6abcf49f7a089"
     }
   }
 }
