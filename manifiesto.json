@@ -1,17 +1,17 @@
 {
-  "version": "3.16",
+  "version": "3.16.1",
   "app_min": "0.9.1",
-  "notas": "Jefes de Fargo",
+  "notas": "Almas de Fargo",
   "capas": {
     "android": {
-      "archivo": "capa-3.16-android.pck",
-      "tam": 27452284,
-      "sha256": "0daaf315d614406bf486f48d8cc2347c405ac75a4ab0b2c06bfbb50d8d0e86c1"
+      "archivo": "capa-3.16.1-android.pck",
+      "tam": 27493456,
+      "sha256": "fe09530246d531b2e51953c9618d9fb185cbdd1ffcb7b4a47e72c2cf6427779f"
     },
     "windows": {
-      "archivo": "capa-3.16-windows.pck",
-      "tam": 27452284,
-      "sha256": "0daaf315d614406bf486f48d8cc2347c405ac75a4ab0b2c06bfbb50d8d0e86c1"
+      "archivo": "capa-3.16.1-windows.pck",
+      "tam": 27493456,
+      "sha256": "fe09530246d531b2e51953c9618d9fb185cbdd1ffcb7b4a47e72c2cf6427779f"
     }
   }
 }
