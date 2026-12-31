@@ -1,17 +1,17 @@
 {
-  "version": "3.14",
+  "version": "3.15",
   "app_min": "0.9.1",
-  "notas": "Ataudes en las Aventuras",
+  "notas": "Luna de Sangre",
   "capas": {
     "android": {
-      "archivo": "capa-3.14-android.pck",
-      "tam": 26395096,
-      "sha256": "94a9a94b019f261ec7aa9c1966929d26486f26ced0f53f04f117b3e625cc89cf"
+      "archivo": "capa-3.15-android.pck",
+      "tam": 26854936,
+      "sha256": "239877c323ec4eda2a601c132d5adfd7642c01f1f0f6851ef827022dccf9c6c9"
     },
     "windows": {
-      "archivo": "capa-3.14-windows.pck",
-      "tam": 26395096,
-      "sha256": "94a9a94b019f261ec7aa9c1966929d26486f26ced0f53f04f117b3e625cc89cf"
+      "archivo": "capa-3.15-windows.pck",
+      "tam": 26854936,
+      "sha256": "239877c323ec4eda2a601c132d5adfd7642c01f1f0f6851ef827022dccf9c6c9"
     }
   }
 }
