@@ -1,17 +1,17 @@
 {
-  "version": "3.31",
+  "version": "3.32",
   "app_min": "0.9.1",
-  "notas": "Mejoras con las cuentas claras",
+  "notas": "Balance de personajes",
   "capas": {
     "android": {
-      "archivo": "capa-3.31-android.pck",
-      "tam": 30582092,
-      "sha256": "ca91aaf5a0adc95ca255b37d61e18223c9c55e4ea730fdcc61db701107ce4df0"
+      "archivo": "capa-3.32-android.pck",
+      "tam": 30586036,
+      "sha256": "a1df972d309a3af619d21ea728a1230f28fd199038518098d6d9e691dd1b4894"
     },
     "windows": {
-      "archivo": "capa-3.31-windows.pck",
-      "tam": 30582092,
-      "sha256": "ca91aaf5a0adc95ca255b37d61e18223c9c55e4ea730fdcc61db701107ce4df0"
+      "archivo": "capa-3.32-windows.pck",
+      "tam": 30586036,
+      "sha256": "a1df972d309a3af619d21ea728a1230f28fd199038518098d6d9e691dd1b4894"
     }
   }
 }
