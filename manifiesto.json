@@ -1,17 +1,17 @@
 {
-  "version": "3.13.1",
+  "version": "3.13.2",
   "app_min": "0.9.1",
-  "notas": "Plantera como estaba",
+  "notas": "Enemigos de Aventuras",
   "capas": {
     "android": {
-      "archivo": "capa-3.13.1-android.pck",
-      "tam": 26374364,
-      "sha256": "c8b022c57402cef5a0eda745ba3b1d030849415e13a8c82fa658e2b84360eda2"
+      "archivo": "capa-3.13.2-android.pck",
+      "tam": 26393928,
+      "sha256": "fee964a9dd749e5368673bfe93237f263457d802b6d3db8ccf11642868740b65"
     },
     "windows": {
-      "archivo": "capa-3.13.1-windows.pck",
-      "tam": 26374364,
-      "sha256": "c8b022c57402cef5a0eda745ba3b1d030849415e13a8c82fa658e2b84360eda2"
+      "archivo": "capa-3.13.2-windows.pck",
+      "tam": 26393928,
+      "sha256": "fee964a9dd749e5368673bfe93237f263457d802b6d3db8ccf11642868740b65"
     }
   }
 }
