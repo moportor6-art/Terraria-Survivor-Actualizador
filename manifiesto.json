@@ -1,17 +1,17 @@
 {
-  "version": "3.28",
+  "version": "3.29",
   "app_min": "0.9.1",
-  "notas": "Mapas propios, Eternity y armaduras de Vitality",
+  "notas": "Paquetes de autor",
   "capas": {
     "android": {
-      "archivo": "capa-3.28-android.pck",
-      "tam": 30560956,
-      "sha256": "618dd562105b5559eb0159a6dd3a9d6ebc63be79c6067129b995b8236d49540f"
+      "archivo": "capa-3.29-android.pck",
+      "tam": 30571880,
+      "sha256": "f76bcadc49f404e5a99682938d046fc344ca613bcce12d8a363a2b8bbbd520e0"
     },
     "windows": {
-      "archivo": "capa-3.28-windows.pck",
-      "tam": 30560956,
-      "sha256": "618dd562105b5559eb0159a6dd3a9d6ebc63be79c6067129b995b8236d49540f"
+      "archivo": "capa-3.29-windows.pck",
+      "tam": 30571880,
+      "sha256": "f76bcadc49f404e5a99682938d046fc344ca613bcce12d8a363a2b8bbbd520e0"
     }
   }
 }
