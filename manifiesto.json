@@ -1,17 +1,17 @@
 {
-  "version": "3.3",
+  "version": "3.3.1",
   "app_min": "0.9.1",
-  "notas": "Pesadilla e Infierno del original",
+  "notas": "Experiencia original",
   "capas": {
     "android": {
-      "archivo": "capa-3.3-android.pck",
-      "tam": 23939832,
-      "sha256": "46f4c2cfda04706ad5bc0212121507786ffc9081420bd3ace2bd7079862e5412"
+      "archivo": "capa-3.3.1-android.pck",
+      "tam": 23941176,
+      "sha256": "cdfbfcae5d9cfa308e41d4ac33f21fa4a26f18337fab65cae78bfb56c0bcf77c"
     },
     "windows": {
-      "archivo": "capa-3.3-windows.pck",
-      "tam": 23939832,
-      "sha256": "46f4c2cfda04706ad5bc0212121507786ffc9081420bd3ace2bd7079862e5412"
+      "archivo": "capa-3.3.1-windows.pck",
+      "tam": 23941176,
+      "sha256": "cdfbfcae5d9cfa308e41d4ac33f21fa4a26f18337fab65cae78bfb56c0bcf77c"
     }
   }
 }
