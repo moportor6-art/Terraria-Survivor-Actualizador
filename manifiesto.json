@@ -1,17 +1,17 @@
 {
-  "version": "3.0",
+  "version": "3.1",
   "app_min": "0.9.1",
-  "notas": "Aves con misiles y la reina minera",
+  "notas": "Normal como en Vampire Survivors",
   "capas": {
     "android": {
-      "archivo": "capa-3.0-android.pck",
-      "tam": 23873400,
-      "sha256": "d174f533d1f27fd4a339cbbcdd774e16ef49c76c73afa4d77fe8c61e49e659a7"
+      "archivo": "capa-3.1-android.pck",
+      "tam": 23918972,
+      "sha256": "5d8367ef2ab64d3e1802f8803649d94262f2a08553d24d40bc9131327c133a67"
     },
     "windows": {
-      "archivo": "capa-3.0-windows.pck",
-      "tam": 23873400,
-      "sha256": "d174f533d1f27fd4a339cbbcdd774e16ef49c76c73afa4d77fe8c61e49e659a7"
+      "archivo": "capa-3.1-windows.pck",
+      "tam": 23918972,
+      "sha256": "5d8367ef2ab64d3e1802f8803649d94262f2a08553d24d40bc9131327c133a67"
     }
   }
 }
