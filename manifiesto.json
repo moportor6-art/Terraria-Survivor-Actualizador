@@ -1,17 +1,17 @@
 {
-  "version": "3.24",
+  "version": "3.25",
   "app_min": "0.9.1",
-  "notas": "Orchid Mod",
+  "notas": "Clicker Class",
   "capas": {
     "android": {
-      "archivo": "capa-3.24-android.pck",
-      "tam": 29961532,
-      "sha256": "91153282988c62f696de69e4b8e76467afea4e4b542c99f16258346d16d86381"
+      "archivo": "capa-3.25-android.pck",
+      "tam": 29989364,
+      "sha256": "b297bdaf52a259a12c08dfd708738b636314e92e05cf262019d6085738b5c010"
     },
     "windows": {
-      "archivo": "capa-3.24-windows.pck",
-      "tam": 29961532,
-      "sha256": "91153282988c62f696de69e4b8e76467afea4e4b542c99f16258346d16d86381"
+      "archivo": "capa-3.25-windows.pck",
+      "tam": 29989364,
+      "sha256": "b297bdaf52a259a12c08dfd708738b636314e92e05cf262019d6085738b5c010"
     }
   }
 }
