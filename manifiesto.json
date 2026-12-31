@@ -1,17 +1,17 @@
 {
-  "version": "3.35",
+  "version": "3.36",
   "app_min": "0.9.1",
-  "notas": "El árbol de mejoras, en panal",
+  "notas": "El botón de velocidad, siempre a la vista",
   "capas": {
     "android": {
-      "archivo": "capa-3.35-android.pck",
-      "tam": 31320248,
-      "sha256": "57895a00b2ba7a9793533e65a586545cb61eb2458f209062058e5fcce236e9a5"
+      "archivo": "capa-3.36-android.pck",
+      "tam": 31320456,
+      "sha256": "b8270ee8edf64a8b11303e8c715ed97dd63c8e812a948f02ab344e64c0dbe05f"
     },
     "windows": {
-      "archivo": "capa-3.35-windows.pck",
-      "tam": 31320248,
-      "sha256": "57895a00b2ba7a9793533e65a586545cb61eb2458f209062058e5fcce236e9a5"
+      "archivo": "capa-3.36-windows.pck",
+      "tam": 31320456,
+      "sha256": "b8270ee8edf64a8b11303e8c715ed97dd63c8e812a948f02ab344e64c0dbe05f"
     }
   }
 }
