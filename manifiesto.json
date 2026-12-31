@@ -1,17 +1,17 @@
 {
-  "version": "3.32",
+  "version": "3.33",
   "app_min": "0.9.1",
-  "notas": "Balance de personajes",
+  "notas": "La Reina Sigma como en el original",
   "capas": {
     "android": {
-      "archivo": "capa-3.32-android.pck",
-      "tam": 30586036,
-      "sha256": "a1df972d309a3af619d21ea728a1230f28fd199038518098d6d9e691dd1b4894"
+      "archivo": "capa-3.33-android.pck",
+      "tam": 30587892,
+      "sha256": "7c741e92c8bba061b5b2dc1c257aeb109e924abee49ab3461a980539def3c390"
     },
     "windows": {
-      "archivo": "capa-3.32-windows.pck",
-      "tam": 30586036,
-      "sha256": "a1df972d309a3af619d21ea728a1230f28fd199038518098d6d9e691dd1b4894"
+      "archivo": "capa-3.33-windows.pck",
+      "tam": 30587892,
+      "sha256": "7c741e92c8bba061b5b2dc1c257aeb109e924abee49ab3461a980539def3c390"
     }
   }
 }
