@@ -1,17 +1,17 @@
 {
-  "version": "3.37",
+  "version": "3.38",
   "app_min": "0.9.1",
-  "notas": "El botón de velocidad, debajo de la lupa",
+  "notas": "Cada toque cuenta una vez",
   "capas": {
     "android": {
-      "archivo": "capa-3.37-android.pck",
-      "tam": 31320728,
-      "sha256": "d7b55b3b9c8c04c05a28b4b4b784ca9eab2108b276444744ebedd74f4ea585fe"
+      "archivo": "capa-3.38-android.pck",
+      "tam": 31321000,
+      "sha256": "63bbbaae553ce978d0275e8f03416a910672d6aba1447e5d91cc446fa4d7c817"
     },
     "windows": {
-      "archivo": "capa-3.37-windows.pck",
-      "tam": 31320728,
-      "sha256": "d7b55b3b9c8c04c05a28b4b4b784ca9eab2108b276444744ebedd74f4ea585fe"
+      "archivo": "capa-3.38-windows.pck",
+      "tam": 31321000,
+      "sha256": "63bbbaae553ce978d0275e8f03416a910672d6aba1447e5d91cc446fa4d7c817"
     }
   }
 }
