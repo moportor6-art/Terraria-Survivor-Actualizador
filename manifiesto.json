@@ -1,17 +1,17 @@
 {
-  "version": "3.29",
+  "version": "3.30",
   "app_min": "0.9.1",
-  "notas": "Paquetes de autor",
+  "notas": "Árbol de mejoras",
   "capas": {
     "android": {
-      "archivo": "capa-3.29-android.pck",
-      "tam": 30571880,
-      "sha256": "f76bcadc49f404e5a99682938d046fc344ca613bcce12d8a363a2b8bbbd520e0"
+      "archivo": "capa-3.30-android.pck",
+      "tam": 30578556,
+      "sha256": "ded5d30ba7f715027c88d9035b1e9691796a8a85bbbcbe24a0efff97c642e38a"
     },
     "windows": {
-      "archivo": "capa-3.29-windows.pck",
-      "tam": 30571880,
-      "sha256": "f76bcadc49f404e5a99682938d046fc344ca613bcce12d8a363a2b8bbbd520e0"
+      "archivo": "capa-3.30-windows.pck",
+      "tam": 30578556,
+      "sha256": "ded5d30ba7f715027c88d9035b1e9691796a8a85bbbcbe24a0efff97c642e38a"
     }
   }
 }
