@@ -1,17 +1,17 @@
 {
-  "version": "3.17",
+  "version": "3.18",
   "app_min": "0.9.1",
-  "notas": "Spirit: Sabana y Salinas",
+  "notas": "Armas de Spirit",
   "capas": {
     "android": {
-      "archivo": "capa-3.17-android.pck",
-      "tam": 37680124,
-      "sha256": "3e242ebeb0dbbb74d3ba25f778f259509b8d9d0f1a4810c850bc17eda3f25039"
+      "archivo": "capa-3.18-android.pck",
+      "tam": 38499104,
+      "sha256": "10c1901c1355a3d11828641b57ae4689a935e4ff80a1a8f15f9a4ee0770ac1b5"
     },
     "windows": {
-      "archivo": "capa-3.17-windows.pck",
-      "tam": 37680124,
-      "sha256": "3e242ebeb0dbbb74d3ba25f778f259509b8d9d0f1a4810c850bc17eda3f25039"
+      "archivo": "capa-3.18-windows.pck",
+      "tam": 38499104,
+      "sha256": "10c1901c1355a3d11828641b57ae4689a935e4ff80a1a8f15f9a4ee0770ac1b5"
     }
   }
 }
