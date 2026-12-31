@@ -1,17 +1,17 @@
 {
-  "version": "3.33",
+  "version": "3.34",
   "app_min": "0.9.1",
-  "notas": "La Reina Sigma como en el original",
+  "notas": "Armas de Vampire más fieles a la vista",
   "capas": {
     "android": {
-      "archivo": "capa-3.33-android.pck",
-      "tam": 30587892,
-      "sha256": "7c741e92c8bba061b5b2dc1c257aeb109e924abee49ab3461a980539def3c390"
+      "archivo": "capa-3.34-android.pck",
+      "tam": 30592428,
+      "sha256": "7692c5bfce6f0bc70f874386fdc6c2fcfd87d9c0e8b3f5220fbf4881d29754fa"
     },
     "windows": {
-      "archivo": "capa-3.33-windows.pck",
-      "tam": 30587892,
-      "sha256": "7c741e92c8bba061b5b2dc1c257aeb109e924abee49ab3461a980539def3c390"
+      "archivo": "capa-3.34-windows.pck",
+      "tam": 30592428,
+      "sha256": "7692c5bfce6f0bc70f874386fdc6c2fcfd87d9c0e8b3f5220fbf4881d29754fa"
     }
   }
 }
