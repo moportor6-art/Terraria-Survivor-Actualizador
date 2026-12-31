@@ -1,17 +1,17 @@
 {
-  "version": "3.18",
+  "version": "3.19",
   "app_min": "0.9.1",
-  "notas": "Armas de Spirit",
+  "notas": "Armas de Fargo",
   "capas": {
     "android": {
-      "archivo": "capa-3.18-android.pck",
-      "tam": 38499104,
-      "sha256": "10c1901c1355a3d11828641b57ae4689a935e4ff80a1a8f15f9a4ee0770ac1b5"
+      "archivo": "capa-3.19-android.pck",
+      "tam": 38591812,
+      "sha256": "ecb74139ba130b147fde369395ab0f19dd0f2e873daa4cd78196b98a04e8526e"
     },
     "windows": {
-      "archivo": "capa-3.18-windows.pck",
-      "tam": 38499104,
-      "sha256": "10c1901c1355a3d11828641b57ae4689a935e4ff80a1a8f15f9a4ee0770ac1b5"
+      "archivo": "capa-3.19-windows.pck",
+      "tam": 38591812,
+      "sha256": "ecb74139ba130b147fde369395ab0f19dd0f2e873daa4cd78196b98a04e8526e"
     }
   }
 }
