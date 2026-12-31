@@ -1,17 +1,17 @@
 {
-  "version": "3.8",
+  "version": "3.9",
   "app_min": "0.9.1",
-  "notas": "Sin fin como el original",
+  "notas": "El mercader",
   "capas": {
     "android": {
-      "archivo": "capa-3.8-android.pck",
-      "tam": 23948968,
-      "sha256": "403eb0000f0bcbaa2325a3fb786dacd01f632ac641b3015c32401bb691786b23"
+      "archivo": "capa-3.9-android.pck",
+      "tam": 23955252,
+      "sha256": "57c3bd069948065d8ca05247c9e2337b5317baaccc74c8d48aa3c077605f8288"
     },
     "windows": {
-      "archivo": "capa-3.8-windows.pck",
-      "tam": 23948968,
-      "sha256": "403eb0000f0bcbaa2325a3fb786dacd01f632ac641b3015c32401bb691786b23"
+      "archivo": "capa-3.9-windows.pck",
+      "tam": 23955252,
+      "sha256": "57c3bd069948065d8ca05247c9e2337b5317baaccc74c8d48aa3c077605f8288"
     }
   }
 }
