@@ -1,17 +1,17 @@
 {
-  "version": "3.9",
+  "version": "3.10",
   "app_min": "0.9.1",
-  "notas": "El mercader",
+  "notas": "Cofres, retroceso y mercader",
   "capas": {
     "android": {
-      "archivo": "capa-3.9-android.pck",
-      "tam": 23955252,
-      "sha256": "57c3bd069948065d8ca05247c9e2337b5317baaccc74c8d48aa3c077605f8288"
+      "archivo": "capa-3.10-android.pck",
+      "tam": 23960660,
+      "sha256": "72575d21a8a8abd0c610eef87bf1bdc792714580bdb226d841efd104f27f701c"
     },
     "windows": {
-      "archivo": "capa-3.9-windows.pck",
-      "tam": 23955252,
-      "sha256": "57c3bd069948065d8ca05247c9e2337b5317baaccc74c8d48aa3c077605f8288"
+      "archivo": "capa-3.10-windows.pck",
+      "tam": 23960660,
+      "sha256": "72575d21a8a8abd0c610eef87bf1bdc792714580bdb226d841efd104f27f701c"
     }
   }
 }
