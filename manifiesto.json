@@ -1,17 +1,17 @@
 {
-  "version": "3.16.1",
+  "version": "3.17",
   "app_min": "0.9.1",
-  "notas": "Almas de Fargo",
+  "notas": "Spirit: Sabana y Salinas",
   "capas": {
     "android": {
-      "archivo": "capa-3.16.1-android.pck",
-      "tam": 27493456,
-      "sha256": "fe09530246d531b2e51953c9618d9fb185cbdd1ffcb7b4a47e72c2cf6427779f"
+      "archivo": "capa-3.17-android.pck",
+      "tam": 37680124,
+      "sha256": "3e242ebeb0dbbb74d3ba25f778f259509b8d9d0f1a4810c850bc17eda3f25039"
     },
     "windows": {
-      "archivo": "capa-3.16.1-windows.pck",
-      "tam": 27493456,
-      "sha256": "fe09530246d531b2e51953c9618d9fb185cbdd1ffcb7b4a47e72c2cf6427779f"
+      "archivo": "capa-3.17-windows.pck",
+      "tam": 37680124,
+      "sha256": "3e242ebeb0dbbb74d3ba25f778f259509b8d9d0f1a4810c850bc17eda3f25039"
     }
   }
 }
