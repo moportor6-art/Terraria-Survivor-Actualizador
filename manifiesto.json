@@ -1,17 +1,17 @@
 {
-  "version": "3.38",
+  "version": "3.39",
   "app_min": "0.9.1",
-  "notas": "Cada toque cuenta una vez",
+  "notas": "Hollow Knight: llega el Caballero",
   "capas": {
     "android": {
-      "archivo": "capa-3.38-android.pck",
-      "tam": 31321000,
-      "sha256": "63bbbaae553ce978d0275e8f03416a910672d6aba1447e5d91cc446fa4d7c817"
+      "archivo": "capa-3.39-android.pck",
+      "tam": 32347060,
+      "sha256": "2f35967d652e544832cd42e89d84dc29d86212242fff6e8a6cab5cf5f09b69dd"
     },
     "windows": {
-      "archivo": "capa-3.38-windows.pck",
-      "tam": 31321000,
-      "sha256": "63bbbaae553ce978d0275e8f03416a910672d6aba1447e5d91cc446fa4d7c817"
+      "archivo": "capa-3.39-windows.pck",
+      "tam": 32347060,
+      "sha256": "2f35967d652e544832cd42e89d84dc29d86212242fff6e8a6cab5cf5f09b69dd"
     }
   }
 }
