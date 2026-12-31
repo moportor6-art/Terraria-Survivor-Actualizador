@@ -1,17 +1,17 @@
 {
-  "version": "3.26",
+  "version": "3.27",
   "app_min": "0.9.1",
-  "notas": "Vitality Mod",
+  "notas": "Arranque más ligero y revisión",
   "capas": {
     "android": {
-      "archivo": "capa-3.26-android.pck",
-      "tam": 30466804,
-      "sha256": "dba4dd536d3c8e6aacea9c8ced16f5fa5fb66e763378a63477832cf651fb339e"
+      "archivo": "capa-3.27-android.pck",
+      "tam": 30467252,
+      "sha256": "aec99fdfc50503a449021f2335cce63d332463c579e436c8cade63f2c69ba2dc"
     },
     "windows": {
-      "archivo": "capa-3.26-windows.pck",
-      "tam": 30466804,
-      "sha256": "dba4dd536d3c8e6aacea9c8ced16f5fa5fb66e763378a63477832cf651fb339e"
+      "archivo": "capa-3.27-windows.pck",
+      "tam": 30467252,
+      "sha256": "aec99fdfc50503a449021f2335cce63d332463c579e436c8cade63f2c69ba2dc"
     }
   }
 }
