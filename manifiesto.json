@@ -1,17 +1,17 @@
 {
-  "version": "3.5",
+  "version": "3.6",
   "app_min": "0.9.1",
-  "notas": "Normal más fiel",
+  "notas": "Alfas y jefes plantan cara",
   "capas": {
     "android": {
-      "archivo": "capa-3.5-android.pck",
-      "tam": 23944360,
-      "sha256": "026f0d473363c7070fee8ebbcecc0dc88d20fc684849aea57e80b32b13b9fd9e"
+      "archivo": "capa-3.6-android.pck",
+      "tam": 23944824,
+      "sha256": "7b28a92d53b178f00a146fda3ff3e9d28571a8025a7b86b04d7030dc32377290"
     },
     "windows": {
-      "archivo": "capa-3.5-windows.pck",
-      "tam": 23944360,
-      "sha256": "026f0d473363c7070fee8ebbcecc0dc88d20fc684849aea57e80b32b13b9fd9e"
+      "archivo": "capa-3.6-windows.pck",
+      "tam": 23944824,
+      "sha256": "7b28a92d53b178f00a146fda3ff3e9d28571a8025a7b86b04d7030dc32377290"
     }
   }
 }
