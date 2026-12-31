@@ -1,17 +1,17 @@
 {
-  "version": "3.2",
+  "version": "3.3",
   "app_min": "0.9.1",
-  "notas": "Terraria y Starbound con la curva original",
+  "notas": "Pesadilla e Infierno del original",
   "capas": {
     "android": {
-      "archivo": "capa-3.2-android.pck",
-      "tam": 23939144,
-      "sha256": "cc4dd46e911afc08465303049c92603f856a929333f108afd2ae205d2ba5a677"
+      "archivo": "capa-3.3-android.pck",
+      "tam": 23939832,
+      "sha256": "46f4c2cfda04706ad5bc0212121507786ffc9081420bd3ace2bd7079862e5412"
     },
     "windows": {
-      "archivo": "capa-3.2-windows.pck",
-      "tam": 23939144,
-      "sha256": "cc4dd46e911afc08465303049c92603f856a929333f108afd2ae205d2ba5a677"
+      "archivo": "capa-3.3-windows.pck",
+      "tam": 23939832,
+      "sha256": "46f4c2cfda04706ad5bc0212121507786ffc9081420bd3ace2bd7079862e5412"
     }
   }
 }
