@@ -1,17 +1,17 @@
 {
-  "version": "3.39",
+  "version": "3.40",
   "app_min": "0.9.1",
-  "notas": "Hollow Knight: llega el Caballero",
+  "notas": "Silksong: llega Hornet",
   "capas": {
     "android": {
-      "archivo": "capa-3.39-android.pck",
-      "tam": 32347060,
-      "sha256": "2f35967d652e544832cd42e89d84dc29d86212242fff6e8a6cab5cf5f09b69dd"
+      "archivo": "capa-3.40-android.pck",
+      "tam": 33649040,
+      "sha256": "1adf73f49668e8ad1c953aa98276b06dcf23571e8ecd7c4271379644bb8e3fc9"
     },
     "windows": {
-      "archivo": "capa-3.39-windows.pck",
-      "tam": 32347060,
-      "sha256": "2f35967d652e544832cd42e89d84dc29d86212242fff6e8a6cab5cf5f09b69dd"
+      "archivo": "capa-3.40-windows.pck",
+      "tam": 33649040,
+      "sha256": "1adf73f49668e8ad1c953aa98276b06dcf23571e8ecd7c4271379644bb8e3fc9"
     }
   }
 }
