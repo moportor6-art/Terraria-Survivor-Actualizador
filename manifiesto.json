@@ -1,17 +1,17 @@
 {
-  "version": "3.43",
+  "version": "3.44",
   "app_min": "0.9.1",
-  "notas": "El botón Inmortal dice la verdad",
+  "notas": "Menos cofres y menos niveles de golpe",
   "capas": {
     "android": {
-      "archivo": "capa-3.43-android.pck",
-      "tam": 36145272,
-      "sha256": "d28bd47110547f14769332c126238dbc4d73aca9e9788438e9ad00e7291b7b1e"
+      "archivo": "capa-3.44-android.pck",
+      "tam": 36146376,
+      "sha256": "ad0522f4d0edf7bf5cf014e35547cbbe43f49c3ab3d8e5cc4f729ae04e7cb547"
     },
     "windows": {
-      "archivo": "capa-3.43-windows.pck",
-      "tam": 36145272,
-      "sha256": "d28bd47110547f14769332c126238dbc4d73aca9e9788438e9ad00e7291b7b1e"
+      "archivo": "capa-3.44-windows.pck",
+      "tam": 36146376,
+      "sha256": "ad0522f4d0edf7bf5cf014e35547cbbe43f49c3ab3d8e5cc4f729ae04e7cb547"
     }
   }
 }
