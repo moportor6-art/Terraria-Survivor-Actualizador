@@ -1,17 +1,17 @@
 {
-  "version": "3.41",
+  "version": "3.42",
   "app_min": "0.9.1",
-  "notas": "El Caballero y Hornet pegan de lejos",
+  "notas": "Velo, el primer personaje propio, y el informe de partida",
   "capas": {
     "android": {
-      "archivo": "capa-3.41-android.pck",
-      "tam": 33650352,
-      "sha256": "e78191767648bbfbd36ad2ab9b6755c4e35acb875fcb0a17c4a816e604c3a04b"
+      "archivo": "capa-3.42-android.pck",
+      "tam": 36145208,
+      "sha256": "1cc0a6e01ff60ebee4afc010254ec5a9f3b4087771bc1dba670ff73a159e59cf"
     },
     "windows": {
-      "archivo": "capa-3.41-windows.pck",
-      "tam": 33650352,
-      "sha256": "e78191767648bbfbd36ad2ab9b6755c4e35acb875fcb0a17c4a816e604c3a04b"
+      "archivo": "capa-3.42-windows.pck",
+      "tam": 36145208,
+      "sha256": "1cc0a6e01ff60ebee4afc010254ec5a9f3b4087771bc1dba670ff73a159e59cf"
     }
   }
 }
