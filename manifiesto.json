@@ -1,17 +1,17 @@
 {
-  "version": "3.42",
+  "version": "3.43",
   "app_min": "0.9.1",
-  "notas": "Velo, el primer personaje propio, y el informe de partida",
+  "notas": "El botón Inmortal dice la verdad",
   "capas": {
     "android": {
-      "archivo": "capa-3.42-android.pck",
-      "tam": 36145208,
-      "sha256": "1cc0a6e01ff60ebee4afc010254ec5a9f3b4087771bc1dba670ff73a159e59cf"
+      "archivo": "capa-3.43-android.pck",
+      "tam": 36145272,
+      "sha256": "d28bd47110547f14769332c126238dbc4d73aca9e9788438e9ad00e7291b7b1e"
     },
     "windows": {
-      "archivo": "capa-3.42-windows.pck",
-      "tam": 36145208,
-      "sha256": "1cc0a6e01ff60ebee4afc010254ec5a9f3b4087771bc1dba670ff73a159e59cf"
+      "archivo": "capa-3.43-windows.pck",
+      "tam": 36145272,
+      "sha256": "d28bd47110547f14769332c126238dbc4d73aca9e9788438e9ad00e7291b7b1e"
     }
   }
 }
