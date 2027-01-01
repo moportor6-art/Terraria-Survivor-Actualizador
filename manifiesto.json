@@ -1,17 +1,17 @@
 {
-  "version": "3.49",
+  "version": "3.50",
   "app_min": "0.9.1",
-  "notas": "SpellStream en su sitio",
+  "notas": "Perfiles de prueba, tandas y x10",
   "capas": {
     "android": {
-      "archivo": "capa-3.49-android.pck",
-      "tam": 36151224,
-      "sha256": "454c5e3c02a4bca12d3ebff429e49a8a8c89b5166ec168d6746f43458c0692da"
+      "archivo": "capa-3.50-android.pck",
+      "tam": 36160628,
+      "sha256": "87d8d601e879eae779e560cadff9197f9e0505bb57eb0905869567a81346bd6e"
     },
     "windows": {
-      "archivo": "capa-3.49-windows.pck",
-      "tam": 36151224,
-      "sha256": "454c5e3c02a4bca12d3ebff429e49a8a8c89b5166ec168d6746f43458c0692da"
+      "archivo": "capa-3.50-windows.pck",
+      "tam": 36160628,
+      "sha256": "87d8d601e879eae779e560cadff9197f9e0505bb57eb0905869567a81346bd6e"
     }
   }
 }
