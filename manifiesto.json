@@ -1,17 +1,17 @@
 {
-  "version": "3.47",
+  "version": "3.48",
   "app_min": "0.9.1",
-  "notas": "El Golem vuelve a la pelea",
+  "notas": "Más fluido al acelerar",
   "capas": {
     "android": {
-      "archivo": "capa-3.47-android.pck",
-      "tam": 36150728,
-      "sha256": "23da105420bd6e7bef37ed68ec880c101577bdd3f2da856378ab79e96cb2fbc4"
+      "archivo": "capa-3.48-android.pck",
+      "tam": 36151144,
+      "sha256": "46fb90a5a13c821a0a66dd6d36d8791ec0a74b6a83f1a818ec7af644085c45ae"
     },
     "windows": {
-      "archivo": "capa-3.47-windows.pck",
-      "tam": 36150728,
-      "sha256": "23da105420bd6e7bef37ed68ec880c101577bdd3f2da856378ab79e96cb2fbc4"
+      "archivo": "capa-3.48-windows.pck",
+      "tam": 36151144,
+      "sha256": "46fb90a5a13c821a0a66dd6d36d8791ec0a74b6a83f1a818ec7af644085c45ae"
     }
   }
 }
