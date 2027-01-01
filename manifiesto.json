@@ -1,17 +1,17 @@
 {
-  "version": "3.46",
+  "version": "3.47",
   "app_min": "0.9.1",
-  "notas": "A ×5, la horda entera",
+  "notas": "El Golem vuelve a la pelea",
   "capas": {
     "android": {
-      "archivo": "capa-3.46-android.pck",
-      "tam": 36148600,
-      "sha256": "ceb70090129a164bfac172853bf06b2701457560227c9151d9aa8c7bfddae22e"
+      "archivo": "capa-3.47-android.pck",
+      "tam": 36150728,
+      "sha256": "23da105420bd6e7bef37ed68ec880c101577bdd3f2da856378ab79e96cb2fbc4"
     },
     "windows": {
-      "archivo": "capa-3.46-windows.pck",
-      "tam": 36148600,
-      "sha256": "ceb70090129a164bfac172853bf06b2701457560227c9151d9aa8c7bfddae22e"
+      "archivo": "capa-3.47-windows.pck",
+      "tam": 36150728,
+      "sha256": "23da105420bd6e7bef37ed68ec880c101577bdd3f2da856378ab79e96cb2fbc4"
     }
   }
 }
