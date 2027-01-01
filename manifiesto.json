@@ -1,17 +1,17 @@
 {
-  "version": "3.52",
+  "version": "3.53",
   "app_min": "0.9.1",
-  "notas": "Balance de armas con la tanda de 16 perfiles",
+  "notas": "Segunda tanda: las armas de Miang, parejas",
   "capas": {
     "android": {
-      "archivo": "capa-3.52-android.pck",
-      "tam": 36165360,
-      "sha256": "5f37a662b3a56c435cc0363587522b5fa5c47951edde37e640b4305e00f11bed"
+      "archivo": "capa-3.53-android.pck",
+      "tam": 36166224,
+      "sha256": "c8e1c6cbc5020de6ac7c2af8493c57896713eb2d118c639fa0e285c2dc846307"
     },
     "windows": {
-      "archivo": "capa-3.52-windows.pck",
-      "tam": 36165360,
-      "sha256": "5f37a662b3a56c435cc0363587522b5fa5c47951edde37e640b4305e00f11bed"
+      "archivo": "capa-3.53-windows.pck",
+      "tam": 36166224,
+      "sha256": "c8e1c6cbc5020de6ac7c2af8493c57896713eb2d118c639fa0e285c2dc846307"
     }
   }
 }
