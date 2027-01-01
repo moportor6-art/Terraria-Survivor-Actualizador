@@ -1,17 +1,17 @@
 {
-  "version": "3.48",
+  "version": "3.49",
   "app_min": "0.9.1",
-  "notas": "Más fluido al acelerar",
+  "notas": "SpellStream en su sitio",
   "capas": {
     "android": {
-      "archivo": "capa-3.48-android.pck",
-      "tam": 36151144,
-      "sha256": "46fb90a5a13c821a0a66dd6d36d8791ec0a74b6a83f1a818ec7af644085c45ae"
+      "archivo": "capa-3.49-android.pck",
+      "tam": 36151224,
+      "sha256": "454c5e3c02a4bca12d3ebff429e49a8a8c89b5166ec168d6746f43458c0692da"
     },
     "windows": {
-      "archivo": "capa-3.48-windows.pck",
-      "tam": 36151144,
-      "sha256": "46fb90a5a13c821a0a66dd6d36d8791ec0a74b6a83f1a818ec7af644085c45ae"
+      "archivo": "capa-3.49-windows.pck",
+      "tam": 36151224,
+      "sha256": "454c5e3c02a4bca12d3ebff429e49a8a8c89b5166ec168d6746f43458c0692da"
     }
   }
 }
