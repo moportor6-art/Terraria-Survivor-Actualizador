@@ -1,17 +1,17 @@
 {
-  "version": "3.45",
+  "version": "3.46",
   "app_min": "0.9.1",
-  "notas": "Los jefes ya no se quedan atrás",
+  "notas": "A ×5, la horda entera",
   "capas": {
     "android": {
-      "archivo": "capa-3.45-android.pck",
-      "tam": 36147848,
-      "sha256": "bd8b373f8bcd36abe4b5506f38ac252a6f5b9d263948e28d136bc79787fd9bfd"
+      "archivo": "capa-3.46-android.pck",
+      "tam": 36148600,
+      "sha256": "ceb70090129a164bfac172853bf06b2701457560227c9151d9aa8c7bfddae22e"
     },
     "windows": {
-      "archivo": "capa-3.45-windows.pck",
-      "tam": 36147848,
-      "sha256": "bd8b373f8bcd36abe4b5506f38ac252a6f5b9d263948e28d136bc79787fd9bfd"
+      "archivo": "capa-3.46-windows.pck",
+      "tam": 36148600,
+      "sha256": "ceb70090129a164bfac172853bf06b2701457560227c9151d9aa8c7bfddae22e"
     }
   }
 }
