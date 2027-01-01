@@ -1,17 +1,17 @@
 {
-  "version": "3.50",
+  "version": "3.51",
   "app_min": "0.9.1",
-  "notas": "Perfiles de prueba, tandas y x10",
+  "notas": "Balance de armas de invitados",
   "capas": {
     "android": {
-      "archivo": "capa-3.50-android.pck",
-      "tam": 36160628,
-      "sha256": "87d8d601e879eae779e560cadff9197f9e0505bb57eb0905869567a81346bd6e"
+      "archivo": "capa-3.51-android.pck",
+      "tam": 36160912,
+      "sha256": "e58521519fdc33ccaa97a1076f89ec58d1ca6db8a4d5f784a1567a263bb21a86"
     },
     "windows": {
-      "archivo": "capa-3.50-windows.pck",
-      "tam": 36160628,
-      "sha256": "87d8d601e879eae779e560cadff9197f9e0505bb57eb0905869567a81346bd6e"
+      "archivo": "capa-3.51-windows.pck",
+      "tam": 36160912,
+      "sha256": "e58521519fdc33ccaa97a1076f89ec58d1ca6db8a4d5f784a1567a263bb21a86"
     }
   }
 }
