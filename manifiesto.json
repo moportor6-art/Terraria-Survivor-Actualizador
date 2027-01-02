@@ -1,17 +1,17 @@
 {
-  "version": "3.56",
+  "version": "3.57",
   "app_min": "0.9.1",
-  "notas": "Victory Sword, solo para Vampire Survivors",
+  "notas": "Los mapas, medidos uno a uno",
   "capas": {
     "android": {
-      "archivo": "capa-3.56-android.pck",
-      "tam": 36167392,
-      "sha256": "86150208468ed5b4e6beafbfc3c9319b0d44ef633fdc0a6b0ecfbf7abcd9898f"
+      "archivo": "capa-3.57-android.pck",
+      "tam": 36169376,
+      "sha256": "29f019251c20e60b10f020fbe775729989be158ff25ff81dd927e60a1dd8814a"
     },
     "windows": {
-      "archivo": "capa-3.56-windows.pck",
-      "tam": 36167392,
-      "sha256": "86150208468ed5b4e6beafbfc3c9319b0d44ef633fdc0a6b0ecfbf7abcd9898f"
+      "archivo": "capa-3.57-windows.pck",
+      "tam": 36169376,
+      "sha256": "29f019251c20e60b10f020fbe775729989be158ff25ff81dd927e60a1dd8814a"
     }
   }
 }
