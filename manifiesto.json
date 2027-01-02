@@ -1,17 +1,17 @@
 {
-  "version": "3.54",
+  "version": "3.55",
   "app_min": "0.9.1",
-  "notas": "Balance de todos los juegos",
+  "notas": "Infierno vuelve a ser lo más duro",
   "capas": {
     "android": {
-      "archivo": "capa-3.54-android.pck",
-      "tam": 36167680,
-      "sha256": "10847f05064daea95655ff7e9e9b3d9f340b731b56675d0b5ce221c8e2893853"
+      "archivo": "capa-3.55-android.pck",
+      "tam": 36167344,
+      "sha256": "eea74d268a565cce1401bd6f5679d582da0f01338539dad02c5c507530e869a6"
     },
     "windows": {
-      "archivo": "capa-3.54-windows.pck",
-      "tam": 36167680,
-      "sha256": "10847f05064daea95655ff7e9e9b3d9f340b731b56675d0b5ce221c8e2893853"
+      "archivo": "capa-3.55-windows.pck",
+      "tam": 36167344,
+      "sha256": "eea74d268a565cce1401bd6f5679d582da0f01338539dad02c5c507530e869a6"
     }
   }
 }
