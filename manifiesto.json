@@ -1,17 +1,17 @@
 {
-  "version": "3.53",
+  "version": "3.54",
   "app_min": "0.9.1",
-  "notas": "Segunda tanda: las armas de Miang, parejas",
+  "notas": "Balance de todos los juegos",
   "capas": {
     "android": {
-      "archivo": "capa-3.53-android.pck",
-      "tam": 36166224,
-      "sha256": "c8e1c6cbc5020de6ac7c2af8493c57896713eb2d118c639fa0e285c2dc846307"
+      "archivo": "capa-3.54-android.pck",
+      "tam": 36167680,
+      "sha256": "10847f05064daea95655ff7e9e9b3d9f340b731b56675d0b5ce221c8e2893853"
     },
     "windows": {
-      "archivo": "capa-3.53-windows.pck",
-      "tam": 36166224,
-      "sha256": "c8e1c6cbc5020de6ac7c2af8493c57896713eb2d118c639fa0e285c2dc846307"
+      "archivo": "capa-3.54-windows.pck",
+      "tam": 36167680,
+      "sha256": "10847f05064daea95655ff7e9e9b3d9f340b731b56675d0b5ce221c8e2893853"
     }
   }
 }
