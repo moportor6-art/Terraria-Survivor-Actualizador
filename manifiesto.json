@@ -1,17 +1,17 @@
 {
-  "version": "3.55",
+  "version": "3.56",
   "app_min": "0.9.1",
-  "notas": "Infierno vuelve a ser lo más duro",
+  "notas": "Victory Sword, solo para Vampire Survivors",
   "capas": {
     "android": {
-      "archivo": "capa-3.55-android.pck",
-      "tam": 36167344,
-      "sha256": "eea74d268a565cce1401bd6f5679d582da0f01338539dad02c5c507530e869a6"
+      "archivo": "capa-3.56-android.pck",
+      "tam": 36167392,
+      "sha256": "86150208468ed5b4e6beafbfc3c9319b0d44ef633fdc0a6b0ecfbf7abcd9898f"
     },
     "windows": {
-      "archivo": "capa-3.55-windows.pck",
-      "tam": 36167344,
-      "sha256": "eea74d268a565cce1401bd6f5679d582da0f01338539dad02c5c507530e869a6"
+      "archivo": "capa-3.56-windows.pck",
+      "tam": 36167392,
+      "sha256": "86150208468ed5b4e6beafbfc3c9319b0d44ef633fdc0a6b0ecfbf7abcd9898f"
     }
   }
 }
